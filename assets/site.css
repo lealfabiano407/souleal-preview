@@ -2331,17 +2331,17 @@
   user-select:none;
   -webkit-user-drag:none;
 }
-.ve-slice-top{  left:76.488%; top:11.376%; width:6.548%;  z-index:3; }
-.ve-slice-big{  left:51.265%; top:29.101%; width:10.491%; z-index:7; }
-.ve-slice-right{left:85.342%; top:29.894%; width:8.036%;  z-index:7; }
-.ve-slice-blur{ left:46.726%; top:58.995%; width:7.217%;  z-index:9; }
+.ve-slice-top{  left:79.2%; top:8.5%;  width:5.5%; z-index:3; }
+.ve-slice-big{  left:49.0%; top:27.5%; width:7.6%; z-index:7; }
+.ve-slice-right{left:86.0%; top:30.0%; width:6.7%; z-index:7; }
+.ve-slice-blur{ left:45.8%; top:57.5%; width:5.6%; z-index:9; }
 
 .ve-v11-bottle-group{
   position:absolute;
   inset:0;
   z-index:4;
   pointer-events:none;
-  will-change:transform;
+  transform:none;
 }
 .ve-v12-splash-front{
   position:absolute;
