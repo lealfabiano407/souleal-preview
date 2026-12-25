@@ -268,11 +268,11 @@
     rafId = null;
     const rect = section.getBoundingClientRect();
     const vh = window.innerHeight || 800;
-    const raw = (rect.top + rect.height / 2 - vh / 2) / (vh * 0.72 + rect.height * 0.28);
-    const p = Math.max(-1.2, Math.min(1.2, raw));
-    const pop = Math.max(0, 1 - Math.abs(p) * 1.12);
+    const raw = (rect.top + rect.height / 2 - vh / 2) / (vh * 0.62 + rect.height * 0.18);
+    const p = Math.max(-1.15, Math.min(1.15, raw));
+    const pop = Math.max(0, 1 - Math.abs(p) * 0.95);
     const isMob = window.matchMedia('(max-width: 900px)').matches;
-    const amp = isMob ? 0.50 : 1.0;
+    const amp = isMob ? 0.62 : 1.0;
 
     if (finePointer && !isMob) {
       curMx += (targetMx - curMx) * 0.08;
@@ -287,6 +287,7 @@
       const zMax = parseFloat(el.dataset.z || '36') * (isMob ? 0.6 : 1.0);
       const rxAmp = parseFloat(el.dataset.rx || '10') * (isMob ? 0.65 : 1.0);
       const ryAmp = parseFloat(el.dataset.ry || '12') * (isMob ? 0.65 : 1.0);
+      const baseRot = parseFloat(el.dataset.baseRot || '0');
       const rot = parseFloat(el.dataset.rot || '0');
       const scPeak = parseFloat(el.dataset.scale || '1.05');
       const mAmp = parseFloat(el.dataset.mouse || '12');
@@ -299,7 +300,7 @@
       const ty = (p * -py) + (curMy * mAmp * 0.8);
       const rx = (p * -rxAmp) + (-curMy * 11);
       const ry = (p * ryAmp) + (curMx * 14);
-      const rz = p * rot;
+      const rz = baseRot + p * rot;
       // Gentle controlled scale surge so slices stay refined and NEVER crowd the bottle
       const sc = 0.94 + (scPeak - 0.94) * pop;
 
