@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=55">
+<link rel="stylesheet" href="assets/site.css?v=56">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -352,20 +352,20 @@
     <!-- Full-bleed desktop canvas / stacked mobile visual stage -->
     <div class="ve-v11-media" aria-hidden="true">
       <div class="ve-v11-stage">
-        <img src="assets/verde-v11-stage-clean.webp" class="ve-v11-bg" alt="" width="1344" height="756" loading="lazy" decoding="async">
+        <img src="assets/verde-v12-stage-clean.webp" class="ve-v11-bg" alt="" width="2016" height="1134" loading="lazy" decoding="async">
         <div class="ve-v11-halo"></div>
 
-        <!-- 4 independent floating banana slices moving at distinct speeds on scroll -->
-        <img src="assets/verde-slice-blur.webp" class="ve-slice ve-slice-blur" data-ve-parallax data-py="-92" data-px="-18" data-rot="-16" data-scale="1.05" alt="" width="94" height="85" loading="lazy" decoding="async">
-        <img src="assets/verde-slice-big.webp" class="ve-slice ve-slice-big" data-ve-parallax data-py="-58" data-px="-10" data-rot="14" data-scale="1.03" alt="" width="141" height="135" loading="lazy" decoding="async">
-        <img src="assets/verde-slice-top.webp" class="ve-slice ve-slice-top" data-ve-parallax data-py="44" data-px="8" data-rot="-18" data-scale="0.98" alt="" width="96" height="97" loading="lazy" decoding="async">
-        <img src="assets/verde-slice-right.webp" class="ve-slice ve-slice-right" data-ve-parallax data-py="-74" data-px="16" data-rot="20" data-scale="1.04" alt="" width="108" height="106" loading="lazy" decoding="async">
+        <!-- 4 independent HD banana slices in true 3D depth planes (popping off the screen on scroll & pointer move) -->
+        <img src="assets/verde-slice-top-hd.webp"   class="ve-slice ve-slice-top"   data-ve-parallax data-py="42"  data-px="10"  data-z="14" data-rx="-10" data-ry="-12" data-rot="-16" data-scale="1.06" data-mouse="9"  data-shadow="8"  alt="" width="176" height="176" loading="lazy" decoding="async">
+        <img src="assets/verde-slice-big-hd.webp"   class="ve-slice ve-slice-big"   data-ve-parallax data-py="-76" data-px="-18" data-z="88"  data-rx="14"  data-ry="18"  data-rot="16"  data-scale="1.18" data-mouse="22" data-shadow="18" alt="" width="282" height="270" loading="lazy" decoding="async">
+        <img src="assets/verde-slice-right-hd.webp" class="ve-slice ve-slice-right" data-ve-parallax data-py="-94" data-px="22"  data-z="72"  data-rx="12"  data-ry="-22" data-rot="22"  data-scale="1.15" data-mouse="18" data-shadow="15" alt="" width="216" height="212" loading="lazy" decoding="async">
+        <img src="assets/verde-slice-blur-hd.webp"  class="ve-slice ve-slice-blur"  data-ve-parallax data-py="-124" data-px="-28" data-z="135" data-rx="18" data-ry="24"  data-rot="-22" data-scale="1.26" data-mouse="30" data-shadow="24" alt="" width="194" height="174" loading="lazy" decoding="async">
 
-        <!-- Real unaltered bottle dead-center in the splash cavity -->
-        <img src="assets/verde-bottle-300ml.webp" class="ve-v11-bottle" alt="Garrafa 300 ml Snack Líquido sabor banana Verde Essência" width="437" height="1063" loading="lazy" decoding="async">
-
-        <!-- Exact bottle-masked foreground creamy splash lip — zero seam -->
-        <img src="assets/verde-v11-front-splash.webp" class="ve-v11-splash-front" alt="" width="1344" height="756" loading="lazy" decoding="async">
+        <!-- Bottle + exact foreground splash grouped together so subtle 3D camera shift keeps ZERO seam -->
+        <div class="ve-v11-bottle-group" data-ve-bottle-group>
+          <img src="assets/verde-bottle-300ml.webp" class="ve-v11-bottle" alt="Garrafa 300 ml Snack Líquido sabor banana Verde Essência" width="437" height="1063" loading="lazy" decoding="async">
+          <img src="assets/verde-v12-front-splash.webp" class="ve-v12-splash-front" alt="" width="2016" height="1134" loading="lazy" decoding="async">
+        </div>
       </div>
     </div>
 
@@ -668,6 +668,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/site.js?v=8"></script>
+  <script src="assets/site.js?v=10"></script>
 </body>
 </html>

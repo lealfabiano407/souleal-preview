@@ -2280,6 +2280,8 @@
   width:auto;
   aspect-ratio:1344 / 756;
   min-width:100%;
+  perspective:1100px;
+  transform-style:preserve-3d;
 }
 @media (min-width: 1580px){
   .ve-v11{
@@ -2315,22 +2317,42 @@
   filter:blur(24px);
   z-index:2;
 }
-/* 4 independent floating banana slices (percentages locked to 1344x756 native frame) */
+/* 4 independent HD floating banana slices popping off the screen in 3D */
 .ve-slice{
   position:absolute;
   height:auto;
   display:block;
   z-index:3;
-  will-change:transform;
+  will-change:transform, filter;
+  transform-origin:50% 50%;
   transform:translate3d(0,0,0);
+  backface-visibility:hidden;
   pointer-events:none;
   user-select:none;
   -webkit-user-drag:none;
 }
-.ve-slice-blur{ left:46.875%; top:59.127%; width:6.994%; z-index:7; }
-.ve-slice-big{  left:51.265%; top:29.101%; width:10.491%; z-index:5; }
-.ve-slice-top{  left:76.488%; top:11.376%; width:7.143%;  z-index:3; }
-.ve-slice-right{left:85.342%; top:29.894%; width:8.036%;  z-index:5; }
+.ve-slice-top{  left:76.488%; top:11.376%; width:6.548%;  z-index:3; }
+.ve-slice-big{  left:51.265%; top:29.101%; width:10.491%; z-index:7; }
+.ve-slice-right{left:85.342%; top:29.894%; width:8.036%;  z-index:7; }
+.ve-slice-blur{ left:46.726%; top:58.995%; width:7.217%;  z-index:9; }
+
+.ve-v11-bottle-group{
+  position:absolute;
+  inset:0;
+  z-index:4;
+  pointer-events:none;
+  will-change:transform;
+}
+.ve-v12-splash-front{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+  z-index:6;
+  pointer-events:none;
+  user-select:none;
+}
 
 /* Real unaltered bottle seated dead-center inside the creamy splash cavity */
 .ve-v11-bottle{
@@ -2348,7 +2370,7 @@
   pointer-events:none;
   user-select:none;
 }
-/* Exact bottle-masked foreground creamy splash lip */
+/* Legacy front splash selector kept unused */
 .ve-v11-splash-front{
   position:absolute;
   inset:0;
@@ -2368,7 +2390,7 @@
   width:56%;
   z-index:8;
   pointer-events:none;
-  background:linear-gradient(90deg, rgba(12,26,18,0.46) 0%, rgba(12,26,18,0.22) 56%, transparent 100%);
+  background:linear-gradient(90deg, rgba(10,24,16,0.22) 0%, rgba(10,24,16,0.08) 46%, transparent 100%);
 }
 
 /* Left editorial column */

@@ -250,47 +250,102 @@
   });
 })();
 
-// 10. Verde Essência v11 — parallax orgânico nas 4 rodelas de banana (PC e celular, GPU 60fps)
+// 10. Verde Essência v12 — efeito 3D real "saltando da tela" (scroll + inclinação do mouse + sombra dinâmica a 60fps)
 (() => {
   const section = document.getElementById('verde-essencia');
   if (!section || !section.classList.contains('ve-v11')) return;
   const layers = Array.from(section.querySelectorAll('[data-ve-parallax]'));
+  const bottleGroup = section.querySelector('[data-ve-bottle-group]');
   if (!layers.length) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduced) return;
 
-  let ticking = false;
-  const apply = () => {
-    ticking = false;
+  const finePointer = window.matchMedia('(pointer: fine)').matches;
+  let targetMx = 0, targetMy = 0;
+  let curMx = 0, curMy = 0;
+  let rafId = null;
+
+  const renderFrame = () => {
+    rafId = null;
     const rect = section.getBoundingClientRect();
     const vh = window.innerHeight || 800;
-    // Normalized progress: 0 when section center aligns with viewport center
-    // -1 when approaching from bottom, +1 when scrolling away upward
+    // Normalized scroll progress: 0 when centered in viewport, +1 entering from bottom, -1 leaving upward
     const raw = (rect.top + rect.height / 2 - vh / 2) / (vh * 0.72 + rect.height * 0.28);
     const p = Math.max(-1.25, Math.min(1.25, raw));
+    // Pop curve peaks cleanly at 1.0 when section is centered in front of the viewer
+    const pop = Math.max(0, 1 - Math.abs(p) * 1.15);
     const isMob = window.matchMedia('(max-width: 900px)').matches;
-    const amp = isMob ? 0.52 : 1.0;
+    const amp = isMob ? 0.54 : 1.0;
+
+    // Smooth mouse lerp on desktop
+    if (finePointer && !isMob) {
+      curMx += (targetMx - curMx) * 0.085;
+      curMy += (targetMy - curMy) * 0.085;
+    } else {
+      curMx = 0; curMy = 0;
+    }
 
     layers.forEach((el) => {
       const py = parseFloat(el.dataset.py || '0') * amp;
       const px = parseFloat(el.dataset.px || '0') * amp;
+      const zMax = parseFloat(el.dataset.z || '40') * (isMob ? 0.65 : 1.0);
+      const rxAmp = parseFloat(el.dataset.rx || '10') * (isMob ? 0.7 : 1.0);
+      const ryAmp = parseFloat(el.dataset.ry || '12') * (isMob ? 0.7 : 1.0);
       const rot = parseFloat(el.dataset.rot || '0');
-      const scBase = parseFloat(el.dataset.scale || '1');
-      // As user scrolls DOWN (p goes from +1 -> 0 -> -1), invert sign so slices glide naturally
-      const ty = p * -py;
-      const tx = p * -px;
-      const r = p * rot;
-      const sc = 1 + (scBase - 1) * Math.max(0, 1 - Math.abs(p));
-      el.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0) rotate(${r.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+      const scPeak = parseFloat(el.dataset.scale || '1.08');
+      const mAmp = parseFloat(el.dataset.mouse || '14');
+      const shBase = parseFloat(el.dataset.shadow || '14');
+
+      // Depth surges forward cleanly toward the viewer as section centers!
+      const tz = Math.max(6, (pop * zMax) + (1 - Math.abs(p)) * 8);
+      const tx = (p * -px) + (curMx * mAmp);
+      const ty = (p * -py) + (curMy * mAmp * 0.85);
+      const rx = (p * -rxAmp) + (-curMy * 14);
+      const ry = (p * ryAmp) + (curMx * 18);
+      const rz = p * rot;
+      // Smooth scale pop: slightly recessed entering/exiting, boldly jumping out when centered!
+      const sc = 0.92 + (scPeak - 0.92) * pop;
+
+      // Dynamic realistic studio drop shadow grows softer/further as slice jumps forward off the wall
+      const shX = (6 + pop * shBase * 0.55) - curMx * 10;
+      const shY = (8 + pop * shBase * 1.15) - curMy * 10;
+      const shBlur = 10 + pop * shBase * 1.15;
+      const shOp = (0.30 + pop * 0.14).toFixed(2);
+
+      el.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, ${tz.toFixed(1)}px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+      el.style.filter = `drop-shadow(${shX.toFixed(1)}px ${shY.toFixed(1)}px ${shBlur.toFixed(1)}px rgba(5,16,9,${shOp}))`;
     });
-  };
-  const onScroll = () => {
-    if (!ticking) {
-      ticking = true;
-      requestAnimationFrame(apply);
+
+    // Subtle grounded micro-shift on bottle + foreground splash together (zero seam!)
+    if (bottleGroup) {
+      const bx = curMx * -5;
+      const by = (p * -8 * amp) + (curMy * -4);
+      bottleGroup.style.transform = `translate3d(${bx.toFixed(2)}px, ${by.toFixed(2)}px, 0)`;
+    }
+
+    // Keep animating smoothly while pointer eases toward target
+    if (finePointer && !isMob && (Math.abs(targetMx - curMx) > 0.002 || Math.abs(targetMy - curMy) > 0.002)) {
+      rafId = requestAnimationFrame(renderFrame);
     }
   };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll, { passive: true });
-  apply();
+
+  const schedule = () => {
+    if (!rafId) rafId = requestAnimationFrame(renderFrame);
+  };
+
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  if (finePointer) {
+    section.addEventListener('mousemove', (e) => {
+      const r = section.getBoundingClientRect();
+      targetMx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      targetMy = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      schedule();
+    }, { passive: true });
+    section.addEventListener('mouseleave', () => {
+      targetMx = 0; targetMy = 0;
+      schedule();
+    }, { passive: true });
+  }
+  schedule();
 })();
