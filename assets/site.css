@@ -4388,9 +4388,8 @@
 }
 
 /* =========================================================
-   TRANSIÇÕES DISTINTAS (sem repetir onda em sequência!)
-   - Verde Essência -> Kidzz: Diagonal arquitetônica limpa sobre céu real
-   - Kidzz -> Chips King: Arco convexo da colina dourada sobre azul real
+   TRANSIÇÕES DIAGONAIS (VE -> Kidzz e Kidzz -> Chips King)
+   Mantendo a altura útil total de Kidzz e Chips King sem perda!
    ========================================================= */
 .ve-clip-wrap{
   position:relative;
@@ -4408,36 +4407,41 @@
   position:relative;
   z-index:14;
   width:100%;
-  margin-top:-76px;
+  margin-top:-66px;
   filter:drop-shadow(0 14px 28px rgba(4, 18, 30, 0.24));
 }
 .kz-clip-wrap .kz-stage{
-  padding-top:74px;
-  padding-bottom:26px;
-  clip-path:url(#kzArchClip);
+  min-height:calc(clamp(650px, 72vw, 720px) + 66px + 60px);
+  padding-top:66px;
+  padding-bottom:60px;
+  clip-path:polygon(0 0, 100% 0, 100% 93.5%, 0 100%);
+}
+.kz-clip-wrap .kz-layout{
+  padding-bottom:76px;
 }
 .kz-clip-wrap .bk-wave-bottom{ display:none; }
-/* Keep golden hills solid right through the clipped bottom arch */
+/* Keep golden hills solid right through the bottom diagonal edge */
 .kz-clip-wrap .kz-ground-back{
   left:-18%;
   right:-18%;
   bottom:-104px;
-  height:286px;
+  height:326px;
 }
 .kz-clip-wrap .kz-ground{
   left:-18%;
   right:-18%;
   bottom:-114px;
-  height:278px;
+  height:316px;
 }
 
 .ck-rec-bridge{
   position:relative;
   z-index:12;
-  margin-top:-76px;
+  margin-top:-68px;
 }
 .ck-rec-bridge .ck-stage{
-  padding-top:76px;
+  min-height:clamp(728px, calc(100svh - 72px + 68px), 1148px);
+  padding-top:68px;
 }
 
 @media (max-width:900px){
@@ -4449,26 +4453,31 @@
     margin-top:-52px;
   }
   .kz-clip-wrap .kz-stage{
+    min-height:auto;
     padding-top:56px;
-    padding-bottom:32px;
-    clip-path:url(#kzArchClipMob);
+    padding-bottom:64px;
+    clip-path:polygon(0 0, 100% 0, 100% 95.8%, 0 100%);
+  }
+  .kz-clip-wrap .kz-layout{
+    padding-bottom:46px;
   }
   .kz-clip-wrap .kz-ground-back{
     left:-55%;
     right:-55%;
     bottom:-112px;
-    height:262px;
+    height:300px;
   }
   .kz-clip-wrap .kz-ground{
     left:-55%;
     right:-55%;
     bottom:-120px;
-    height:254px;
+    height:292px;
   }
   .ck-rec-bridge{
     margin-top:-54px;
   }
   .ck-rec-bridge .ck-stage{
-    padding-top:64px;
+    min-height:auto;
+    padding-top:66px;
   }
 }
