@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=57">
+<link rel="stylesheet" href="assets/site.css?v=61">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -132,6 +132,7 @@
       <nav class="nav" aria-label="Principal">
         <a href="quem-somos/">Quem Somos</a>
         <a href="produtos/">Produtos e Marcas</a>
+        <a href="#receitas">Receitas</a>
         <a href="contato/">Contato</a>
       </nav>
       <div class="topbar-right">
@@ -148,6 +149,7 @@
     <div class="mobile-drawer" id="mobile-drawer" aria-label="Menu móvel">
       <a href="quem-somos/">Quem Somos</a>
       <a href="produtos/">Produtos e Marcas</a>
+      <a href="#receitas">Receitas</a>
       <a href="contato/">Contato</a>
       <a href="https://wa.me/5551996015945" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp →</a>
     </div>
@@ -551,10 +553,75 @@
     <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20a%20linha%20Chips%20King." target="_blank" rel="noopener noreferrer" class="ck-3-cta">Solicitar cotação →</a>
   </section>
 
+  <!-- TRANSIÇÃO 3D EM CORTINA (Chips King #11446C -> Mesa de Receitas travertino) -->
+  <div class="rec-curtain-wrap" id="receitas">
+    <!-- Camada de trás (sticky): continuação natural do azul do Chips King com selo Leal inclinado -->
+    <div class="rec-curtain-back" aria-hidden="true">
+      <div class="rec-origin-card">
+        <div class="rec-origin-left">
+          <p class="rec-origin-kicker"><i></i>Origem Leal</p>
+          <p class="rec-origin-title">Da colheita<br><em>à sua cozinha.</em></p>
+        </div>
+        <div class="rec-gold-seal">
+          <b>Três<br>Cachoeiras</b>
+          <span>Rio Grande do Sul</span>
+        </div>
+        <div class="rec-banana-fan">
+          <img src="assets/banana-prata.webp" class="rbf-1" alt="" width="480" height="480" decoding="async">
+          <img src="assets/banana-maca.webp" class="rbf-2" alt="" width="480" height="480" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <!-- Camada da frente (desliza limpa por cima do card azul ao rolar = efeito 3D real!) -->
+    <section class="rec-front" aria-label="Nossa Cozinha e Receitas com Banana">
+      <div class="rec-hero">
+        <img src="assets/receitas-mesa-real.webp" class="rec-hero-img" alt="Mesa de travertino com pão de banana caseiro, mel, bananas prata, chips dourados e bowl de granola" width="1680" height="945" loading="lazy" decoding="async">
+        <div class="rec-hero-glow" aria-hidden="true"></div>
+        <div class="rec-hero-copy reveal">
+          <p class="rec-eyebrow">Nossa cozinha · Da raiz à mesa</p>
+          <h2 class="rec-title">Feita para entrar<br><span>na sua rotina.</span></h2>
+          <p class="rec-lead">Café da manhã, lancheira ou pausa da tarde — receitas simples com as bananas e marcas da Leal.</p>
+          <a href="#receitas-lista" class="rec-cta">Explorar receitas →</a>
+        </div>
+      </div>
+
+      <!-- Faixa editorial enxuta com 3 receitas ligando Verde Essência, Banana Kids e Chips King -->
+      <div class="rec-strip" id="receitas-lista">
+        <div class="rec-strip-inner">
+          <div class="rec-strip-head">
+            <span class="rec-strip-kicker">Sugestões rápidas</span>
+            <p class="rec-strip-note">As marcas da Leal no dia a dia</p>
+          </div>
+          <div class="rec-cards">
+            <article class="rec-card">
+              <div class="rec-card-img"><img src="assets/rec-bowl.webp" alt="Bowl cremoso de banana com granola e Verde Essência" loading="lazy" decoding="async"></div>
+              <div class="rec-card-meta"><span>10 min</span><b>·</b><span>Verde Essência</span></div>
+              <h3>Bowl da manhã</h3>
+              <p>Base cremosa de banana gelada com granola crocante e rodelas frescas.</p>
+            </article>
+            <article class="rec-card">
+              <div class="rec-card-img"><img src="assets/rec-kids.webp" alt="Lancheira prática com Banana Kids" loading="lazy" decoding="async"></div>
+              <div class="rec-card-meta"><span>5 min</span><b>·</b><span>Banana Kids</span></div>
+              <h3>Lancheira sem briga</h3>
+              <p>Porção certa para a escola: prática de abrir, doce na medida e natural.</p>
+            </article>
+            <article class="rec-card">
+              <div class="rec-card-img"><img src="assets/rec-chips.webp" alt="Chips King servidos com dip cremoso caseiro" loading="lazy" decoding="async"></div>
+              <div class="rec-card-meta"><span>15 min</span><b>·</b><span>Chips King</span></div>
+              <h3>Chips com dip caseiro</h3>
+              <p>Crocância dourada combinada com pasta leve de ervas para o fim de tarde.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
   <section class="act-sabor" id="sabor-mais">
     <svg class="wave-over ck-wave-bottom" viewBox="0 0 1280 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <path d="M0,0 L1280,0 L1280,54 C830,16 350,82 0,46 Z" fill="#C9A45C"/>
-      <path d="M0,0 L1280,0 L1280,44 C820,4 340,74 0,34 Z" fill="#11446C"/>
+      <path d="M0,0 L1280,0 L1280,44 C820,4 340,74 0,34 Z" fill="#EAE2D3"/>
     </svg>
     <div class="sabor-inner-frame"></div>
     <p class="kicker">Linha premium</p>
@@ -643,6 +710,7 @@
       <a href="verde-essencia/">Verde Essência</a>
       <a href="kidzz/">Kidzz</a>
       <a href="chips-king/">Chips King</a>
+      <a href="#receitas">Receitas</a>
       <a href="contato/">Contato</a>
     </nav>
     <div class="footer-bottom-row">
