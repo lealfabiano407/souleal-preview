@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=61">
+<link rel="stylesheet" href="assets/site.css?v=63">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -533,51 +533,31 @@
     </svg>
   </section>
 
-  <section class="ck-3-caption-band">
-    <div class="ck-3-copy reveal">
-      <h2 class="ck-3-slogan">
-        <span class="ck-3-script">Crocância</span>
-        <span class="real-spot">
-          <svg class="crown-gold" viewBox="0 0 80 46" xmlns="http://www.w3.org/2000/svg">
-            <path d="M6 40 L12 12 L27 25 L40 5 L53 25 L68 12 L74 40 Z" fill="#FFD24A" stroke="#FFF4C8" stroke-width="2" stroke-linejoin="round"/>
-            <circle cx="12" cy="9" r="3.5" fill="#FFF4C8"/>
-            <circle cx="40" cy="3.5" r="4" fill="#FFF4C8"/>
-            <circle cx="68" cy="9" r="3.5" fill="#FFF4C8"/>
-          </svg>
-          REAL
-        </span>
-        <span class="ck-3-sub">a cada mordida.</span>
-      </h2>
-      <p class="ck-3-note">Leve, dourada e gostosa • pronta para qualquer pausa do dia.</p>
-    </div>
-    <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20a%20linha%20Chips%20King." target="_blank" rel="noopener noreferrer" class="ck-3-cta">Solicitar cotação →</a>
-  </section>
-
-  <!-- TRANSIÇÃO 3D EM CORTINA (Chips King #11446C -> Mesa de Receitas travertino) -->
-  <div class="rec-curtain-wrap" id="receitas">
-    <!-- Camada de trás (sticky): continuação natural do azul do Chips King com selo Leal inclinado -->
-    <div class="rec-curtain-back" aria-hidden="true">
-      <div class="rec-origin-card">
-        <div class="rec-origin-left">
-          <p class="rec-origin-kicker"><i></i>Origem Leal</p>
-          <p class="rec-origin-title">Da colheita<br><em>à sua cozinha.</em></p>
-        </div>
-        <div class="rec-gold-seal">
-          <b>Três<br>Cachoeiras</b>
-          <span>Rio Grande do Sul</span>
-        </div>
-        <div class="rec-banana-fan">
-          <img src="assets/banana-prata.webp" class="rbf-1" alt="" width="480" height="480" decoding="async">
-          <img src="assets/banana-maca.webp" class="rbf-2" alt="" width="480" height="480" decoding="async">
-        </div>
+  <div class="ck-rec-bridge">
+    <section class="ck-3-caption-band">
+      <div class="ck-3-copy reveal">
+        <h2 class="ck-3-slogan">
+          <span class="ck-3-script">Crocância</span>
+          <span class="real-spot">
+            <svg class="crown-gold" viewBox="0 0 80 46" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 40 L12 12 L27 25 L40 5 L53 25 L68 12 L74 40 Z" fill="#FFD24A" stroke="#FFF4C8" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="12" cy="9" r="3.5" fill="#FFF4C8"/>
+              <circle cx="40" cy="3.5" r="4" fill="#FFF4C8"/>
+              <circle cx="68" cy="9" r="3.5" fill="#FFF4C8"/>
+            </svg>
+            REAL
+          </span>
+          <span class="ck-3-sub">a cada mordida.</span>
+        </h2>
+        <p class="ck-3-note">Leve, dourada e gostosa • pronta para qualquer pausa do dia.</p>
       </div>
-    </div>
+      <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20a%20linha%20Chips%20King." target="_blank" rel="noopener noreferrer" class="ck-3-cta">Solicitar cotação →</a>
+    </section>
 
-    <!-- Camada da frente (desliza limpa por cima do card azul ao rolar = efeito 3D real!) -->
-    <section class="rec-front" aria-label="Nossa Cozinha e Receitas com Banana">
-      <div class="rec-hero">
-        <img src="assets/receitas-mesa-real.webp" class="rec-hero-img" alt="Mesa de travertino com pão de banana caseiro, mel, bananas prata, chips dourados e bowl de granola" width="1680" height="945" loading="lazy" decoding="async">
-        <div class="rec-hero-glow" aria-hidden="true"></div>
+    <!-- RECEITAS: Prancha real de madeira maciça borda viva deslizando em 3D direto sobre o Chips King -->
+    <section class="rec-slab-section" id="receitas" aria-label="Nossa Cozinha e Receitas com Banana">
+      <div class="rec-slab-stage">
+        <img src="assets/receitas-prancha-real.webp" class="rec-slab-img" alt="Prancha maciça de madeira com borda viva, bananas prata, café, bolo de banana, guardanapo azul, bowl de iogurte com granola e chips dourados" width="1920" height="884" loading="lazy" decoding="async">
         <div class="rec-hero-copy reveal">
           <p class="rec-eyebrow">Nossa cozinha · Da raiz à mesa</p>
           <h2 class="rec-title">Feita para entrar<br><span>na sua rotina.</span></h2>
