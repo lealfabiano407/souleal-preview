@@ -2975,18 +2975,18 @@
     left:-45%;
     right:-45%;
     bottom:-132px;
-    height:230px;
+    height:218px;
   }
   .kz-ground{
     left:-42%;
     right:-42%;
     bottom:-138px;
-    height:224px;
+    height:212px;
   }
   .kz-layout{
     grid-template-columns:1fr;
-    padding:54px 22px 0;
-    gap:18px;
+    padding:34px 20px 26px;
+    gap:12px;
     text-align:center;
   }
   .kz-left{
@@ -2995,65 +2995,69 @@
     order:1;
   }
   .kz-brand-head{
-    width:min(246px, 68vw);
-    margin:0 auto 12px;
+    width:min(206px, 58vw);
+    margin:0 auto 8px;
   }
-  .kz-kicker{ font-size:10.5px; margin-bottom:8px; }
-  .kz-title{ font-size:34px; margin-bottom:10px; }
-  .kz-copy{ font-size:15px; max-width:320px; margin:0 auto 18px; }
+  .kz-kicker{ font-size:10px; margin-bottom:5px; }
+  .kz-title{ font-size:30px; margin-bottom:8px; }
+  .kz-copy{ font-size:14px; line-height:1.42; max-width:308px; margin:0 auto 14px; }
   .kz-actions{
     justify-content:center;
-    gap:16px;
+    gap:14px;
+  }
+  .kz-cta{
+    padding:11px 22px;
+    font-size:13.5px;
   }
   .kz-right{
     order:2;
     position:relative;
     z-index:7;
-    padding-top:4px;
+    padding-top:2px;
     height:auto;
     display:flex;
     justify-content:center;
   }
   .kz-bk-card{
     width:auto;
-    max-width:min(330px, 92vw);
+    max-width:min(316px, 90vw);
   }
   .kz-bk-wavy-wrap{ display:none; }
   .kz-bk-desk-text{ display:none; }
   .kz-bk-mob-text{
     display:block;
     font-family:'Inter',sans-serif;
-    font-size:12px;
+    font-size:11.5px;
     font-weight:600;
-    line-height:1.25;
+    line-height:1.22;
     color:#0F5680;
   }
   .kz-bk-mob-text strong{
     font-family:'Bricolage Grotesque','Inter',sans-serif;
-    font-size:14.5px;
+    font-size:14px;
     font-weight:800;
     color:#143E28;
     display:inline;
   }
   .kz-bk-pill{
     margin-top:0;
-    padding:10px 18px 10px 14px;
-    gap:12px;
+    padding:8px 16px 8px 12px;
+    gap:10px;
     border-radius:999px;
   }
-  .kz-bk-mini-logo{ height:34px; }
+  .kz-bk-mini-logo{ height:30px; }
   .kz-center{
     order:3;
     height:auto;
     padding:0;
-    margin-top:8px;
-    margin-bottom:-2px;
+    margin-top:6px;
+    margin-bottom:0;
     display:flex;
     align-items:flex-end;
     justify-content:center;
     z-index:6;
   }
-  .kz-squad-stage{ width:min(400px, 98%); }
+  .kz-squad-stage{ width:min(350px, 94%); }
   .kz-stage .bk-wave-bottom{ height:30px; }
 }
 
