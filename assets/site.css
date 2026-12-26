@@ -4388,18 +4388,20 @@
 }
 
 /* =========================================================
-   TRANSIÇÕES DIAGONAIS (VE -> Kidzz e Kidzz -> Chips King)
-   Mantendo a altura útil total de Kidzz e Chips King sem perda!
+   CORTES RETOS EDITORIAIS (VE -> Kidzz e Kidzz -> Chips King)
+   Acabamento limpo nível Zespri: bordas retas, sombra sutil
+   somente para baixo e altura natural preservada.
    ========================================================= */
 .ve-clip-wrap{
   position:relative;
   z-index:16;
   width:100%;
-  filter:drop-shadow(0 12px 24px rgba(10, 46, 70, 0.18));
+  filter:none;
 }
 .ve-clip-wrap .ve-v11{
-  clip-path:polygon(0 0, 100% 0, 100% 93.5%, 0 100%);
-  padding-bottom:46px;
+  clip-path:none;
+  padding-bottom:0;
+  box-shadow:0 16px 34px -14px rgba(10, 46, 70, 0.24);
 }
 .ve-clip-wrap .ve-v11-wave-bot{ display:none; }
 
@@ -4407,77 +4409,47 @@
   position:relative;
   z-index:14;
   width:100%;
-  margin-top:-66px;
-  filter:drop-shadow(0 14px 28px rgba(4, 18, 30, 0.24));
+  margin-top:0;
+  filter:none;
 }
 .kz-clip-wrap .kz-stage{
-  min-height:calc(clamp(650px, 72vw, 720px) + 66px + 60px);
-  padding-top:66px;
-  padding-bottom:60px;
-  clip-path:polygon(0 0, 100% 0, 100% 93.5%, 0 100%);
-}
-.kz-clip-wrap .kz-layout{
-  padding-bottom:76px;
+  min-height:clamp(650px, 72vw, 720px);
+  padding-top:0;
+  padding-bottom:0;
+  clip-path:none;
+  box-shadow:0 16px 34px -14px rgba(4, 18, 30, 0.28);
 }
 .kz-clip-wrap .bk-wave-bottom{ display:none; }
-/* Keep golden hills solid right through the bottom diagonal edge */
-.kz-clip-wrap .kz-ground-back{
-  left:-18%;
-  right:-18%;
-  bottom:-104px;
-  height:326px;
-}
-.kz-clip-wrap .kz-ground{
-  left:-18%;
-  right:-18%;
-  bottom:-114px;
-  height:316px;
-}
 
 .ck-rec-bridge{
   position:relative;
   z-index:12;
-  margin-top:-68px;
+  margin-top:0;
 }
 .ck-rec-bridge .ck-stage{
-  min-height:clamp(728px, calc(100svh - 72px + 68px), 1148px);
-  padding-top:68px;
+  min-height:clamp(660px, calc(100svh - 72px), 1080px);
+  padding-top:0;
 }
 
 @media (max-width:900px){
   .ve-clip-wrap .ve-v11{
-    clip-path:polygon(0 0, 100% 0, 100% 95.8%, 0 100%);
+    clip-path:none;
     padding-bottom:0;
   }
   .kz-clip-wrap{
-    margin-top:-52px;
+    margin-top:0;
   }
   .kz-clip-wrap .kz-stage{
     min-height:auto;
-    padding-top:56px;
-    padding-bottom:64px;
-    clip-path:polygon(0 0, 100% 0, 100% 95.8%, 0 100%);
-  }
-  .kz-clip-wrap .kz-layout{
-    padding-bottom:46px;
-  }
-  .kz-clip-wrap .kz-ground-back{
-    left:-55%;
-    right:-55%;
-    bottom:-112px;
-    height:300px;
-  }
-  .kz-clip-wrap .kz-ground{
-    left:-55%;
-    right:-55%;
-    bottom:-120px;
-    height:292px;
+    padding-top:0;
+    padding-bottom:0;
+    clip-path:none;
   }
   .ck-rec-bridge{
-    margin-top:-54px;
+    margin-top:0;
   }
   .ck-rec-bridge .ck-stage{
     min-height:auto;
-    padding-top:66px;
+    padding-top:0;
   }
 }
