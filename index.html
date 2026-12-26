@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=73">
+<link rel="stylesheet" href="assets/site.css?v=74">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -385,15 +385,15 @@
     </svg>
   </section>
 
-  <!-- KIDZZ D2 ZESPRI 3D: 1 dobra única com turminha 3D acenando 5x + card Banana Kids no canto superior direito -->
+  <!-- KIDZZ D2 ZESPRI 3D: 1 dobra limpa com parallax 3D em 4 planos (sem nuvens, sem sol, sem recorte de braço) -->
   <section class="kz-stage" id="kidzz" aria-label="Kidzz — Linha infantil e Banana Kids">
     <div class="kz-grain" aria-hidden="true"></div>
-    <div class="kz-ground-back" aria-hidden="true"></div>
-    <div class="kz-ground" aria-hidden="true"></div>
+    <div class="kz-ground-back" data-kz-parallax data-kz-py="20" data-kz-mx="7" data-kz-my="3" aria-hidden="true"></div>
+    <div class="kz-ground" data-kz-parallax data-kz-py="38" data-kz-mx="12" data-kz-my="5" aria-hidden="true"></div>
 
     <div class="kz-layout">
       <!-- ESQUERDA: Marca principal Kidzz com LINHA INFANTIL centralizado (sem traço amarelo) -->
-      <div class="kz-left reveal">
+      <div class="kz-left reveal" data-kz-parallax data-kz-py="14" data-kz-mx="5" data-kz-my="2">
         <div class="kz-brand-head">
           <p class="kz-kicker">Linha infantil</p>
           <img src="assets/kidzz-logo-hd.webp" alt="Kidzz" class="kz-logo" width="1600" height="1048" loading="eager" decoding="sync">
@@ -406,9 +406,9 @@
         </div>
       </div>
 
-      <!-- CENTRO: Turminha 3D fosca com sombras reais sob cada sola + braço principal acenando 5 vezes -->
+      <!-- CENTRO: Turminha 3D unificada (100% íntegra) com sombras reais travadas em cada sola -->
       <div class="kz-center">
-        <div class="kz-squad-stage" role="button" tabindex="0" aria-label="Fazer a banana principal acenar cinco vezes">
+        <div class="kz-squad-stage" data-kz-parallax data-kz-py="40" data-kz-mx="16" data-kz-my="6">
           <div class="kz-sh-group" aria-hidden="true"></div>
           <div class="kz-sh-cast kz-c-l1" aria-hidden="true"></div>
           <div class="kz-sh-cast kz-c-l2" aria-hidden="true"></div>
@@ -425,14 +425,12 @@
           <div class="kz-sh-ao kz-a-r1b" aria-hidden="true"></div>
           <div class="kz-sh-ao kz-a-r2a" aria-hidden="true"></div>
           <div class="kz-sh-ao kz-a-r2b" aria-hidden="true"></div>
-          <img src="assets/kidzz-squad-3d-body.webp?v=2" alt="Turminha de bananas Kidzz" class="kz-body" width="1106" height="784" loading="eager" decoding="sync">
-          <img src="assets/kidzz-squad-3d-arm.webp?v=2" alt="" aria-hidden="true" class="kz-arm" width="1106" height="784" loading="eager" decoding="sync">
-          <img src="assets/kidzz-squad-3d-strap.webp?v=2" alt="" aria-hidden="true" class="kz-strap" width="1106" height="784" loading="eager" decoding="sync">
+          <img src="assets/kidzz-squad-3d.webp" alt="Turminha de bananas Kidzz" class="kz-body" width="1106" height="784" loading="eager" decoding="sync">
         </div>
       </div>
 
-      <!-- CANTO SUPERIOR DIREITO: Convite integrado Banana Kids na moldura ondulada original -->
-      <div class="kz-right reveal">
+      <!-- CANTO SUPERIOR DIREITO: Convite integrado Banana Kids flutuando em plano frontal -->
+      <div class="kz-right reveal" data-kz-parallax data-kz-py="-46" data-kz-rot="3" data-kz-mx="22" data-kz-my="9">
         <a href="kidzz/#banana-kids" class="kz-bk-card" aria-label="Conheça também Banana Kids — ver apresentação completa">
           <div class="kz-bk-wavy-wrap">
             <svg class="kz-bk-wavy-svg" viewBox="0 0 600 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -677,6 +675,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/site.js?v=15"></script>
+  <script src="assets/site.js?v=16"></script>
 </body>
 </html>

@@ -192,7 +192,7 @@
   }
 
   // 8. Kidzz banana squad wave (5x) on scroll enter, hover, click/tap & keyboard
-  const squadWraps = document.querySelectorAll('.banana-squad-center, .kz-squad-stage');
+  const squadWraps = document.querySelectorAll('.banana-squad-center');
   if (squadWraps.length && !reduceMotion) {
     const triggerWave = (wrap) => {
       wrap.classList.remove('is-waving');
@@ -343,6 +343,74 @@
 
       el.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, ${tz.toFixed(1)}px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
       el.style.filter = `drop-shadow(${shX.toFixed(1)}px ${shY.toFixed(1)}px ${shBlur.toFixed(1)}px rgba(5,16,9,${shOp}))`;
+    });
+
+    if (finePointer && !isMob && (Math.abs(targetMx - curMx) > 0.002 || Math.abs(targetMy - curMy) > 0.002)) {
+      rafId = requestAnimationFrame(renderFrame);
+    }
+  };
+
+  const schedule = () => { if (!rafId) rafId = requestAnimationFrame(renderFrame); };
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule, { passive: true });
+  if (finePointer) {
+    section.addEventListener('mousemove', (e) => {
+      const r = section.getBoundingClientRect();
+      targetMx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      targetMy = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      schedule();
+    }, { passive: true });
+    section.addEventListener('mouseleave', () => {
+      targetMx = 0; targetMy = 0;
+      schedule();
+    }, { passive: true });
+  }
+  schedule();
+})();
+
+// 11. Kidzz — Maquete 3D limpa em 4 planos no scroll (+ leve paralaxe de mouse no PC; sem nuvens, sem sol, sem recorte)
+(() => {
+  const section = document.getElementById('kidzz');
+  if (!section || !section.classList.contains('kz-stage')) return;
+  const layers = Array.from(section.querySelectorAll('[data-kz-parallax]'));
+  if (!layers.length) return;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) return;
+
+  const finePointer = window.matchMedia('(pointer: fine)').matches;
+  let targetMx = 0, targetMy = 0;
+  let curMx = 0, curMy = 0;
+  let rafId = null;
+
+  const renderFrame = () => {
+    rafId = null;
+    const rect = section.getBoundingClientRect();
+    const vh = window.innerHeight || 820;
+    const raw = (rect.top + rect.height / 2 - vh / 2) / (vh * 0.65 + rect.height * 0.25);
+    const p = Math.max(-1.05, Math.min(1.05, raw));
+    const isMob = window.matchMedia('(max-width: 900px)').matches;
+    const amp = isMob ? 0.45 : 1.0;
+
+    if (finePointer && !isMob) {
+      curMx += (targetMx - curMx) * 0.08;
+      curMy += (targetMy - curMy) * 0.08;
+    } else {
+      curMx = 0; curMy = 0;
+    }
+
+    layers.forEach((el) => {
+      const py = parseFloat(el.dataset.kzPy || '0') * amp;
+      const rotAmp = parseFloat(el.dataset.kzRot || '0') * (isMob ? 0.4 : 1.0);
+      const mxAmp = parseFloat(el.dataset.kzMx || '0') * (isMob ? 0 : 1);
+      const myAmp = parseFloat(el.dataset.kzMy || '0') * (isMob ? 0 : 1);
+
+      const tx = curMx * mxAmp;
+      const ty = p * -py + curMy * myAmp;
+      const rz = p * rotAmp + curMx * (rotAmp ? 0.8 : 0);
+
+      el.style.transform = rz
+        ? `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0) rotate(${rz.toFixed(2)}deg)`
+        : `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, 0)`;
     });
 
     if (finePointer && !isMob && (Math.abs(targetMx - curMx) > 0.002 || Math.abs(targetMy - curMy) > 0.002)) {
