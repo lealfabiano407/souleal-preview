@@ -191,8 +191,8 @@
     }
   }
 
-  // 8. Kidzz banana squad wave + gentle sway on scroll (and click/tap)
-  const squadWraps = document.querySelectorAll('.banana-squad-center');
+  // 8. Kidzz banana squad wave (5x) on scroll enter, hover, click/tap & keyboard
+  const squadWraps = document.querySelectorAll('.banana-squad-center, .kz-squad-stage');
   if (squadWraps.length && !reduceMotion) {
     const triggerWave = (wrap) => {
       wrap.classList.remove('is-waving');
@@ -201,9 +201,20 @@
     };
     squadWraps.forEach((wrap) => {
       wrap.addEventListener('animationend', (e) => {
-        if (e.animationName === 'kidzzArmWave') wrap.classList.remove('is-waving');
+        if (e.animationName === 'kidzzArmWave' || e.animationName === 'kzArmWave5') {
+          wrap.classList.remove('is-waving');
+        }
       });
       wrap.addEventListener('click', () => triggerWave(wrap));
+      wrap.addEventListener('mouseenter', () => {
+        if (!wrap.classList.contains('is-waving')) triggerWave(wrap);
+      });
+      wrap.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          triggerWave(wrap);
+        }
+      });
     });
     if ('IntersectionObserver' in window) {
       const waveTimers = new WeakMap();
