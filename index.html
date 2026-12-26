@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=84">
+<link rel="stylesheet" href="assets/site.css?v=85">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -518,33 +518,21 @@
             <p class="rec-gal-kicker">Sugestões rápidas</p>
             <h3 class="rec-gal-title">Receitas com banana <em>no seu dia.</em></h3>
           </div>
-          <p class="rec-gal-note">As marcas da Leal na mesa</p>
+          <a href="receitas/" class="rec-gal-all">Ver todas as receitas <span aria-hidden="true">→</span></a>
         </div>
         <div class="rec-gal-cols">
-          <article class="rec-gal-col">
-            <div class="rec-gal-photo"><img src="assets/rec-bowl.webp" alt="Bowl cremoso de banana com granola, mel e Verde Essência" width="1152" height="864" loading="lazy" decoding="async"></div>
-            <div class="rec-gal-cap">
-              <div class="rec-gal-meta">10 min · Verde Essência</div>
-              <h4>Bowl da manhã</h4>
-              <p>Iogurte cremoso, granola crocante, mel e rodelas frescas.</p>
-            </div>
-          </article>
-          <article class="rec-gal-col">
-            <div class="rec-gal-photo"><img src="assets/rec-kids.webp" alt="Mordidas de banana com pasta de amendoim, chocolate meio amargo e aveia para a lancheira" width="1152" height="864" loading="lazy" decoding="async"></div>
-            <div class="rec-gal-cap">
-              <div class="rec-gal-meta">5 min · Banana Kids</div>
-              <h4>Mordidas da lancheira</h4>
-              <p>Banana com pasta de amendoim, chocolate meio amargo e aveia.</p>
-            </div>
-          </article>
-          <article class="rec-gal-col">
-            <div class="rec-gal-photo"><img src="assets/rec-chips.webp" alt="Chips King dourados servidos com dip cremoso de ervas" width="1152" height="864" loading="lazy" decoding="async"></div>
-            <div class="rec-gal-cap">
-              <div class="rec-gal-meta">15 min · Chips King</div>
-              <h4>Chips com dip caseiro</h4>
-              <p>Crocância dourada com pasta leve de ervas e azeite.</p>
-            </div>
-          </article>
+          <a href="receitas/#bowl-da-manha" class="rec-gal-col" aria-label="Ver receita Bowl da manhã (10 min)">
+            <img src="assets/rec-bowl.webp" alt="Bowl cremoso de banana com granola, mel e Verde Essência" width="1152" height="864" loading="lazy" decoding="async">
+            <span class="rec-gal-pill"><strong>Bowl da manhã</strong><b>·</b><span>10 min</span></span>
+          </a>
+          <a href="receitas/#mordidas-da-lancheira" class="rec-gal-col" aria-label="Ver receita Mordidas da lancheira (5 min)">
+            <img src="assets/rec-kids.webp" alt="Mordidas de banana com pasta de amendoim, chocolate meio amargo e aveia para a lancheira" width="1152" height="864" loading="lazy" decoding="async">
+            <span class="rec-gal-pill"><strong>Mordidas da lancheira</strong><b>·</b><span>5 min</span></span>
+          </a>
+          <a href="receitas/#chips-com-dip" class="rec-gal-col" aria-label="Ver receita Chips com dip caseiro (15 min)">
+            <img src="assets/rec-chips.webp" alt="Chips King dourados servidos com dip cremoso de ervas" width="1152" height="864" loading="lazy" decoding="async">
+            <span class="rec-gal-pill"><strong>Chips com dip caseiro</strong><b>·</b><span>15 min</span></span>
+          </a>
         </div>
       </div>
     </section>
