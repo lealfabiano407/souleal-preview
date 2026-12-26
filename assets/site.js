@@ -132,7 +132,7 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
   }
 
-  // 7. Chips King eagle wink ONLY on direct hover/pointerenter, tap/click, or keyboard (no auto-blink loop)
+  // 7. Chips King eagle wink: ONCE when the stage locks cleanly in frame, then ONLY on direct hover/tap/click/keyboard
   const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const eagleWraps = document.querySelectorAll('.ck-eagle-wrap');
   if (eagleWraps.length && !reduceMotion) {
@@ -158,6 +158,53 @@
           triggerWink();
         }
       });
+
+      // One-shot arrival wink when #chips-king finishes scrolling and locks in frame
+      const stage = wrap.closest('.ck-stage');
+      const bridge = stage && stage.closest('.ck-rec-bridge');
+      if (stage && bridge) {
+        let arrivalDone = false;
+        let arrivalTimer = null;
+        const slab = bridge.querySelector('.rec-slab-section');
+        const ctas = stage.querySelector('.ck-stage-actions');
+        const cleanup = () => {
+          window.removeEventListener('scroll', checkFramed);
+          window.removeEventListener('resize', checkFramed);
+        };
+        const isStageFramed = () => {
+          const stickyTop = window.innerWidth <= 900 ? 64 : 72;
+          const bRect = bridge.getBoundingClientRect();
+          const eRect = wrap.getBoundingClientRect();
+          const locked = bRect.top <= stickyTop + 12;
+          const eagleInView = eRect.top >= stickyTop - 8 && eRect.bottom <= window.innerHeight - 16;
+          let slabClear = true;
+          if (slab && ctas) {
+            slabClear = slab.getBoundingClientRect().top > ctas.getBoundingClientRect().bottom + 10;
+          }
+          return locked && eagleInView && slabClear;
+        };
+        function checkFramed() {
+          if (arrivalDone) return;
+          if (isStageFramed()) {
+            if (!arrivalTimer) {
+              arrivalTimer = setTimeout(() => {
+                arrivalTimer = null;
+                if (!arrivalDone && !document.hidden && isStageFramed()) {
+                  arrivalDone = true;
+                  cleanup();
+                  triggerWink();
+                }
+              }, 280);
+            }
+          } else if (arrivalTimer) {
+            clearTimeout(arrivalTimer);
+            arrivalTimer = null;
+          }
+        }
+        window.addEventListener('scroll', checkFramed, { passive: true });
+        window.addEventListener('resize', checkFramed, { passive: true });
+        checkFramed();
+      }
     });
   }
 
