@@ -53,13 +53,15 @@
   const hashLinks = navLinks.filter((a) => (a.getAttribute('href') || '').startsWith('#'));
   const targets = hashLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
   if ('IntersectionObserver' in window && targets.length) {
+    const intersectingIds = new Set();
     const nio = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
-        if (e.isIntersecting) {
-          const id = '#' + e.target.id;
-          hashLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === id));
-        }
+        const id = '#' + e.target.id;
+        if (e.isIntersecting) intersectingIds.add(id);
+        else intersectingIds.delete(id);
       });
+      const activeId = hashLinks.map((a) => a.getAttribute('href')).find((h) => intersectingIds.has(h)) || null;
+      hashLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === activeId));
     }, { rootMargin: '-35% 0px -55% 0px' });
     targets.forEach((t) => nio.observe(t));
   }
