@@ -4491,11 +4491,14 @@
   filter:none;
 }
 .kz-clip-wrap .kz-stage{
-  min-height:clamp(650px, 72vw, 720px);
+  min-height:clamp(680px, 92svh, 900px);
   padding-top:0;
   padding-bottom:0;
   clip-path:none;
   box-shadow:0 16px 34px -14px rgba(4, 18, 30, 0.28);
+}
+.kz-clip-wrap .kz-squad-stage{
+  width:min(660px, 100%);
 }
 .kz-clip-wrap .bk-wave-bottom{ display:none; }
 
