@@ -2321,12 +2321,12 @@
 }
 .ve-v11-wave-top{
   position:absolute;
-  top:-1px;
+  top:calc(100% - 2px);
   left:0;
   width:100%;
-  height:clamp(34px, 4.2vw, 66px);
+  height:clamp(36px, 4.2vw, 68px);
   display:block;
-  z-index:12;
+  z-index:18;
   pointer-events:none;
 }
 .ve-v11-wave-bot{
@@ -3589,7 +3589,7 @@
    ========================================================= */
 .bn-stage{
   position:relative;
-  z-index:12;
+  z-index:18;
   width:100%;
   scroll-margin-top:72px;
   padding:clamp(74px, 7.5vw, 108px) clamp(24px, 5.2vw, 76px) clamp(68px, 6.8vw, 96px);

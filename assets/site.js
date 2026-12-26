@@ -245,9 +245,14 @@
   const form = document.getElementById('contact-form');
   if (!form) return;
   const status = document.getElementById('cf-status');
-  const btn = form.querySelector('.cf-btn');
+  const btn = form.querySelector('.ct-open-btn, .cf-btn');
+  if (!btn) return;
   const btnHTML = btn.innerHTML;
-  const setStatus = (html, cls) => { status.className = 'cf-status ' + (cls || ''); status.innerHTML = html; };
+  const setStatus = (html, cls) => {
+    if (!status) return;
+    status.className = 'cf-status ' + (cls || '');
+    status.innerHTML = html;
+  };
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const fields = ['nome', 'contato', 'mensagem'].map((n) => form.elements[n]);
