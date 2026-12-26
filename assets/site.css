@@ -2405,7 +2405,7 @@
   user-select:none;
   -webkit-user-drag:none;
 }
-.ve-slice-top{  left:79.2%; top:8.5%;  width:5.5%; z-index:3; }
+.ve-slice-top{  left:79.2%; top:18.5%; width:5.5%; z-index:3; }
 .ve-slice-big{  left:49.0%; top:27.5%; width:7.6%; z-index:7; }
 .ve-slice-right{left:86.0%; top:30.0%; width:6.7%; z-index:7; }
 .ve-slice-blur{ left:45.8%; top:57.5%; width:5.6%; z-index:9; }
