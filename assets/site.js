@@ -143,29 +143,50 @@
     };
     eagleWraps.forEach((wrap) => {
       wrap.addEventListener('animationend', (e) => {
-        if (e.animationName === 'ckEagleBlink') wrap.classList.remove('is-winking');
+        if (e.animationName === 'ckEagleBlink' || e.animationName === 'ckEagleBlinkSmooth') {
+          wrap.classList.remove('is-winking');
+        }
       });
       wrap.addEventListener('click', () => triggerWink(wrap));
+      wrap.addEventListener('mouseenter', () => triggerWink(wrap));
+      wrap.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          triggerWink(wrap);
+        }
+      });
     });
     if ('IntersectionObserver' in window) {
       const timers = new WeakMap();
+      const loops = new WeakMap();
+      const stopLoop = (el) => {
+        const lid = loops.get(el);
+        if (lid) clearInterval(lid);
+        loops.delete(el);
+      };
       const winkObs = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           const el = entry.target;
           if (entry.isIntersecting) {
             if (!el.dataset.winkDone) {
               el.dataset.winkDone = '1';
-              const tid = setTimeout(() => triggerWink(el), 360);
+              const tid = setTimeout(() => triggerWink(el), 480);
               timers.set(el, tid);
+              stopLoop(el);
+              const lid = setInterval(() => {
+                if (!document.hidden && !el.classList.contains('is-winking')) triggerWink(el);
+              }, 6200);
+              loops.set(el, lid);
             }
           } else {
             const tid = timers.get(el);
             if (tid) clearTimeout(tid);
+            stopLoop(el);
             delete el.dataset.winkDone;
             el.classList.remove('is-winking');
           }
         });
-      }, { threshold: 0.45 });
+      }, { threshold: 0.35 });
       eagleWraps.forEach((wrap) => winkObs.observe(wrap));
     }
   }
