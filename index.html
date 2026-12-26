@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=91">
+<link rel="stylesheet" href="assets/site.css?v=94">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -346,7 +346,10 @@
     <!-- Full-bleed desktop canvas / stacked mobile visual stage -->
     <div class="ve-v11-media" aria-hidden="true">
       <div class="ve-v11-stage">
-        <img src="assets/verde-v12-stage-clean.webp" class="ve-v11-bg" alt="" width="2016" height="1134" loading="lazy" decoding="async">
+        <picture class="ve-v11-pic-bg" aria-hidden="true">
+          <source media="(max-width: 900px)" srcset="assets/verde-v12-stage-mob.webp">
+          <img src="assets/verde-v12-stage-clean.webp" class="ve-v11-bg" alt="" width="2016" height="1134" loading="lazy" decoding="async">
+        </picture>
         <div class="ve-v11-halo"></div>
 
         <!-- 4 independent 4K macro banana slices moving boldly up & down in 3D safe zones (bottle stays 100% locked) -->
@@ -358,7 +361,10 @@
         <!-- Bottle + splash + pedestal 100% STATIC and grounded -->
         <div class="ve-v11-bottle-group">
           <img src="assets/verde-bottle-300ml.webp" class="ve-v11-bottle" alt="Garrafa 300 ml Snack Líquido sabor banana Verde Essência" width="437" height="1063" loading="lazy" decoding="async">
-          <img src="assets/verde-v12-front-splash.webp" class="ve-v12-splash-front" alt="" width="2016" height="1134" loading="lazy" decoding="async">
+          <picture class="ve-v12-pic-splash" aria-hidden="true">
+            <source media="(max-width: 900px)" srcset="assets/verde-v12-front-splash-mob.webp">
+            <img src="assets/verde-v12-front-splash.webp" class="ve-v12-splash-front" alt="" width="2016" height="1134" loading="lazy" decoding="async">
+          </picture>
         </div>
       </div>
     </div>
@@ -478,7 +484,7 @@
               </div>
             </div>
           </div>
-          <p class="ck-stage-copy">Banana chips douradas, leves e crocantes — feitas para qualquer pausa do dia.</p>
+          <p class="ck-stage-copy">Banana chips douradas, leves e crocantes ·<br>feitas para qualquer pausa do dia.</p>
           <p class="ck-flavors-label">Sabores disponíveis</p>
           <div class="ck-flavors" role="list">
             <span class="ck-flavor" role="listitem"><i></i>Salgado</span>
