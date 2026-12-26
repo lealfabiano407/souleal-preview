@@ -1832,11 +1832,14 @@
     .scroll-btn { bottom: 32px; width: 40px; height: 40px; }
     .hero-wave { height: 28px; }
 
-    /* 2. QUEM SOMOS — claro full-bleed adaptado ao celular (texto limpo em cima + foto aberta embaixo) */
+    /* 2. QUEM SOMOS — mobile: pilares em coluna no vão claro à esquerda das mãos */
     .about-scene {
+      position: relative;
       height: auto;
       display: flex;
       flex-direction: column;
+      overflow: hidden;
+      background: #FAF8F2;
       box-shadow:
         0 -8px 20px rgba(4, 18, 11, 0.24),
         0 -26px 52px rgba(4, 18, 11, 0.40);
@@ -1845,29 +1848,33 @@
       position: relative;
       inset: auto;
       order: 2;
+      z-index: 1;
       width: 100%;
-      height: clamp(235px, 60vw, 310px);
+      height: 292px;
       object-fit: cover;
-      object-position: 92% center;
+      object-position: 96% center;
+      transform: translateX(13%);
     }
-    .about-scene:hover .about-bg-photo { transform: none; }
-    .about-bg-veil { display: none; }
-    .about-scene::after {
-      content: "";
+    .about-scene:hover .about-bg-photo { transform: translateX(13%); }
+    .about-bg-veil {
+      display: block;
       position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 86px;
-      z-index: 4;
+      inset: auto 0 0 0;
+      height: 292px;
+      z-index: 2;
       pointer-events: none;
-      background: linear-gradient(180deg, rgba(250,248,242,0) 0%, rgba(250,248,242,0.52) 55%, #FAF8F2 100%);
+      background:
+        linear-gradient(90deg, #FAF8F2 0%, #FAF8F2 22%, rgba(250,248,242,0.92) 38%, rgba(250,248,242,0.28) 55%, transparent 70%),
+        linear-gradient(180deg, #FAF8F2 0%, rgba(250,248,242,0.32) 14%, transparent 28%, transparent 76%, #FAF8F2 100%);
     }
+    .about-scene::after { display: none; }
     .about-content {
       order: 1;
+      position: relative;
+      z-index: 5;
       width: 100%;
       height: auto;
-      padding: 50px 24px 28px;
+      padding: 50px 24px 18px;
       background: #FAF8F2;
     }
     .about-kicker { font-size: 10.5px; letter-spacing: 0.16em; margin-bottom: 16px; }
@@ -1875,18 +1882,34 @@
     .about-headline { font-size: clamp(36px, 9.6vw, 48px); margin-bottom: 16px; }
     .about-headline em { font-size: clamp(33px, 8.8vw, 44px); margin-top: 4px; }
     .about-copy { font-size: 15.5px; line-height: 1.6; margin-bottom: 24px; max-width: 100%; }
-    .about-cta { padding: 14px 28px; font-size: 14.5px; margin-bottom: 30px; }
+    .about-cta { padding: 14px 28px; font-size: 14.5px; margin-bottom: 0; }
     .about-pillars {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px;
-      padding-top: 18px;
-      width: 100%;
+      position: absolute;
+      left: 24px;
+      top: calc(100% + 146px);
+      transform: translateY(-50%);
+      z-index: 6;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 13px;
+      width: auto;
+      padding: 0;
+      border-top: none;
+      margin: 0;
     }
-    .about-pillar { padding-right: 8px; }
-    .about-pillar b { font-size: 15.5px; white-space: nowrap; }
-    .about-pillar span { font-size: 10.5px; white-space: normal; line-height: 1.25; }
-    .about-seal-img { height: 28px; margin-top: -6px; }
+    .about-pillar {
+      padding: 0 0 11px 0;
+      border-right: none;
+      border-bottom: 1px solid rgba(16, 52, 36, 0.14);
+      width: 96px;
+      gap: 3px;
+      align-items: flex-start;
+    }
+    .about-pillar:last-child { padding-bottom: 0; border-bottom: none; }
+    .about-pillar b { font-size: 18.5px; white-space: nowrap; }
+    .about-pillar span { font-size: 10.5px; white-space: nowrap; line-height: 1.25; color: #4B5D54; }
+    .about-seal-img { height: 33px; margin-top: 0; }
 
     /* 3. BANANAS SELECIONADAS */
     .varieties-scene { padding: 54px 20px 68px; }
