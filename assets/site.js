@@ -359,14 +359,7 @@
       // Gentle controlled scale surge so slices stay refined and NEVER crowd the bottle
       const sc = 0.94 + (scPeak - 0.94) * pop;
 
-      const shX = (5 + pop * shBase * 0.5) - curMx * 8;
-      const shY = (7 + pop * shBase * 1.05) - curMy * 8;
-      const shBlur = 9 + pop * shBase * 1.05;
-      const shOp = (0.28 + pop * 0.14).toFixed(2);
-      const dof = '';
-
       el.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, ${tz.toFixed(1)}px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
-      el.style.filter = `drop-shadow(${shX.toFixed(1)}px ${shY.toFixed(1)}px ${shBlur.toFixed(1)}px rgba(5,16,9,${shOp}))`;
     });
 
     if (finePointer && !isMob && (Math.abs(targetMx - curMx) > 0.002 || Math.abs(targetMy - curMy) > 0.002)) {

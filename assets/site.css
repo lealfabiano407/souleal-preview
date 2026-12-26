@@ -190,21 +190,22 @@
     z-index: 5;
   }
   .journey-da {
-    font-family: 'Kaushan Script', cursive;
-    font-style: normal;
-    font-weight: 400;
-    font-size: clamp(52px, 5.6vw, 80px);
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(50px, 5.2vw, 76px);
+    letter-spacing: -0.02em;
     line-height: 0.96;
     color: #FFFDF7;
-    margin-bottom: -4px;
-    margin-left: 21.5%;
+    margin-bottom: -2px;
+    margin-left: 20%;
     text-shadow: 0 4px 18px rgba(4, 18, 12, 0.58);
   }
   .journey-raiz {
-    font-family: 'Montserrat', 'Inter', sans-serif;
-    font-weight: 900;
-    font-size: clamp(104px, 12.2vw, 174px);
-    letter-spacing: -0.04em;
+    font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: clamp(106px, 12.6vw, 180px);
+    letter-spacing: -0.025em;
     line-height: 0.84;
     text-transform: uppercase;
     color: #FFD63B;
@@ -233,9 +234,11 @@
     left: 50%;
     top: 50%;
     transform: translate(-50%, -48%);
-    font-family: 'Kaushan Script', cursive;
-    font-weight: 400;
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
     font-size: clamp(82px, 9.2vw, 134px);
+    letter-spacing: -0.025em;
     line-height: 0.96;
     color: #FFFDF7;
     white-space: nowrap;
@@ -252,19 +255,21 @@
     z-index: 5;
   }
   .journey-sua {
-    font-family: 'Kaushan Script', cursive;
-    font-weight: 400;
-    font-size: clamp(52px, 5.6vw, 80px);
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(50px, 5.2vw, 76px);
+    letter-spacing: -0.02em;
     line-height: 0.96;
     color: #FFFDF7;
-    margin-bottom: -4px;
-    margin-left: 44%;
+    margin-bottom: -2px;
+    margin-left: 43%;
     text-shadow: 0 4px 18px rgba(4, 18, 12, 0.58);
   }
   .journey-mesa {
-    font-family: 'Montserrat', 'Inter', sans-serif;
-    font-weight: 900;
-    font-size: clamp(78px, 9.2vw, 132px);
+    font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: clamp(80px, 9.6vw, 138px);
     letter-spacing: -0.02em;
     line-height: 0.88;
     text-transform: uppercase;
@@ -2437,7 +2442,8 @@
   height:auto;
   display:block;
   z-index:3;
-  will-change:transform, filter;
+  will-change:transform;
+  filter:drop-shadow(6px 12px 16px rgba(5,16,9,0.34));
   transform-origin:50% 50%;
   transform:translate3d(0,0,0);
   backface-visibility:hidden;
