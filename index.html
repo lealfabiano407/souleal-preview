@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=80">
+<link rel="stylesheet" href="assets/site.css?v=82">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -511,33 +511,40 @@
         </div>
       </div>
 
-      <!-- Faixa editorial enxuta com 3 receitas ligando Verde Essência, Banana Kids e Chips King -->
-      <div class="rec-strip" id="receitas-lista">
-        <div class="rec-strip-inner">
-          <div class="rec-strip-head">
-            <span class="rec-strip-kicker">Sugestões rápidas</span>
-            <p class="rec-strip-note">As marcas da Leal no dia a dia</p>
+      <!-- Opção B: Galeria de foto cheia (3 colunas verticais ponta a ponta) abaixo da prancha maciça -->
+      <div class="rec-gal" id="receitas-lista">
+        <div class="rec-gal-head">
+          <div>
+            <p class="rec-gal-kicker">Sugestões rápidas</p>
+            <h3 class="rec-gal-title">Receitas com banana <em>no seu dia.</em></h3>
           </div>
-          <div class="rec-cards">
-            <article class="rec-card">
-              <div class="rec-card-img"><img src="assets/rec-bowl.webp" alt="Bowl cremoso de banana com granola e Verde Essência" loading="lazy" decoding="async"></div>
-              <div class="rec-card-meta"><span>10 min</span><b>·</b><span>Verde Essência</span></div>
-              <h3>Bowl da manhã</h3>
-              <p>Base cremosa de banana gelada com granola crocante e rodelas frescas.</p>
-            </article>
-            <article class="rec-card">
-              <div class="rec-card-img"><img src="assets/rec-kids.webp" alt="Lancheira prática com Banana Kids" loading="lazy" decoding="async"></div>
-              <div class="rec-card-meta"><span>5 min</span><b>·</b><span>Banana Kids</span></div>
-              <h3>Lancheira sem briga</h3>
-              <p>Porção certa para a escola: prática de abrir, doce na medida e natural.</p>
-            </article>
-            <article class="rec-card">
-              <div class="rec-card-img"><img src="assets/rec-chips.webp" alt="Chips King servidos com dip cremoso caseiro" loading="lazy" decoding="async"></div>
-              <div class="rec-card-meta"><span>15 min</span><b>·</b><span>Chips King</span></div>
-              <h3>Chips com dip caseiro</h3>
-              <p>Crocância dourada combinada com pasta leve de ervas para o fim de tarde.</p>
-            </article>
-          </div>
+          <p class="rec-gal-note">As marcas da Leal na mesa</p>
+        </div>
+        <div class="rec-gal-cols">
+          <article class="rec-gal-col">
+            <img src="assets/rec-bowl.webp" alt="Bowl cremoso de banana com granola, mel e Verde Essência" width="1152" height="864" loading="lazy" decoding="async">
+            <div class="rec-gal-cap">
+              <div class="rec-gal-meta">10 min · Verde Essência</div>
+              <h4>Bowl da manhã</h4>
+              <p>Iogurte cremoso, granola crocante, mel e rodelas frescas.</p>
+            </div>
+          </article>
+          <article class="rec-gal-col">
+            <img src="assets/rec-kids.webp" alt="Mordidas de banana com pasta de amendoim, chocolate meio amargo e aveia para a lancheira" width="1152" height="864" loading="lazy" decoding="async">
+            <div class="rec-gal-cap">
+              <div class="rec-gal-meta">5 min · Banana Kids</div>
+              <h4>Mordidas da lancheira</h4>
+              <p>Banana com pasta de amendoim, chocolate meio amargo e aveia.</p>
+            </div>
+          </article>
+          <article class="rec-gal-col">
+            <img src="assets/rec-chips.webp" alt="Chips King dourados servidos com dip cremoso de ervas" width="1152" height="864" loading="lazy" decoding="async">
+            <div class="rec-gal-cap">
+              <div class="rec-gal-meta">15 min · Chips King</div>
+              <h4>Chips com dip caseiro</h4>
+              <p>Crocância dourada com pasta leve de ervas e azeite.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -546,9 +553,6 @@
   <!-- ATO FINAL UNIFICADO (#0E2419): Marcas em desenvolvimento + Contato aberto (Opção 1) -->
   <div class="emerald-closing-act">
   <section class="dev-em-band" id="em-desenvolvimento" aria-label="Marcas em desenvolvimento">
-    <svg class="dev-em-curve-top" viewBox="0 0 1440 82" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0,0 L1440,0 L1440,30 C1060,82 420,-6 0,50 Z" fill="#EAE2D3"/>
-    </svg>
     <p class="dev-em-kicker reveal">Próximos capítulos</p>
     <h2 class="dev-em-title reveal">Marcas em <em>desenvolvimento.</em></h2>
 
