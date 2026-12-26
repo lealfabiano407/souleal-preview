@@ -4386,3 +4386,89 @@
   .ct-open-btn{ width:100%; }
   .ct-open-note{ text-align:center; }
 }
+
+/* =========================================================
+   TRANSIÇÕES DISTINTAS (sem repetir onda em sequência!)
+   - Verde Essência -> Kidzz: Diagonal arquitetônica limpa sobre céu real
+   - Kidzz -> Chips King: Arco convexo da colina dourada sobre azul real
+   ========================================================= */
+.ve-clip-wrap{
+  position:relative;
+  z-index:16;
+  width:100%;
+  filter:drop-shadow(0 12px 24px rgba(10, 46, 70, 0.18));
+}
+.ve-clip-wrap .ve-v11{
+  clip-path:polygon(0 0, 100% 0, 100% 93.5%, 0 100%);
+  padding-bottom:46px;
+}
+.ve-clip-wrap .ve-v11-wave-bot{ display:none; }
+
+.kz-clip-wrap{
+  position:relative;
+  z-index:14;
+  width:100%;
+  margin-top:-76px;
+  filter:drop-shadow(0 14px 28px rgba(4, 18, 30, 0.24));
+}
+.kz-clip-wrap .kz-stage{
+  padding-top:74px;
+  padding-bottom:26px;
+  clip-path:url(#kzArchClip);
+}
+.kz-clip-wrap .bk-wave-bottom{ display:none; }
+/* Keep golden hills solid right through the clipped bottom arch */
+.kz-clip-wrap .kz-ground-back{
+  left:-18%;
+  right:-18%;
+  bottom:-104px;
+  height:286px;
+}
+.kz-clip-wrap .kz-ground{
+  left:-18%;
+  right:-18%;
+  bottom:-114px;
+  height:278px;
+}
+
+.ck-rec-bridge{
+  position:relative;
+  z-index:12;
+  margin-top:-76px;
+}
+.ck-rec-bridge .ck-stage{
+  padding-top:76px;
+}
+
+@media (max-width:900px){
+  .ve-clip-wrap .ve-v11{
+    clip-path:polygon(0 0, 100% 0, 100% 95.8%, 0 100%);
+    padding-bottom:0;
+  }
+  .kz-clip-wrap{
+    margin-top:-52px;
+  }
+  .kz-clip-wrap .kz-stage{
+    padding-top:56px;
+    padding-bottom:32px;
+    clip-path:url(#kzArchClipMob);
+  }
+  .kz-clip-wrap .kz-ground-back{
+    left:-55%;
+    right:-55%;
+    bottom:-112px;
+    height:262px;
+  }
+  .kz-clip-wrap .kz-ground{
+    left:-55%;
+    right:-55%;
+    bottom:-120px;
+    height:254px;
+  }
+  .ck-rec-bridge{
+    margin-top:-54px;
+  }
+  .ck-rec-bridge .ck-stage{
+    padding-top:64px;
+  }
+}
