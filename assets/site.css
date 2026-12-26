@@ -362,17 +362,41 @@
     0%, 100% { transform: translate(-50%, 0); }
     50% { transform: translate(-50%, 6px); }
   }
-  .hero-wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 42px; z-index: 10; }
+  .hero-about-bridge {
+    position: relative;
+    width: 100%;
+    background: #0B261B;
+  }
+  .hero-about-bridge .hero {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+  .hero-depth-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 12;
+    pointer-events: none;
+    background: #04120B;
+    opacity: 0;
+    will-change: opacity;
+  }
+  .hero-wave { display: none; }
 
   /* =========================================================
-     2. QUEM SOMOS — Fluidez total nas bordas (topo, lado e base!)
+     2. QUEM SOMOS — Corte reto 3D sobre a Hero + editorial Leal
      ========================================================= */
   .about-scene {
     position: relative;
+    z-index: 10;
     width: 100%;
     height: 780px;
     background: #FAF7F0;
     overflow: hidden;
+    scroll-margin-top: 72px;
+    box-shadow:
+      0 -10px 26px rgba(4, 18, 11, 0.22),
+      0 -36px 76px rgba(4, 18, 11, 0.42);
   }
   .about-photo-wrap {
     position: absolute;
@@ -387,21 +411,21 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 80%;
+    object-position: center 74%;
     transform: scale(1);
-    transform-origin: center 72%;
-    filter: contrast(1.05) saturate(1.08);
-    transition: transform 0.6s ease;
+    transform-origin: center 70%;
+    filter: contrast(1.06) saturate(1.04);
+    transition: transform 0.7s cubic-bezier(.22,.61,.36,1);
   }
-  .about-scene:hover .about-photo { transform: scale(1.02); }
-  /* Fusão suave nas bordas superior, inferior e esquerda para integrar naturalmente com Hero e Variedades! */
+  .about-scene:hover .about-photo { transform: scale(1.022); }
+  /* Sem neblina leitosa no topo: a foto nasce nítida direto da quina 3D, fundindo só à esquerda e suavemente na base */
   .about-photo-fade {
     position: absolute;
     inset: 0;
     z-index: 2;
     background:
-      linear-gradient(180deg, #FAF7F0 0%, rgba(250, 247, 240, 0.55) 7%, rgba(250, 247, 240, 0) 20%, rgba(250, 247, 240, 0) 78%, rgba(250, 247, 240, 0.55) 92%, #FAF7F0 100%),
-      linear-gradient(90deg, #FAF7F0 0%, rgba(250, 247, 240, 0.72) 10%, rgba(250, 247, 240, 0.18) 26%, rgba(250, 247, 240, 0) 44%);
+      linear-gradient(180deg, rgba(250, 247, 240, 0) 0%, rgba(250, 247, 240, 0) 80%, rgba(250, 247, 240, 0.58) 93%, #FAF7F0 100%),
+      linear-gradient(90deg, #FAF7F0 0%, rgba(250, 247, 240, 0.55) 8%, rgba(250, 247, 240, 0) 24%);
     pointer-events: none;
   }
   .about-curve-edge { position: absolute; top: 0; left: -1px; height: 100%; width: 104px; z-index: 3; pointer-events: none; }
@@ -411,64 +435,104 @@
     z-index: 5;
     width: 50%;
     height: 100%;
-    padding: 74px 42px 74px 72px;
+    padding: 78px 48px 78px 72px;
     display: flex;
     flex-direction: column;
     justify-content: center;
   }
-  .about-title-lockup {
+  .about-kicker {
     display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #6B572D;
+    margin: 0 0 22px;
+  }
+  .about-kicker i {
+    display: block;
+    width: 28px;
+    height: 1.5px;
+    background: #E0A91B;
+  }
+  .about-title-lockup {
+    display: flex;
     flex-direction: column;
     align-items: flex-start;
     margin-bottom: 30px;
     width: fit-content;
   }
   .about-script {
-    font-family: 'Kaushan Script', cursive;
-    font-size: 58px;
-    color: #2B7A70;
-    line-height: 0.96;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 56px;
+    color: #246854;
+    line-height: 0.92;
+    letter-spacing: -0.02em;
     display: block;
-    transform: rotate(-2.5deg);
-    transform-origin: left center;
-    margin-bottom: 2px;
+    margin-bottom: 4px;
   }
   .about-bold {
-    font-family: 'Anton', system-ui, sans-serif;
-    font-size: 102px;
-    letter-spacing: 0.02em;
-    line-height: 0.9;
-    text-transform: uppercase;
-    color: #123629;
+    font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+    font-weight: 800;
+    font-variation-settings: "opsz" 96;
+    font-size: 92px;
+    letter-spacing: -0.045em;
+    line-height: 0.88;
+    color: #103424;
     display: block;
   }
-  .about-brush { width: 100%; height: 7px; background: #F4BE22; border-radius: 999px; margin-top: 12px; display: block; }
+  .about-brush { width: 52px; height: 4px; background: #F4BE22; border-radius: 999px; margin-top: 20px; display: block; }
   .about-copy {
-    font-size: 20.5px;
+    font-family: 'Inter', sans-serif;
+    font-size: 19px;
     font-weight: 500;
     line-height: 1.66;
-    color: #2E3F38;
-    max-width: 595px;
-    margin-bottom: 38px;
+    color: #2F4038;
+    max-width: 530px;
+    margin-bottom: 40px;
   }
-  .about-origin {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 15px;
-    font-weight: 700;
-    color: #123629;
-    padding-top: 22px;
-    border-top: 1px solid #DDD4C2;
-    max-width: 440px;
+  .about-pillars {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #DFD7C8;
+    max-width: 500px;
   }
-  .origin-dot { width: 10px; height: 10px; border-radius: 50%; background: #F4BE22; flex-shrink: 0; }
+  .about-pillar {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding-right: 28px;
+    border-right: 1px solid #E5DEC9;
+  }
+  .about-pillar:last-child { padding-right: 0; border-right: none; }
+  .about-pillar b {
+    font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -0.025em;
+    color: #103424;
+    line-height: 1.1;
+  }
+  .about-pillar span {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #637069;
+    white-space: nowrap;
+  }
 
   /* =========================================================
      3. BANANAS SELECIONADAS (Prata, Caturra, Maçã)
      ========================================================= */
   .varieties-scene {
     position: relative;
+    z-index: 12;
     width: 100%;
     padding: 88px 72px 104px;
     background: linear-gradient(180deg, #FAF7F0 0%, #F2ECE0 100%);
@@ -1726,48 +1790,55 @@
     .scroll-btn { bottom: 32px; width: 40px; height: 40px; }
     .hero-wave { height: 28px; }
 
-    /* 2. QUEM SOMOS */
+    /* 2. QUEM SOMOS — editorial limpo + corte reto 3D no celular */
     .about-scene {
       height: auto;
       display: flex;
       flex-direction: column;
+      box-shadow:
+        0 -8px 20px rgba(4, 18, 11, 0.24),
+        0 -26px 52px rgba(4, 18, 11, 0.40);
     }
     .about-content {
       width: 100%;
       height: auto;
-      padding: 52px 24px 28px;
+      padding: 52px 24px 32px;
     }
+    .about-kicker { font-size: 10.5px; letter-spacing: 0.16em; margin-bottom: 16px; }
+    .about-kicker i { width: 22px; }
     .about-title-lockup { margin-bottom: 22px; }
-    .about-script { font-size: 42px; }
-    .about-bold { font-size: 68px; }
-    .about-brush { height: 5.5px; margin-top: 8px; }
-    .about-copy { font-size: 16.5px; line-height: 1.62; margin-bottom: 26px; max-width: 100%; }
-    .about-origin { font-size: 14px; padding-top: 16px; max-width: 100%; }
+    .about-script { font-size: 40px; }
+    .about-bold { font-size: 62px; }
+    .about-brush { width: 42px; height: 3.5px; margin-top: 14px; }
+    .about-copy { font-size: 16px; line-height: 1.62; margin-bottom: 28px; max-width: 100%; }
+    .about-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      padding-top: 18px;
+      max-width: 100%;
+    }
+    .about-pillar { padding-right: 10px; }
+    .about-pillar b { font-size: 16px; }
+    .about-pillar span { font-size: 11px; white-space: normal; line-height: 1.25; }
     .about-photo-wrap {
       position: relative;
       top: auto;
       right: auto;
       width: 100%;
-      height: 400px;
+      height: 360px;
       overflow: hidden;
       background: #FAF7F0;
+      border-top: 2px solid #F4BE22;
     }
-    .about-photo { object-position: center 74%; transform: scale(1); filter: contrast(1.03) saturate(1.04); }
+    .about-photo { object-position: center 72%; transform: scale(1); filter: contrast(1.04) saturate(1.03); }
     .about-scene:hover .about-photo { transform: scale(1); }
     .about-curve-edge { display: none; }
-    .about-photo-fade { display: none; }
-    .about-mob-wave-top, .about-mob-wave-bot {
-      position: absolute;
-      left: 0;
-      right: 0;
-      width: 100%;
-      height: 46px;
-      z-index: 4;
-      pointer-events: none;
+    .about-photo-fade {
       display: block;
+      background: linear-gradient(180deg, rgba(250, 247, 240, 0) 0%, rgba(250, 247, 240, 0) 78%, rgba(250, 247, 240, 0.55) 93%, #FAF7F0 100%);
     }
-    .about-mob-wave-top { top: -1px; }
-    .about-mob-wave-bot { bottom: -1px; }
+    .about-mob-wave-top, .about-mob-wave-bot { display: none; }
 
     /* 3. BANANAS SELECIONADAS */
     .varieties-scene { padding: 54px 20px 68px; }

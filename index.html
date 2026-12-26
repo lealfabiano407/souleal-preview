@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=63">
+<link rel="stylesheet" href="assets/site.css?v=65">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -155,6 +155,7 @@
     </div>
 
   <main>
+  <div class="hero-about-bridge">
   <section class="hero" id="inicio">
     <img class="hero-bg-mob" src="assets/hero-mobile-static.webp" alt="" width="608" height="1080" fetchpriority="high" decoding="async" aria-hidden="true">
     <video class="hero-bg" id="hero-video" autoplay muted loop playsinline preload="none"></video>
@@ -238,52 +239,73 @@
       </h1>
 
       <!-- 3D foreground banana leaf layer passing IN FRONT OF RAIZ -->
-      <picture><source media="(max-width: 900px)" srcset="/assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-main"></picture>
-      <picture><source media="(max-width: 900px)" srcset="/assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-base"></picture>
-      <picture><source media="(max-width: 900px)" srcset="/assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-right"></picture>
+      <picture><source media="(max-width: 900px)" srcset="assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-main"></picture>
+      <picture><source media="(max-width: 900px)" srcset="assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-base"></picture>
+      <picture><source media="(max-width: 900px)" srcset="assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-right"></picture>
     </div>
 
     <p class="origin-line"><b>Leal Comércio e Transporte</b> · Três Cachoeiras, RS</p>
     <a href="#quem-somos" class="scroll-btn" aria-label="Rolar para Quem Somos">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
     </a>
-    <svg class="hero-wave" viewBox="0 0 1280 54" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,28 C340,58 940,-6 1280,28 L1280,54 L0,54 Z" fill="#FAF7F0"/>
-    </svg>
+    <div class="hero-depth-veil" id="hero-depth-veil" aria-hidden="true"></div>
   </section>
 
   <section class="about-scene" id="quem-somos">
     <div class="about-content reveal">
+      <p class="about-kicker"><i></i>Nossa história · Três Cachoeiras, RS</p>
       <div class="about-title-lockup">
         <span class="about-script">Quem</span>
-        <span class="about-bold">SOMOS</span>
+        <span class="about-bold">somos.</span>
         <span class="about-brush"></span>
       </div>
       <p class="about-copy">
         Especialistas em banana e verdadeiros apaixonados por frutas. Nosso compromisso é selecionar e entregar o melhor da natureza para você, unindo qualidade, frescor e dedicação para transformar a sua alimentação e o seu bem-estar todos os dias.
       </p>
-      <div class="about-origin">
-        <span class="origin-dot"></span>
-        <span>Especialista em atendimento B2B para mercados e redes</span>
+      <div class="about-pillars" aria-label="Diferenciais Leal">
+        <div class="about-pillar">
+          <b>B2B</b>
+          <span>Mercados e redes</span>
+        </div>
+        <div class="about-pillar">
+          <b>Origem</b>
+          <span>Três Cachoeiras, RS</span>
+        </div>
+        <div class="about-pillar">
+          <b>Direto</b>
+          <span>Da raiz à gôndola</span>
+        </div>
       </div>
     </div>
     <div class="about-photo-wrap">
       <img src="assets/hands-bananas.webp" alt="Mãos segurando bananas selecionadas pela Leal" class="about-photo" loading="lazy" decoding="async" width="900" height="1350">
       <div class="about-photo-fade"></div>
-            <svg class="about-mob-wave-top" viewBox="0 0 390 46" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,0 L390,0 L390,18 C278,44 126,2 0,30 Z" fill="#FAF7F0"/>
-        <path d="M0,30 C126,2 278,44 390,18" fill="none" stroke="#F4BE22" stroke-width="2.6" opacity="0.82"/>
-      </svg>
-      <svg class="about-mob-wave-bot" viewBox="0 0 390 46" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,26 C128,4 274,44 390,16 L390,46 L0,46 Z" fill="#FAF7F0"/>
-        <path d="M0,26 C128,4 274,44 390,16" fill="none" stroke="#F4BE22" stroke-width="2.6" opacity="0.82"/>
-      </svg>
       <svg class="about-curve-edge" viewBox="0 0 104 780" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M0,0 L46,0 C112,220 -10,480 68,780 L0,780 Z" fill="#FAF7F0"/>
-        <path d="M46,0 C112,220 -10,480 68,780" fill="none" stroke="#F4BE22" stroke-width="3.5" opacity="0.72"/>
+        <path d="M46,0 C112,220 -10,480 68,780" fill="none" stroke="#F4BE22" stroke-width="2.8" opacity="0.86"/>
       </svg>
     </div>
   </section>
+  </div>
+  <script>
+    (function () {
+      var veil = document.getElementById('hero-depth-veil');
+      var about = document.getElementById('quem-somos');
+      if (!veil || !about) return;
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var h = window.innerHeight || 900;
+        var top = about.getBoundingClientRect().top;
+        var p = Math.max(0, Math.min(1, (h - top) / h));
+        veil.style.opacity = (p * 0.38).toFixed(3);
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      update();
+    })();
+  </script>
 
   <section class="varieties-scene" id="produtos">
     <div class="var-lockup reveal">
