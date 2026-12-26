@@ -292,8 +292,7 @@
       const scPeak = parseFloat(el.dataset.scale || '1.05');
       const mAmp = parseFloat(el.dataset.mouse || '12');
       const shBase = parseFloat(el.dataset.shadow || '12');
-      const isFront = el.classList.contains('ve-slice-blur');
-
+      
       // Strictly positive Z planes so no slice ever slips behind the plaster wall photo
       const tz = Math.max(8, (pop * zMax) + (1 - Math.abs(p)) * 6);
       const tx = (p * -px) + (curMx * mAmp);
@@ -308,10 +307,10 @@
       const shY = (7 + pop * shBase * 1.05) - curMy * 8;
       const shBlur = 9 + pop * shBase * 1.05;
       const shOp = (0.28 + pop * 0.14).toFixed(2);
-      const dof = isFront ? 'blur(0.65px) ' : '';
+      const dof = '';
 
       el.style.transform = `translate3d(${tx.toFixed(2)}px, ${ty.toFixed(2)}px, ${tz.toFixed(1)}px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
-      el.style.filter = `${dof}drop-shadow(${shX.toFixed(1)}px ${shY.toFixed(1)}px ${shBlur.toFixed(1)}px rgba(5,16,9,${shOp}))`;
+      el.style.filter = `drop-shadow(${shX.toFixed(1)}px ${shY.toFixed(1)}px ${shBlur.toFixed(1)}px rgba(5,16,9,${shOp}))`;
     });
 
     if (finePointer && !isMob && (Math.abs(targetMx - curMx) > 0.002 || Math.abs(targetMy - curMy) > 0.002)) {
