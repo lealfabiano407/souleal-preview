@@ -527,6 +527,14 @@
     color: #5C6B63;
     white-space: nowrap;
   }
+  .about-pillar--seal { justify-content: flex-end; gap: 4px; }
+  .about-seal-img {
+    height: 36px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    margin-top: -8px;
+  }
 
   /* =========================================================
      3. BANANAS SELECIONADAS (Prata, Caturra, Maçã)
@@ -1873,6 +1881,7 @@
     .about-pillar { padding-right: 8px; }
     .about-pillar b { font-size: 15.5px; white-space: nowrap; }
     .about-pillar span { font-size: 10.5px; white-space: normal; line-height: 1.25; }
+    .about-seal-img { height: 28px; margin-top: -6px; }
 
     /* 3. BANANAS SELECIONADAS */
     .varieties-scene { padding: 54px 20px 68px; }
@@ -3611,7 +3620,7 @@
 }
 .rec-hero-copy{
   position:absolute;
-  left:50%;top:47%;
+  left:50%;top:43.5%;
   transform:translate(-50%, -50%) !important;
   z-index:6;
   width:min(620px, 44vw);
@@ -3826,7 +3835,7 @@
   .rec-hero-copy{
     position:absolute;
     left:50%;
-    top:50%;
+    top:43.5%;
     transform:translate(-50%, -50%) !important;
     width:68%;
     max-width:270px;
