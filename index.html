@@ -32,7 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bilbo+Swash+Caps&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Exo+2:wght@600;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Kaushan+Script&family=Montserrat:ital,wght@0,900;1,700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=89">
+<link rel="stylesheet" href="assets/site.css?v=90">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -457,10 +457,12 @@
 
 
   <div class="ck-rec-bridge">
-    <!-- CHIPS KING V3B: Palco único azul de estúdio (logo branca + águia dourada piscante + bowl real limpo) -->
+    <!-- CHIPS KING: Palco único azul real de estúdio (Opção 4 PC + Opção 2 celular, sem colagem de bowl) -->
     <section class="ck-stage" id="chips-king" aria-label="Chips King — Banana chips crocantes">
-      <img src="assets/chips-stage-bg.webp" alt="" aria-hidden="true" class="ck-stage-bg" width="1920" height="1080" loading="eager" decoding="sync">
-      <div class="ck-stage-glow" aria-hidden="true"></div>
+      <picture class="ck-stage-picture" aria-hidden="true">
+        <source media="(max-width: 900px)" srcset="assets/chips-stage-mob.webp">
+        <img src="assets/chips-stage-pc.webp" alt="" class="ck-stage-bg" width="2000" height="1125" loading="eager" decoding="sync">
+      </picture>
       <div class="ck-stage-inner">
         <div class="ck-stage-left reveal">
           <div class="ck-brand-stack">
@@ -488,15 +490,11 @@
             <a href="chips-king/" class="ck-stage-link">Ver linha completa →</a>
           </div>
         </div>
-        <div class="ck-stage-right reveal">
-          <div class="ck-warm-bounce" aria-hidden="true"></div>
-          <div class="ck-sh-wide" aria-hidden="true"></div>
-          <div class="ck-sh-dir" aria-hidden="true"></div>
-          <div class="ck-sh-ao" aria-hidden="true"></div>
-          <img src="assets/chips-bowl-pure.webp" alt="Bowl de banana chips douradas Chips King" class="ck-stage-bowl" width="1123" height="648" loading="eager" decoding="sync">
-        </div>
       </div>
     </section>
+
+    <!-- Respiro sticky: segura o quadro Chips King parado e clicável antes da prancha subir -->
+    <div class="ck-hold-spacer" aria-hidden="true"></div>
 
     <!-- RECEITAS: Prancha real de madeira maciça borda viva deslizando em 3D direto sobre o Chips King -->
     <section class="rec-slab-section" id="receitas" aria-label="Nossa Cozinha e Receitas com Banana">
@@ -628,6 +626,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/site.js?v=17"></script>
+  <script src="assets/site.js?v=18"></script>
 </body>
 </html>

@@ -132,63 +132,33 @@
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
   }
 
-  // 7. Chips King eagle wink when scrolling past (and on click/tap)
+  // 7. Chips King eagle wink ONLY on direct hover/pointerenter, tap/click, or keyboard (no auto-blink loop)
   const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const eagleWraps = document.querySelectorAll('.ck-eagle-wrap');
   if (eagleWraps.length && !reduceMotion) {
-    const triggerWink = (wrap) => {
-      wrap.classList.remove('is-winking');
-      void wrap.offsetWidth;
-      wrap.classList.add('is-winking');
-    };
     eagleWraps.forEach((wrap) => {
+      let lastWink = 0;
+      const triggerWink = () => {
+        const now = Date.now();
+        if (wrap.classList.contains('is-winking') || now - lastWink < 500) return;
+        lastWink = now;
+        void wrap.offsetWidth;
+        wrap.classList.add('is-winking');
+      };
       wrap.addEventListener('animationend', (e) => {
         if (e.animationName === 'ckEagleBlink' || e.animationName === 'ckEagleBlinkSmooth') {
           wrap.classList.remove('is-winking');
         }
       });
-      wrap.addEventListener('click', () => triggerWink(wrap));
-      wrap.addEventListener('mouseenter', () => triggerWink(wrap));
+      wrap.addEventListener('pointerenter', () => triggerWink());
+      wrap.addEventListener('click', () => triggerWink());
       wrap.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          triggerWink(wrap);
+          triggerWink();
         }
       });
     });
-    if ('IntersectionObserver' in window) {
-      const timers = new WeakMap();
-      const loops = new WeakMap();
-      const stopLoop = (el) => {
-        const lid = loops.get(el);
-        if (lid) clearInterval(lid);
-        loops.delete(el);
-      };
-      const winkObs = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          const el = entry.target;
-          if (entry.isIntersecting) {
-            if (!el.dataset.winkDone) {
-              el.dataset.winkDone = '1';
-              const tid = setTimeout(() => triggerWink(el), 480);
-              timers.set(el, tid);
-              stopLoop(el);
-              const lid = setInterval(() => {
-                if (!document.hidden && !el.classList.contains('is-winking')) triggerWink(el);
-              }, 6200);
-              loops.set(el, lid);
-            }
-          } else {
-            const tid = timers.get(el);
-            if (tid) clearTimeout(tid);
-            stopLoop(el);
-            delete el.dataset.winkDone;
-            el.classList.remove('is-winking');
-          }
-        });
-      }, { threshold: 0.35 });
-      eagleWraps.forEach((wrap) => winkObs.observe(wrap));
-    }
   }
 
   // 8. Kidzz banana squad wave (5x) on scroll enter, hover, click/tap & keyboard
