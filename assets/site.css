@@ -3535,30 +3535,31 @@
 }
 .rec-gal-col{
   position:relative;
-  height:clamp(480px, 60vh, 640px);
-  overflow:hidden;
-  background:#1A261E;
+  display:flex;
+  flex-direction:column;
+  background:#EAE2D3;
 }
-.rec-gal-col img{
+.rec-gal-photo{
+  width:100%;
+  aspect-ratio:4 / 3.05;
+  overflow:hidden;
+  background:#E2D9C8;
+}
+.rec-gal-photo img{
   width:100%;
   height:100%;
   object-fit:cover;
-  object-position:center 54%;
+  object-position:center 52%;
   display:block;
   transition:transform .55s cubic-bezier(.22,.61,.36,1);
 }
-.rec-gal-col:hover img{
+.rec-gal-col:hover .rec-gal-photo img{
   transform:scale(1.045);
 }
 .rec-gal-cap{
-  position:absolute;
-  left:0;
-  right:0;
-  bottom:0;
-  padding:132px clamp(24px, 2.5vw, 38px) clamp(28px, 2.8vw, 40px);
-  background:linear-gradient(180deg, transparent 0%, rgba(10, 20, 14, 0.28) 38%, rgba(10, 20, 14, 0.62) 68%, rgba(10, 20, 14, 0.88) 100%);
-  color:#FAF6EE;
-  pointer-events:none;
+  padding:20px clamp(20px, 2.2vw, 34px) clamp(38px, 3.8vw, 54px);
+  background:#EAE2D3;
+  color:#123321;
 }
 .rec-gal-meta{
   font-family:'Inter',system-ui,sans-serif;
@@ -3566,27 +3567,25 @@
   font-weight:700;
   letter-spacing:0.18em;
   text-transform:uppercase;
-  color:#FFD859;
-  margin-bottom:8px;
-  text-shadow:0 1px 10px rgba(0,0,0,0.52);
+  color:#8A6A30;
+  margin-bottom:7px;
 }
 .rec-gal-cap h4{
   font-family:'Bricolage Grotesque','Inter',sans-serif;
   font-weight:800;
-  font-size:clamp(24px, 2.2vw, 32px);
-  line-height:1.04;
+  font-size:clamp(22px, 2vw, 28px);
+  line-height:1.06;
   letter-spacing:-0.03em;
-  color:#FAF6EE;
-  margin:0 0 8px;
-  text-shadow:0 2px 14px rgba(0,0,0,0.42);
+  color:#123321;
+  margin:0 0 7px;
 }
 .rec-gal-cap p{
   font-family:'Inter',system-ui,sans-serif;
   font-size:14px;
   line-height:1.5;
-  color:rgba(250, 246, 238, 0.84);
+  color:#4A544B;
   margin:0;
-  max-width:320px;
+  max-width:340px;
 }
 
 @media (max-width: 900px){
@@ -3651,14 +3650,13 @@
   .rec-gal-note{ margin:0; }
   .rec-gal-cols{
     grid-template-columns:1fr;
-    gap:3px;
+    gap:0;
   }
-  .rec-gal-col{
-    height:auto;
+  .rec-gal-photo{
     aspect-ratio:4 / 3;
   }
   .rec-gal-cap{
-    padding:72px 22px 24px;
+    padding:18px 24px 34px;
   }
 }
 
