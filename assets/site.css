@@ -2629,13 +2629,13 @@
   .ve-v11-bottle{
     position:absolute;
     top:auto;
-    left:49.3%;
-    bottom:22.9%;
-    width:27.2%;
+    left:50.8%;
+    bottom:22.8%;
+    width:27.6%;
     height:auto;
     object-fit:contain;
     transform:translateX(-50%) rotate(-3.5deg);
-    transform-origin:50% 88%;
+    transform-origin:50% 82%;
     z-index:1;
     filter:brightness(0.99) contrast(1.03) saturate(1.02) drop-shadow(0 10px 18px rgba(10,24,14,0.20));
   }
@@ -2751,7 +2751,7 @@
   margin:0 auto;
   padding:38px clamp(36px, 4.8vw, 72px) 66px clamp(36px, 5.2vw, 76px);
   display:grid;
-  grid-template-columns:minmax(310px, 390px) minmax(360px, 1fr) minmax(320px, 412px);
+  grid-template-columns:minmax(310px, 384px) minmax(350px, 1fr) minmax(360px, 464px);
   align-items:center;
   gap:16px;
 }
@@ -2932,7 +2932,7 @@
   flex-direction:column;
   align-items:center;
   text-align:center;
-  width:min(398px, 100%);
+  width:min(450px, 100%);
   text-decoration:none;
   transition:transform .28s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -4386,14 +4386,14 @@
 }
 
 /* =========================================================
-   ATO FINAL UNIFICADO (#FAF8F2) — Em Desenvolvimento + Contato Aberto Opção 1
-   (mesmo creme usado no resto do site, zero caixa de vidro, alto contraste)
+   ATO FINAL UNIFICADO (OPÇÃO A: #FAF3E6 + Verde #16442A & Laranja #D96B1F)
+   Em Desenvolvimento + Contato Aberto aconchegantes e quentes
    ========================================================= */
 .emerald-closing-act{
   position:relative;
   width:100%;
-  background:#FAF8F2;
-  color:#123321;
+  background:#FAF3E6;
+  color:#16442A;
   overflow:hidden;
   margin-top:-1px;
 }
@@ -4402,50 +4402,50 @@
 }
 .emerald-closing-act .dev-em-band{
   background:transparent;
-  color:#123321;
+  color:#16442A;
   margin-top:0;
   padding-bottom:clamp(54px, 5vw, 76px);
 }
 .emerald-closing-act .dev-em-grain{ display:none; }
-.emerald-closing-act .dev-em-kicker{ color:#8A6510; }
-.emerald-closing-act .dev-em-title{ color:#123321; }
-.emerald-closing-act .dev-em-title em{ color:#22643D; }
+.emerald-closing-act .dev-em-kicker{ color:#C95E16; }
+.emerald-closing-act .dev-em-title{ color:#16442A; }
+.emerald-closing-act .dev-em-title em{ color:#D96B1F; }
 .emerald-closing-act .dev-em-row{
-  border-top:1px solid rgba(18, 51, 33, 0.14);
-  border-bottom:1px solid rgba(18, 51, 33, 0.14);
+  border-top:1px solid rgba(217, 107, 31, 0.22);
+  border-bottom:1px solid rgba(217, 107, 31, 0.22);
 }
 .emerald-closing-act .dev-em-slot + .dev-em-slot::before{
-  background:rgba(18, 51, 33, 0.14);
+  background:rgba(217, 107, 31, 0.22);
 }
 .emerald-closing-act .dev-em-logo{
-  filter:brightness(0) saturate(100%) invert(16%) sepia(24%) saturate(1350%) hue-rotate(102deg) brightness(90%) contrast(94%);
-  opacity:0.90;
+  filter:brightness(0) saturate(100%) invert(20%) sepia(24%) saturate(1350%) hue-rotate(96deg) brightness(92%) contrast(94%);
+  opacity:0.92;
 }
 .emerald-closing-act .dev-em-slot:hover .dev-em-logo{
   opacity:1;
-  filter:brightness(0) saturate(100%) invert(32%) sepia(38%) saturate(900%) hue-rotate(102deg) brightness(96%) contrast(96%) drop-shadow(0 8px 18px rgba(18, 51, 33, 0.14));
+  filter:brightness(0) saturate(100%) invert(42%) sepia(78%) saturate(1400%) hue-rotate(3deg) brightness(94%) contrast(96%) drop-shadow(0 8px 18px rgba(217, 107, 31, 0.20));
 }
 .emerald-closing-act .dev-em-cta{
-  background:#123321;
-  color:#FAF8F2;
-  box-shadow:0 12px 26px rgba(18, 51, 33, 0.18);
+  background:#D96B1F;
+  color:#FFFBF5;
+  box-shadow:0 12px 26px rgba(217, 107, 31, 0.28);
 }
 .emerald-closing-act .dev-em-cta:hover{
-  background:#1A4A30;
-  box-shadow:0 16px 30px rgba(18, 51, 33, 0.24);
+  background:#C25A14;
+  box-shadow:0 16px 30px rgba(217, 107, 31, 0.34);
 }
 .emerald-closing-act .contact-scene{
   background:transparent;
-  color:#123321;
+  color:#16442A;
   border-top:none;
   padding:clamp(46px, 4.6vw, 68px) clamp(24px, 5.5vw, 84px) clamp(84px, 7.6vw, 112px);
 }
 .emerald-closing-act .contact-glow{ display:none; }
-.emerald-closing-act .ct-kicker{ color:#8A6510; }
-.emerald-closing-act .ct-headline{ color:#123321; }
-.emerald-closing-act .ct-headline em{ color:#22643D; }
+.emerald-closing-act .ct-kicker{ color:#C95E16; }
+.emerald-closing-act .ct-headline{ color:#16442A; }
+.emerald-closing-act .ct-headline em{ color:#D96B1F; }
 
-/* Contato aberto estilo papelaria sobre #FAF8F2 */
+/* Contato aberto estilo papelaria sobre creme quente #FAF3E6 */
 .ct-open-grid{
   position:relative;
   z-index:4;
@@ -4459,7 +4459,7 @@
 .ct-open-intro{
   font-size:16.5px;
   line-height:1.62;
-  color:rgba(18, 51, 33, 0.78);
+  color:rgba(22, 68, 42, 0.80);
   max-width:395px;
   margin:20px 0 42px;
 }
@@ -4470,10 +4470,10 @@
   max-width:430px;
 }
 .ct-direct-list li{
-  border-top:1px solid rgba(18, 51, 33, 0.14);
+  border-top:1px solid rgba(22, 68, 42, 0.14);
 }
 .ct-direct-list li:last-child{
-  border-bottom:1px solid rgba(18, 51, 33, 0.14);
+  border-bottom:1px solid rgba(22, 68, 42, 0.14);
 }
 .ct-direct-list a{
   padding:18px 0;
@@ -4482,7 +4482,7 @@
   justify-content:space-between;
   gap:16px;
   text-decoration:none;
-  color:#123321;
+  color:#16442A;
   transition:transform 0.22s ease;
 }
 .ct-direct-list a:hover{ transform:translateX(4px); }
@@ -4491,23 +4491,23 @@
   font-weight:700;
   letter-spacing:0.20em;
   text-transform:uppercase;
-  color:#8A6510;
+  color:#C95E16;
   flex-shrink:0;
 }
 .ct-dl-val{
   font-size:15.5px;
   font-weight:600;
-  color:#123321;
+  color:#16442A;
   text-align:right;
 }
 .ct-dl-val i{
   font-style:normal;
-  color:#8A6510;
+  color:#C95E16;
   margin-left:6px;
   font-weight:700;
 }
 
-/* Formulário aberto sem caixa e com ALTO CONTRASTE sobre creme #FAF8F2 */
+/* Formulário aberto sem caixa e com ALTO CONTRASTE */
 .ct-open-form{
   padding-top:10px;
   min-width:0;
@@ -4522,7 +4522,7 @@
   font-weight:700;
   letter-spacing:0.20em;
   text-transform:uppercase;
-  color:#123321;
+  color:#16442A;
   margin-bottom:8px;
 }
 .ct-open-field input,
@@ -4532,10 +4532,10 @@
   font-size:16.5px;
   font-weight:500;
   line-height:1.45;
-  color:#123321;
+  color:#16442A;
   background:transparent;
   border:0;
-  border-bottom:1.5px solid rgba(18, 51, 33, 0.34);
+  border-bottom:1.5px solid rgba(22, 68, 42, 0.34);
   border-radius:0;
   padding:8px 0 12px;
   outline:none;
@@ -4548,12 +4548,12 @@
 }
 .ct-open-field input::placeholder,
 .ct-open-field textarea::placeholder{
-  color:rgba(18, 51, 33, 0.52);
+  color:rgba(22, 68, 42, 0.52);
   font-weight:400;
 }
 .ct-open-field input:focus,
 .ct-open-field textarea:focus{
-  border-bottom-color:#123321;
+  border-bottom-color:#D96B1F;
 }
 .ct-open-field .cf-invalid{
   border-bottom-color:#B43C2E;
@@ -4574,20 +4574,20 @@
   padding:15px 36px;
   border:0;
   border-radius:999px;
-  background:#123321;
-  color:#FAF8F2;
+  background:#D96B1F;
+  color:#FFFBF5;
   font:inherit;
   font-size:14.5px;
   font-weight:800;
   cursor:pointer;
-  box-shadow:0 12px 26px rgba(18, 51, 33, 0.18);
+  box-shadow:0 12px 26px rgba(217, 107, 31, 0.28);
   transition:transform 0.2s ease, background 0.2s ease;
 }
-.ct-open-btn:hover{ background:#1A4A30; transform:translateY(-2px); }
+.ct-open-btn:hover{ background:#C25A14; transform:translateY(-2px); }
 .ct-open-btn:disabled{ opacity:0.7; cursor:wait; transform:none; }
 .ct-open-note{
   font-size:12.5px;
-  color:rgba(18, 51, 33, 0.68);
+  color:rgba(22, 68, 42, 0.68);
   margin:0;
 }
 .ct-open-form .cf-status{
@@ -4597,8 +4597,8 @@
 
 /* Rodapé contínuo âncora em verde profundo Leal */
 .site-footer{
-  background:#123321;
-  border-top:1px solid rgba(18, 51, 33, 0.12);
+  background:#16442A;
+  border-top:1px solid rgba(22, 68, 42, 0.12);
 }
 
 @media (max-width:900px){
