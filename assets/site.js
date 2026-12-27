@@ -425,13 +425,15 @@
     }
 
     layers.forEach((el) => {
-      const py = parseFloat(el.dataset.kzPy || '0') * amp;
+      const isSquad = el.classList.contains('kz-squad-stage');
+      const py = parseFloat(el.dataset.kzPy || '0') * (isMob ? (isSquad ? 0.25 : 0.45) : 1.0);
       const rotAmp = parseFloat(el.dataset.kzRot || '0') * (isMob ? 0.4 : 1.0);
       const mxAmp = parseFloat(el.dataset.kzMx || '0') * (isMob ? 0 : 1);
       const myAmp = parseFloat(el.dataset.kzMy || '0') * (isMob ? 0 : 1);
 
       const tx = curMx * mxAmp;
-      const ty = p * -py + curMy * myAmp;
+      const rawTy = p * -py + curMy * myAmp;
+      const ty = isMob && isSquad ? Math.min(0, rawTy) : rawTy;
       const rz = p * rotAmp + curMx * (rotAmp ? 0.8 : 0);
 
       el.style.transform = rz

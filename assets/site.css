@@ -3169,28 +3169,28 @@
 
 @media (max-width: 900px){
   .kz-stage{
-    min-height:calc(100svh - 64px);
+    min-height:calc(100svh - 60px);
     padding-bottom:0;
   }
   .kz-ground-back{
     left:-45%;
     right:-45%;
-    bottom:-132px;
+    bottom:-108px;
     height:218px;
   }
   .kz-ground{
     left:-42%;
     right:-42%;
-    bottom:-138px;
+    bottom:-114px;
     height:212px;
   }
   .kz-layout{
     display:flex;
     flex-direction:column;
     justify-content:space-between;
-    min-height:calc(100svh - 64px);
-    padding:38px 20px 0;
-    gap:12px;
+    min-height:calc(100svh - 60px);
+    padding:30px 20px 30px;
+    gap:10px;
     text-align:center;
   }
   .kz-left{
@@ -3199,8 +3199,8 @@
     order:1;
   }
   .kz-brand-head{
-    width:min(206px, 58vw);
-    margin:0 auto 8px;
+    width:min(198px, 55vw);
+    margin:0 auto 6px;
   }
   .kz-kicker{ font-size:10px; margin-bottom:5px; }
   .kz-title{ font-size:30px; margin-bottom:8px; }
@@ -4417,14 +4417,18 @@
 .footer-placeholders{ color:rgba(250, 246, 236, 0.68); }
 
 @media (max-width:900px){
-  .dev-em-band{ padding:44px 24px 40px; }
+  .dev-em-band,
+  .emerald-closing-act .dev-em-band{ padding:34px 20px 34px; }
+  .dev-em-kicker{ margin:0 0 8px; }
+  .dev-em-title{ margin:0 0 22px; font-size:clamp(32px, 8.6vw, 40px); }
   .dev-em-row{
     grid-template-columns:1fr;
-    max-width:320px;
+    max-width:300px;
     gap:0;
-    padding:4px 0 8px;
+    padding:4px 0;
+    margin-bottom:24px;
   }
-  .dev-em-slot{ padding:20px 24px; }
+  .dev-em-slot{ padding:14px 20px; }
   .dev-em-slot + .dev-em-slot::before{
     left:50%;
     top:0;
@@ -4432,9 +4436,9 @@
     width:96px;
     height:1px;
   }
-  .dev-em-sabor{ max-width:186px; max-height:68px; }
-  .dev-em-itdk{  max-width:152px; max-height:106px; }
-  .dev-em-wr{    max-width:180px; max-height:98px; }
+  .dev-em-sabor{ max-width:170px; max-height:56px; }
+  .dev-em-itdk{  max-width:138px; max-height:88px; }
+  .dev-em-wr{    max-width:166px; max-height:82px; }
 }
 
 /* =========================================================
@@ -4884,7 +4888,7 @@
     margin-top:0;
   }
   .kz-clip-wrap .kz-stage{
-    min-height:calc(100svh - 64px);
+    min-height:calc(100svh - 60px);
     padding-top:0;
     padding-bottom:0;
     clip-path:none;
@@ -4897,6 +4901,9 @@
     height:auto;
     min-height:0;
     padding-top:0;
+  }
+  .emerald-closing-act .dev-em-band{
+    padding:34px 20px 34px;
   }
 }
 
