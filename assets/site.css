@@ -114,12 +114,12 @@
   .brand-logo {
     height: 58px;
     width: auto;
-    filter: drop-shadow(0 4px 14px rgba(4, 18, 11, 0.65));
+    filter: drop-shadow(0 2px 10px rgba(4, 18, 11, 0.34));
     transition: transform 0.25s ease, height 0.3s ease, filter 0.3s ease;
   }
   .topbar.scrolled .brand-logo {
     height: 44px;
-    filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.28));
+    filter: none;
   }
   .brand-logo:hover { transform: scale(1.03); }
   .nav { display: flex; align-items: center; gap: 38px; }
@@ -4626,12 +4626,18 @@
   background:rgba(217, 107, 31, 0.22);
 }
 .emerald-closing-act .dev-em-logo{
-  filter:brightness(0) saturate(100%) invert(20%) sepia(24%) saturate(1350%) hue-rotate(96deg) brightness(92%) contrast(94%);
-  opacity:0.92;
+  filter:none;
+  opacity:0.96;
+}
+.emerald-closing-act .dev-em-wr{
+  filter:brightness(0) saturate(100%) invert(14%) sepia(10%) saturate(600%) hue-rotate(175deg) brightness(95%) contrast(92%);
 }
 .emerald-closing-act .dev-em-slot:hover .dev-em-logo{
   opacity:1;
-  filter:brightness(0) saturate(100%) invert(42%) sepia(78%) saturate(1400%) hue-rotate(3deg) brightness(94%) contrast(96%) drop-shadow(0 8px 18px rgba(217, 107, 31, 0.20));
+  filter:drop-shadow(0 8px 18px rgba(22, 68, 42, 0.14));
+}
+.emerald-closing-act .dev-em-slot:hover .dev-em-wr{
+  filter:brightness(0) saturate(100%) invert(14%) sepia(10%) saturate(600%) hue-rotate(175deg) brightness(95%) contrast(92%) drop-shadow(0 8px 18px rgba(22, 68, 42, 0.14));
 }
 .emerald-closing-act .dev-em-cta{
   background:#D96B1F;
