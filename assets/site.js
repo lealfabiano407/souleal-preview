@@ -125,10 +125,12 @@
     const closeDrawer = () => {
       drawer.classList.remove('open');
       menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.setAttribute('aria-label', 'Abrir menu');
     };
     menuBtn.addEventListener('click', () => {
       const isOpen = drawer.classList.toggle('open');
       menuBtn.setAttribute('aria-expanded', String(isOpen));
+      menuBtn.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
     });
     drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeDrawer));
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
