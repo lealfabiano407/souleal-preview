@@ -2662,7 +2662,7 @@
     display:block;
     width:100%;
     aspect-ratio:9 / 16;
-    min-height:calc(100svh - 64px);
+    min-height:0;
     background:#1e3628;
     overflow:hidden;
   }
@@ -2737,12 +2737,14 @@
   .ve-slice-right{ left:75.5%; top:56%;   width:14%;   z-index:7; }
   .ve-slice-blur{  left:73%;   top:44.5%; width:12%;   z-index:8; }
   .ve-v11-copy{
-    position:relative;
+    position:absolute;
+    inset:0;
     z-index:10;
     width:100%;
-    min-height:calc(100svh - 64px);
+    height:100%;
+    min-height:0;
     margin-left:0;
-    padding:clamp(34px, 6.2svh, 70px) 24px clamp(14px, 3.5svh, 38px);
+    padding:10.5% 6% 4.5%;
     display:flex;
     flex-direction:column;
     align-items:center;
@@ -2750,42 +2752,42 @@
     text-align:center;
   }
   .ve-v11-logo{
-    height:clamp(38px, 10vw, 48px);
-    margin-bottom:clamp(14px, 2.2svh, 22px);
+    height:clamp(36px, 9.8vw, 45px);
+    margin-bottom:3.2%;
   }
   .ve-v11-title{
-    font-size:clamp(34px, 9.4vw, 44px);
-    line-height:1.04;
-    margin-bottom:clamp(12px, 1.8svh, 18px);
+    font-size:clamp(32px, 9.1vw, 41px);
+    line-height:1.02;
+    margin-bottom:2.8%;
   }
   .ve-v11-lead{
     align-items:center;
-    gap:4px;
+    gap:3px;
     margin:0;
     max-width:none;
     white-space:normal;
   }
   .ve-v11-prod{
-    font-size:clamp(18.5px, 5vw, 21px);
+    font-size:clamp(17.5px, 4.7vw, 20px);
   }
   .ve-v11-meta{
-    font-size:clamp(11.8px, 3.1vw, 12.8px);
-    letter-spacing:0.035em;
+    font-size:clamp(11px, 2.9vw, 12.5px);
+    letter-spacing:0.03em;
   }
-  .ve-v11-lead b{ margin:0 7px; }
+  .ve-v11-lead b{ margin:0 6px; }
   .ve-v11-actions{
     margin-top:auto;
     width:100%;
     justify-content:center;
     gap:12px 18px;
-    padding-top:20px;
+    padding-top:0;
   }
   .ve-v11-btn{
     width:100%;
-    max-width:254px;
+    max-width:248px;
     justify-content:center;
-    padding:13px 26px;
-    font-size:13.5px;
+    padding:11px 24px;
+    font-size:13.2px;
     box-shadow:0 10px 24px rgba(0,0,0,0.34);
   }
 }
@@ -3575,93 +3577,100 @@
 
 @media (max-width: 900px){
   .ck-rec-bridge{
-    background:linear-gradient(90deg, #2F526B 0%, #2D4960 50%, #1C3D52 100%);
+    background:linear-gradient(90deg, #2E526B 0%, #2C5165 25%, #2D4A60 50%, #1F4558 75%, #1D3D53 100%);
   }
   .ck-stage{
     position:sticky;
-    top:64px;
+    top:60px;
     z-index:1;
-    height:calc(100svh - 64px);
-    min-height:676px;
-    display:flex;
-    flex-direction:column;
+    width:100%;
+    aspect-ratio:9 / 16;
+    height:auto;
+    min-height:0;
+    display:block;
     background:#112A3E;
   }
   .ck-stage-picture::after{
     content:'';
     position:absolute;
-    inset:0 0 auto 0;
-    height:110px;
+    inset:auto 0 0 0;
+    height:34px;
     z-index:1;
     pointer-events:none;
-    background:linear-gradient(180deg, #112A3E 0%, #112A3E 20%, rgba(17,42,62,0) 100%);
+    background:linear-gradient(90deg, #2E526B 0%, #2C5165 25%, #2D4A60 50%, #1F4558 75%, #1D3D53 100%);
+    -webkit-mask-image:linear-gradient(180deg, transparent 0%, #000 100%);
+    mask-image:linear-gradient(180deg, transparent 0%, #000 100%);
   }
   .ck-stage-bg{
-    object-position:center 86%;
-    transform:translateY(14px) scale(1.03);
-    transform-origin:center bottom;
+    object-fit:cover;
+    object-position:center center;
+    transform:none;
   }
   .ck-hold-spacer{
     height:clamp(190px, 26svh, 240px);
   }
   .ck-stage-inner{
-    flex:1 1 auto;
+    position:absolute;
+    inset:0;
+    z-index:5;
     width:100%;
+    height:100%;
+    display:flex;
     flex-direction:column;
     align-items:center;
     text-align:center;
     justify-content:flex-start;
-    padding:clamp(22px, 4vh, 40px) 18px 26px;
+    padding:7.2% 4.5% 4.8%;
     gap:0;
   }
   .ck-stage-left{
     display:contents;
   }
-  .ck-brand-stack{ order:1; margin-bottom:clamp(10px, 1.8vh, 16px); }
-  .ck-stage-kicker{ font-size:clamp(10.5px, 2.85vw, 12px); margin-bottom:9px; }
-  .ck-brand-lockup{ gap:clamp(14px, 4vw, 18px); justify-content:center; }
-  .ck-stage-logo{ width:min(210px, 49vw); }
-  .ck-lockup-divider{ height:clamp(56px, 14.5vw, 68px); }
-  .ck-stage .ck-stage-eagle{ width:min(88px, 20.5vw); }
+  .ck-brand-stack{ order:1; margin-bottom:2.8%; }
+  .ck-stage-kicker{ font-size:clamp(9.5px, 2.7vw, 11.2px); margin-bottom:6px; }
+  .ck-brand-lockup{ gap:clamp(12px, 3.6vw, 16px); justify-content:center; }
+  .ck-stage-logo{ width:min(182px, 44vw); }
+  .ck-lockup-divider{ height:clamp(46px, 12.5vw, 56px); }
+  .ck-stage .ck-stage-eagle{ width:min(76px, 18.5vw); }
   .ck-stage-copy{
     order:2;
-    font-size:clamp(14px, 3.85vw, 15.8px);
-    line-height:1.42;
-    max-width:348px;
-    margin:0 auto clamp(12px, 2vh, 18px);
+    font-size:clamp(12.5px, 3.4vw, 14px);
+    line-height:1.38;
+    max-width:336px;
+    margin:0 auto 2.8%;
   }
-  .ck-flavors-label{ order:3; font-size:clamp(9.5px, 2.6vw, 10.8px); margin-bottom:7px; }
+  .ck-flavors-label{ order:3; font-size:clamp(8.8px, 2.4vw, 10px); margin-bottom:5px; }
   .ck-flavors{
     order:4;
     justify-content:center;
     flex-wrap:nowrap;
-    gap:clamp(5px, 1.6vw, 8px);
+    gap:clamp(4px, 1.4vw, 7px);
     margin:0;
   }
   .ck-flavor{
-    padding:6.5px clamp(10px, 2.9vw, 13px);
-    font-size:clamp(10.2px, 2.95vw, 12px);
+    padding:5.5px clamp(9px, 2.6vw, 12px);
+    font-size:clamp(9.6px, 2.75vw, 11.2px);
     white-space:nowrap;
   }
   .ck-stage-actions{
     order:6;
     flex-direction:column;
-    gap:10px;
+    gap:8px;
     width:100%;
     align-items:center;
     margin-top:auto;
-    padding-top:16px;
+    padding-top:0;
   }
   .ck-stage-cta{
     width:100%;
-    max-width:264px;
+    max-width:254px;
     justify-content:center;
-    padding:12px 24px;
-    font-size:13.5px;
+    padding:11px 24px;
+    font-size:13.2px;
     box-shadow:0 10px 24px rgba(0,0,0,0.34);
   }
   .ck-stage-link{
-    font-size:12.5px;
+    font-size:12px;
     text-shadow:0 2px 8px rgba(0,0,0,0.45);
   }
 }
@@ -4884,8 +4893,9 @@
     margin-top:0;
   }
   .ck-rec-bridge .ck-stage{
-    height:calc(100svh - 64px);
-    min-height:676px;
+    aspect-ratio:9 / 16;
+    height:auto;
+    min-height:0;
     padding-top:0;
   }
 }
