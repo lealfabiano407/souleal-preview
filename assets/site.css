@@ -114,12 +114,12 @@
   .brand-logo {
     height: 58px;
     width: auto;
-    filter: none;
-    transition: transform 0.25s ease, height 0.3s ease;
+    filter: drop-shadow(0 4px 14px rgba(4, 18, 11, 0.65));
+    transition: transform 0.25s ease, height 0.3s ease, filter 0.3s ease;
   }
   .topbar.scrolled .brand-logo {
     height: 44px;
-    filter: none;
+    filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.28));
   }
   .brand-logo:hover { transform: scale(1.03); }
   .nav { display: flex; align-items: center; gap: 38px; }
@@ -352,17 +352,22 @@
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: rgba(12, 34, 24, 0.34);
+    background: rgba(255, 214, 59, 0.28);
     backdrop-filter: blur(8px);
-    border: 1.5px solid rgba(255, 253, 247, 0.56);
+    border: 1.5px solid #FFD63B;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #FFFDF7;
-    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    color: #FFD63B;
+    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
     animation: gentleBob 2.6s ease-in-out infinite;
   }
-  .scroll-btn:hover { background: rgba(255, 214, 59, 0.28); border-color: #FFD63B; color: #FFD63B; }
+  .scroll-btn:hover {
+    background: rgba(255, 214, 59, 0.42);
+    border-color: #FFE46B;
+    color: #FFFDF7;
+    box-shadow: 0 0 18px rgba(255, 214, 59, 0.34);
+  }
   @keyframes gentleBob {
     0%, 100% { transform: translate(-50%, 0); }
     50% { transform: translate(-50%, 6px); }
