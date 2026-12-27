@@ -3338,7 +3338,7 @@
   width:min(520px, 42vw);
   display:flex;
   flex-direction:column;
-  align-items:flex-start;
+  align-items:center;
   position:relative;
   z-index:8;
 }
@@ -3406,11 +3406,13 @@
   letter-spacing:0.2em;
   text-transform:uppercase;
   color:rgba(246,220,128,0.88);
+  text-align:center;
   margin:0 0 11px;
 }
 .ck-flavors{
   display:flex;
   flex-wrap:wrap;
+  justify-content:center;
   gap:10px;
   margin:0 0 36px;
 }
@@ -3439,6 +3441,7 @@
 .ck-stage-actions{
   display:flex;
   align-items:center;
+  justify-content:center;
   flex-wrap:wrap;
   gap:24px;
 }
