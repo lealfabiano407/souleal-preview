@@ -3818,6 +3818,7 @@
   font-style:italic;
   color:#9E6E16;
   letter-spacing:-0.02em;
+  white-space:nowrap;
 }
 .rec-gal-all{
   display:inline-flex;
