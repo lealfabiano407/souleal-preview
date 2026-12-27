@@ -3539,19 +3539,34 @@
 }
 
 @media (max-width: 900px){
+  .ck-rec-bridge{
+    background:linear-gradient(90deg, #2F526B 0%, #2D4960 50%, #1C3D52 100%);
+  }
   .ck-stage{
     position:sticky;
     top:64px;
     z-index:1;
-    min-height:clamp(680px, calc(100svh - 64px), 820px);
+    min-height:calc(100dvh - 64px);
     display:flex;
     flex-direction:column;
+    background:#112A3E;
+  }
+  .ck-stage-picture::after{
+    content:'';
+    position:absolute;
+    inset:0 0 auto 0;
+    height:110px;
+    z-index:1;
+    pointer-events:none;
+    background:linear-gradient(180deg, #112A3E 0%, #112A3E 20%, rgba(17,42,62,0) 100%);
   }
   .ck-stage-bg{
-    object-position:center bottom;
+    object-position:center 92%;
+    transform:translateY(22px) scale(1.03);
+    transform-origin:center bottom;
   }
   .ck-hold-spacer{
-    height:clamp(220px, 32svh, 280px);
+    height:clamp(190px, 26svh, 240px);
   }
   .ck-stage-inner{
     flex:1 1 auto;
@@ -3560,14 +3575,14 @@
     align-items:center;
     text-align:center;
     justify-content:flex-start;
-    padding:28px 20px 26px;
+    padding:20px 18px 26px;
     gap:0;
   }
   .ck-stage-left{
     display:contents;
   }
-  .ck-brand-stack{ order:1; margin-bottom:12px; }
-  .ck-stage-kicker{ font-size:10.5px; margin-bottom:10px; }
+  .ck-brand-stack{ order:1; margin-bottom:8px; }
+  .ck-stage-kicker{ font-size:10.5px; margin-bottom:8px; }
   .ck-brand-lockup{ gap:14px; justify-content:center; }
   .ck-stage-logo{ width:min(176px, 46vw); }
   .ck-lockup-divider{ height:56px; }
@@ -3577,18 +3592,20 @@
     font-size:14px;
     line-height:1.42;
     max-width:320px;
-    margin:0 auto 14px;
+    margin:0 auto 10px;
   }
-  .ck-flavors-label{ order:3; font-size:9.5px; margin-bottom:8px; }
+  .ck-flavors-label{ order:3; font-size:9.5px; margin-bottom:6px; }
   .ck-flavors{
     order:4;
     justify-content:center;
-    gap:7px;
+    flex-wrap:nowrap;
+    gap:5px;
     margin:0;
   }
   .ck-flavor{
-    padding:7px 12px;
-    font-size:11.5px;
+    padding:6px 10px;
+    font-size:clamp(10.2px, 2.95vw, 11.5px);
+    white-space:nowrap;
   }
   .ck-stage-actions{
     order:6;
@@ -3597,7 +3614,7 @@
     width:100%;
     align-items:center;
     margin-top:auto;
-    padding-top:24px;
+    padding-top:16px;
   }
   .ck-stage-cta{
     width:100%;
@@ -4831,7 +4848,7 @@
     margin-top:0;
   }
   .ck-rec-bridge .ck-stage{
-    min-height:clamp(680px, calc(100svh - 64px), 820px);
+    min-height:calc(100dvh - 64px);
     padding-top:0;
   }
 }
