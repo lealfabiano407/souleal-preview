@@ -1823,9 +1823,10 @@
     .hero-leaf-fg-right { width: 145px; right: -14%; bottom: -8%; }
     .origin-line {
       bottom: 96px;
-      font-size: 10.5px;
-      letter-spacing: 0.08em;
-      max-width: 92vw;
+      font-size: clamp(9px, 2.55vw, 10.5px);
+      letter-spacing: 0.06em;
+      padding-inline: 16px;
+      max-width: 100%;
       white-space: nowrap;
       text-align: center;
     }
@@ -2331,9 +2332,7 @@
     .brand-hub-strip { padding: 28px 20px 44px; gap: 10px; }
     .brand-hub-pill { padding: 10px 16px; font-size: 13px; }
   }
-  @media (max-width: 380px) {
-    .signature-stage { transform: translate(-50%, -50%) scale(0.365); }
-  }
+
 
   /* ===== Formulário de contato (card "Deixe sua mensagem") ===== */
   .cf-quick { list-style: none; margin: 34px 0 0; padding: 0; display: grid; gap: 14px; max-width: 450px; }
@@ -2648,7 +2647,7 @@
     display:block;
     width:100%;
     aspect-ratio:9 / 16;
-    min-height:0;
+    min-height:calc(100svh - 64px);
     background:#1e3628;
     overflow:hidden;
   }
@@ -3135,7 +3134,7 @@
 
 @media (max-width: 900px){
   .kz-stage{
-    min-height:auto;
+    min-height:calc(100svh - 64px);
     padding-bottom:0;
   }
   .kz-ground-back{
@@ -3151,8 +3150,11 @@
     height:212px;
   }
   .kz-layout{
-    grid-template-columns:1fr;
-    padding:34px 20px 26px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    min-height:calc(100svh - 64px);
+    padding:38px 20px 0;
     gap:12px;
     text-align:center;
   }
@@ -3546,7 +3548,8 @@
     position:sticky;
     top:64px;
     z-index:1;
-    min-height:calc(100dvh - 64px);
+    height:calc(100svh - 64px);
+    min-height:676px;
     display:flex;
     flex-direction:column;
     background:#112A3E;
@@ -3561,8 +3564,8 @@
     background:linear-gradient(180deg, #112A3E 0%, #112A3E 20%, rgba(17,42,62,0) 100%);
   }
   .ck-stage-bg{
-    object-position:center 92%;
-    transform:translateY(22px) scale(1.03);
+    object-position:center 86%;
+    transform:translateY(14px) scale(1.03);
     transform-origin:center bottom;
   }
   .ck-hold-spacer{
@@ -3575,36 +3578,36 @@
     align-items:center;
     text-align:center;
     justify-content:flex-start;
-    padding:20px 18px 26px;
+    padding:clamp(22px, 4vh, 40px) 18px 26px;
     gap:0;
   }
   .ck-stage-left{
     display:contents;
   }
-  .ck-brand-stack{ order:1; margin-bottom:8px; }
-  .ck-stage-kicker{ font-size:10.5px; margin-bottom:8px; }
-  .ck-brand-lockup{ gap:14px; justify-content:center; }
-  .ck-stage-logo{ width:min(176px, 46vw); }
-  .ck-lockup-divider{ height:56px; }
-  .ck-stage .ck-stage-eagle{ width:min(74px, 19vw); }
+  .ck-brand-stack{ order:1; margin-bottom:clamp(10px, 1.8vh, 16px); }
+  .ck-stage-kicker{ font-size:clamp(10.5px, 2.85vw, 12px); margin-bottom:9px; }
+  .ck-brand-lockup{ gap:clamp(14px, 4vw, 18px); justify-content:center; }
+  .ck-stage-logo{ width:min(210px, 49vw); }
+  .ck-lockup-divider{ height:clamp(56px, 14.5vw, 68px); }
+  .ck-stage .ck-stage-eagle{ width:min(88px, 20.5vw); }
   .ck-stage-copy{
     order:2;
-    font-size:14px;
+    font-size:clamp(14px, 3.85vw, 15.8px);
     line-height:1.42;
-    max-width:320px;
-    margin:0 auto 10px;
+    max-width:348px;
+    margin:0 auto clamp(12px, 2vh, 18px);
   }
-  .ck-flavors-label{ order:3; font-size:9.5px; margin-bottom:6px; }
+  .ck-flavors-label{ order:3; font-size:clamp(9.5px, 2.6vw, 10.8px); margin-bottom:7px; }
   .ck-flavors{
     order:4;
     justify-content:center;
     flex-wrap:nowrap;
-    gap:5px;
+    gap:clamp(5px, 1.6vw, 8px);
     margin:0;
   }
   .ck-flavor{
-    padding:6px 10px;
-    font-size:clamp(10.2px, 2.95vw, 11.5px);
+    padding:6.5px clamp(10px, 2.9vw, 13px);
+    font-size:clamp(10.2px, 2.95vw, 12px);
     white-space:nowrap;
   }
   .ck-stage-actions{
@@ -4372,14 +4375,14 @@
 .footer-placeholders{ color:rgba(250, 246, 236, 0.68); }
 
 @media (max-width:900px){
-  .dev-em-band{ padding:74px 24px 66px; }
+  .dev-em-band{ padding:44px 24px 40px; }
   .dev-em-row{
     grid-template-columns:1fr;
-    max-width:340px;
+    max-width:320px;
     gap:0;
-    padding:8px 0;
+    padding:4px 0 8px;
   }
-  .dev-em-slot{ padding:34px 24px; }
+  .dev-em-slot{ padding:20px 24px; }
   .dev-em-slot + .dev-em-slot::before{
     left:50%;
     top:0;
@@ -4387,9 +4390,9 @@
     width:96px;
     height:1px;
   }
-  .dev-em-sabor{ max-width:210px; max-height:84px; }
-  .dev-em-itdk{  max-width:176px; max-height:128px; }
-  .dev-em-wr{    max-width:206px; max-height:118px; }
+  .dev-em-sabor{ max-width:186px; max-height:68px; }
+  .dev-em-itdk{  max-width:152px; max-height:106px; }
+  .dev-em-wr{    max-width:180px; max-height:98px; }
 }
 
 /* =========================================================
@@ -4839,7 +4842,7 @@
     margin-top:0;
   }
   .kz-clip-wrap .kz-stage{
-    min-height:auto;
+    min-height:calc(100svh - 64px);
     padding-top:0;
     padding-bottom:0;
     clip-path:none;
@@ -4848,7 +4851,8 @@
     margin-top:0;
   }
   .ck-rec-bridge .ck-stage{
-    min-height:calc(100dvh - 64px);
+    height:calc(100svh - 64px);
+    min-height:676px;
     padding-top:0;
   }
 }

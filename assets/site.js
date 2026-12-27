@@ -161,18 +161,14 @@
         }
       });
 
-      // One-shot arrival wink when #chips-king finishes scrolling and locks in frame
+      // Arrival wink ONCE per visit when #chips-king locks cleanly in frame; resets after leaving the screen completely
       const stage = wrap.closest('.ck-stage');
       const bridge = stage && stage.closest('.ck-rec-bridge');
       if (stage && bridge) {
-        let arrivalDone = false;
+        let hasWinkedThisVisit = false;
         let arrivalTimer = null;
         const slab = bridge.querySelector('.rec-slab-section');
         const ctas = stage.querySelector('.ck-stage-actions');
-        const cleanup = () => {
-          window.removeEventListener('scroll', checkFramed);
-          window.removeEventListener('resize', checkFramed);
-        };
         const isStageFramed = () => {
           const stickyTop = window.innerWidth <= 900 ? 64 : 72;
           const bRect = bridge.getBoundingClientRect();
@@ -185,15 +181,28 @@
           }
           return locked && eagleInView && slabClear;
         };
+        const isCompletelyLeft = () => {
+          const stickyTop = window.innerWidth <= 900 ? 64 : 72;
+          const bRect = bridge.getBoundingClientRect();
+          const vh = window.innerHeight || 820;
+          return bRect.bottom <= stickyTop || bRect.top >= vh;
+        };
         function checkFramed() {
-          if (arrivalDone) return;
+          if (isCompletelyLeft()) {
+            hasWinkedThisVisit = false;
+            if (arrivalTimer) {
+              clearTimeout(arrivalTimer);
+              arrivalTimer = null;
+            }
+            return;
+          }
+          if (hasWinkedThisVisit) return;
           if (isStageFramed()) {
             if (!arrivalTimer) {
               arrivalTimer = setTimeout(() => {
                 arrivalTimer = null;
-                if (!arrivalDone && !document.hidden && isStageFramed()) {
-                  arrivalDone = true;
-                  cleanup();
+                if (!hasWinkedThisVisit && !document.hidden && isStageFramed()) {
+                  hasWinkedThisVisit = true;
                   triggerWink();
                 }
               }, 280);
