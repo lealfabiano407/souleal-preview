@@ -589,10 +589,11 @@ img, svg, video{display:block}
 .ct-open-btn:disabled{opacity:0.7;cursor:wait;transform:none}
 .ct-open-note{font-size:12.5px;color:rgba(22, 68, 42, 0.68);margin:0}
 .ct-open-form .cf-status{text-align:left;margin-top:14px}
+.subpage .emerald-closing-act{background:#FAF8F2}
 .subpage .emerald-closing-act .contact-scene{min-height:calc(100vh - 210px);display:flex;align-items:center;padding:clamp(56px, 6vw, 92px) clamp(24px, 5.5vw, 84px)}
 .subpage .emerald-closing-act .ct-open-grid{width:100%}
 .bn-stage--sub{padding-top:clamp(54px, 5.5vw, 82px);padding-bottom:clamp(64px, 6vw, 88px)}
-.pm-brands{background:#FAF3E6;padding:clamp(64px, 6vw, 96px) clamp(24px, 5.2vw, 76px) clamp(52px, 5vw, 72px);border-top:1px solid rgba(16, 52, 36, 0.08)}
+.pm-brands{background:#FAF8F2;padding:clamp(64px, 6vw, 96px) clamp(24px, 5.2vw, 76px) clamp(52px, 5vw, 72px);border-top:1px solid rgba(16, 52, 36, 0.08)}
 .pm-head{max-width:1180px;margin:0 auto clamp(36px, 3.8vw, 52px);text-align:center}
 .pm-kicker{font-family:'Inter',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#C95E16;margin:0 0 10px}
 .pm-title{font-family:'Bricolage Grotesque','Inter',sans-serif;font-weight:800;font-size:clamp(34px, 3.8vw, 52px);line-height:1.02;letter-spacing:-0.036em;color:#16442A;margin:0}
