@@ -72,9 +72,8 @@
 
     .display {
       font-family: 'Bricolage Grotesque', 'Inter', -apple-system, sans-serif;
-      font-optical-sizing: auto;
-      letter-spacing: -0.008em;
-      font-weight: 700;
+      letter-spacing: -0.036em;
+      font-weight: 800;
       color: var(--ink);
     }
 
@@ -82,7 +81,7 @@
       font-family: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
       font-style: italic;
       font-weight: 400;
-      letter-spacing: 0.005em;
+      letter-spacing: -0.015em;
       color: var(--amber);
     }
 
@@ -213,19 +212,22 @@
       align-items: end;
     }
     .cover-headline {
-      font-size: clamp(34px, 5vw, 56px);
-      line-height: 1.12;
+      font-size: clamp(36px, 4.8vw, 62px);
+      line-height: 0.98;
+      letter-spacing: -0.038em;
     }
     .cover-headline .serif-it {
       display: block;
-      margin-top: 4px;
+      margin-top: 6px;
       font-size: 1.02em;
+      letter-spacing: -0.02em;
     }
     .cover-story {
-      font-size: 15.5px;
-      line-height: 1.72;
+      font-size: clamp(15.5px, 1.2vw, 17px);
+      font-weight: 500;
+      line-height: 1.62;
       color: var(--ink-soft);
-      max-width: 440px;
+      max-width: 460px;
     }
 
     .provenance {
@@ -251,13 +253,15 @@
     }
     .prov-item strong {
       font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: 0em;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
       color: var(--ink);
     }
     .prov-item span {
-      font-size: 12px;
+      font-size: 12.5px;
+      font-weight: 500;
       color: var(--stone);
     }
     .prov-sep {
@@ -293,15 +297,21 @@
       margin-bottom: clamp(40px, 6vw, 66px);
     }
     .chapter-title {
-      font-size: clamp(28px, 4vw, 44px);
-      line-height: 1.18;
+      font-size: clamp(32px, 4vw, 52px);
+      line-height: 1.02;
+      letter-spacing: -0.036em;
       margin-top: 10px;
     }
+    .chapter-title .serif-it {
+      font-size: 1.04em;
+      letter-spacing: -0.015em;
+    }
     .chapter-intro {
-      font-size: 14.5px;
-      line-height: 1.72;
+      font-size: 15.5px;
+      font-weight: 500;
+      line-height: 1.62;
       color: var(--ink-soft);
-      max-width: 410px;
+      max-width: 420px;
       justify-self: end;
     }
 
@@ -353,8 +363,10 @@
       opacity: 0.72;
     }
     .variety-name {
-      font-size: 25px;
-      letter-spacing: 0em;
+      font-size: clamp(26px, 2.25vw, 32px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.05;
     }
     .variety-meta {
       margin-top: 6px;
@@ -425,15 +437,21 @@
     }
 
     .spread-headline {
-      font-size: clamp(23px, 2.8vw, 31px);
-      line-height: 1.22;
+      font-size: clamp(28px, 3vw, 38px);
+      line-height: 1.04;
+      letter-spacing: -0.034em;
       margin-bottom: 14px;
     }
+    .spread-headline .serif-it {
+      font-size: 1.03em;
+      letter-spacing: -0.015em;
+    }
     .spread-text {
-      font-size: 14.5px;
-      line-height: 1.72;
+      font-size: 15.5px;
+      font-weight: 500;
+      line-height: 1.62;
       color: var(--ink-soft);
-      max-width: 430px;
+      max-width: 440px;
     }
 
     .spec-list {
