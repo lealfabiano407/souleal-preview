@@ -40,6 +40,8 @@ img, svg, video{display:block}
 .nav a:hover::after, .nav a.active::after{transform:scaleX(1)}
 .nav-cta{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;border-radius:999px;background:#F8D552;color:#0E341A;font-size:14px;font-weight:800;box-shadow:0 6px 18px rgba(0, 0, 0, 0.22);transition:transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease}
 .nav-cta:hover{transform:translateY(-2px);background:#ffe36e;box-shadow:0 10px 24px rgba(0, 0, 0, 0.28)}
+.nav-catalog{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:999px;background:rgba(10, 34, 24, 0.34);border:1.5px solid rgba(255, 253, 247, 0.42);color:#FFFDF7;font-size:14px;font-weight:700;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 18px rgba(0, 0, 0, 0.16);transition:transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease}
+.nav-catalog:hover{transform:translateY(-2px);background:rgba(255, 253, 247, 0.14);border-color:#FFD833;color:#FFD833;box-shadow:0 10px 24px rgba(0, 0, 0, 0.24)}
 .hero-journey-wrap{position:absolute;inset:0;z-index:6;overflow:hidden;pointer-events:none}
 .signature-stage{position:absolute;left:50%;top:50%;transform:translate(-50%, -50%);width:min(1240px, 92vw);height:460px;z-index:4}
 .journey-origin{position:absolute;left:2%;top:2%;display:flex;flex-direction:column;align-items:flex-start;z-index:5}
@@ -769,7 +771,10 @@ img, svg, video{display:block}
   .brand-logo{height:38px}
   .topbar.scrolled .brand-logo{height:32px}
   .nav{display:none}
-  .nav-cta{padding:8px 14px;font-size:13px;gap:6px}
+  .topbar-right{gap:8px}
+  .nav-cta{padding:8px 13px;font-size:12.5px;gap:5px}
+  .nav-catalog{padding:7px 12px;font-size:12.5px;gap:5px}
+  .nav-catalog svg{width:13px;height:13px}
   .menu-toggle{display:inline-flex}
   .hero{height:100svh;min-height:620px}
   .hero-bg{display:none}
@@ -1092,6 +1097,18 @@ img, svg, video{display:block}
   .bn-sh-ao{width:46%;height:10px}
   .bn-name{font-size:28px}
   .bn-cta{padding:14px 32px}
+}
+
+@media (max-width: 520px){
+  .topbar{padding:0 12px}
+  .brand-logo{height:30px}
+  .topbar.scrolled .brand-logo{height:28px}
+  .topbar-right{gap:6px}
+  .nav-catalog{padding:6px 10px;font-size:11.5px;gap:4px}
+  .nav-catalog svg{display:none}
+  .nav-cta{padding:7px 10px;font-size:11.5px;gap:4px}
+  .nav-cta svg{width:13px;height:13px}
+  .menu-toggle{width:34px;height:34px}
 }
 
 @media (prefers-reduced-motion: reduce){
