@@ -766,16 +766,21 @@ img, svg, video{display:block}
 @media (max-width: 900px){
   body{min-width:0;width:100%;overflow-x:clip}
   .wave{display:block;width:100%;height:auto}
-  .topbar{height:66px;padding:0 18px}
-  .topbar.scrolled{height:60px}
+  .topbar{height:68px;padding:0 18px}
+  .topbar.scrolled{height:62px}
   .brand-logo{height:38px}
-  .topbar.scrolled .brand-logo{height:32px}
+  .topbar.scrolled .brand-logo{height:34px}
   .nav{display:none}
   .topbar-right{gap:8px}
-  .nav-cta{padding:8px 13px;font-size:12.5px;gap:5px}
-  .nav-catalog{padding:7px 12px;font-size:12.5px;gap:5px}
-  .nav-catalog svg{width:13px;height:13px}
-  .menu-toggle{display:inline-flex}
+  .nav-catalog{padding:0 14px;height:38px;font-size:13px;gap:0;border-width:1px}
+  .nav-catalog svg{display:none}
+  .nav-cta{width:38px;height:38px;padding:0;justify-content:center;border-radius:50%;gap:0}
+  .nav-cta span{display:none}
+  .nav-cta svg{width:18px;height:18px}
+  .menu-toggle{display:inline-flex;width:38px;height:38px}
+  .menu-toggle::before{top:11px}
+  .menu-toggle::after{top:23px}
+  .menu-toggle[aria-expanded="true"]::before, .menu-toggle[aria-expanded="true"]::after{top:17px}
   .hero{height:100svh;min-height:620px}
   .hero-bg{display:none}
   .hero-bg-mob{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center}
@@ -1097,18 +1102,6 @@ img, svg, video{display:block}
   .bn-sh-ao{width:46%;height:10px}
   .bn-name{font-size:28px}
   .bn-cta{padding:14px 32px}
-}
-
-@media (max-width: 520px){
-  .topbar{padding:0 12px}
-  .brand-logo{height:30px}
-  .topbar.scrolled .brand-logo{height:28px}
-  .topbar-right{gap:6px}
-  .nav-catalog{padding:6px 10px;font-size:11.5px;gap:4px}
-  .nav-catalog svg{display:none}
-  .nav-cta{padding:7px 10px;font-size:11.5px;gap:4px}
-  .nav-cta svg{width:13px;height:13px}
-  .menu-toggle{width:34px;height:34px}
 }
 
 @media (prefers-reduced-motion: reduce){
