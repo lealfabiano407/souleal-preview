@@ -33,7 +33,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=130">
+<link rel="stylesheet" href="assets/site.css?v=133">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,13 +58,7 @@
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       "opens": "07:00",
       "closes": "18:00"
     }
@@ -76,40 +70,17 @@
       "email": "contato@souleal.com",
       "contactType": "customer service",
       "areaServed": "BR",
-      "availableLanguage": [
-        "Portuguese"
-      ]
+      "availableLanguage": ["Portuguese"]
     }
   ],
   "brand": [
-    {
-      "@type": "Brand",
-      "name": "Verde Essência"
-    },
-    {
-      "@type": "Brand",
-      "name": "Kidzz"
-    },
-    {
-      "@type": "Brand",
-      "name": "Banana Kids"
-    },
-    {
-      "@type": "Brand",
-      "name": "Chips King"
-    },
-    {
-      "@type": "Brand",
-      "name": "Sabor+"
-    },
-    {
-      "@type": "Brand",
-      "name": "ITADAKIMASU"
-    },
-    {
-      "@type": "Brand",
-      "name": "weRush"
-    }
+    { "@type": "Brand", "name": "Verde Essência" },
+    { "@type": "Brand", "name": "Kidzz" },
+    { "@type": "Brand", "name": "Banana Kids" },
+    { "@type": "Brand", "name": "Chips King" },
+    { "@type": "Brand", "name": "Sabor+" },
+    { "@type": "Brand", "name": "ITADAKIMASU" },
+    { "@type": "Brand", "name": "weRush" }
   ]
 }
 </script>
@@ -121,513 +92,335 @@
   "name": "Leal Comércio e Transporte",
   "url": "https://souleal.com/",
   "inLanguage": "pt-BR",
-  "publisher": {
-    "@id": "https://souleal.com/#organization"
-  }
+  "publisher": { "@id": "https://souleal.com/#organization" }
 }
 </script>
 </head>
-<body>
+<body class="home-v2">
   <header class="topbar" id="topbar">
-      <a href="./" aria-label="Leal — início"><img src="assets/leal-logo.svg?v=4" alt="Leal Comércio e Transporte" class="brand-logo" width="480" height="194"></a>
-      <nav class="nav" aria-label="Principal">
-        <a href="quem-somos/">Quem Somos</a>
-        <a href="produtos/">Produtos e Marcas</a>
-        <a href="#receitas">Receitas</a>
-        <a href="contato/">Contato</a>
-      </nav>
-      <div class="topbar-right">
-        <a href="catalogo/" class="nav-catalog">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          <span>Catálogo</span>
-        </a>
-        <a href="https://wa.me/5551996015945" target="_blank" rel="noopener noreferrer" class="nav-cta" aria-label="Falar no WhatsApp">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.87 9.87 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
-          <span>WhatsApp</span>
-        </a>
-        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        </button>
-      </div>
-    </header>
-
-    <div class="mobile-drawer" id="mobile-drawer" aria-label="Menu móvel">
+    <a href="./" aria-label="Leal — início"><img src="assets/leal-logo.svg?v=4" alt="Leal Comércio e Transporte" class="brand-logo" width="480" height="194"></a>
+    <nav class="nav" aria-label="Principal">
       <a href="quem-somos/">Quem Somos</a>
-      <a href="produtos/">Produtos e Marcas</a>
-      <a href="catalogo/">Catálogo</a>
+      <a href="#caminhos">Produtos</a>
       <a href="#receitas">Receitas</a>
+      <a href="#impacto">Impacto</a>
       <a href="contato/">Contato</a>
-      <a href="https://wa.me/5551996015945" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp →</a>
+    </nav>
+    <div class="topbar-right">
+      <a href="catalogo/" class="nav-catalog">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span>Catálogo</span>
+      </a>
+      <a href="https://wa.me/5551996015945" target="_blank" rel="noopener noreferrer" class="nav-cta" aria-label="Falar no WhatsApp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.87 9.87 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Menu móvel">
+    <a href="quem-somos/">Quem Somos</a>
+    <a href="#caminhos">Produtos e Marcas</a>
+    <a href="catalogo/">Catálogo</a>
+    <a href="#receitas">Receitas</a>
+    <a href="#impacto">Impacto</a>
+    <a href="contato/">Contato</a>
+    <a href="https://wa.me/5551996015945" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp →</a>
+  </div>
 
   <main>
-  <div class="hero-about-bridge">
-  <section class="hero" id="inicio">
-    <img class="hero-bg-mob" src="assets/hero-mobile-static.webp" alt="" width="608" height="1080" fetchpriority="high" decoding="async" aria-hidden="true">
-    <video class="hero-bg" id="hero-video" autoplay muted loop playsinline preload="none"></video>
-    <script>
-      (function () {
-        var v = document.getElementById('hero-video');
-        if (!v) return;
-        if (window.matchMedia('(max-width: 900px)').matches) return;
-        v.muted = true;
-        v.defaultMuted = true;
-        v.playsInline = true;
-        v.setAttribute('muted', '');
-        v.setAttribute('playsinline', '');
-        v.poster = 'assets/hero-poster-4k.webp';
-        v.src = 'assets/video/hero-folha-4k.mp4';
-        if (!(navigator.connection && navigator.connection.saveData)) {
-          v.preload = 'auto';
-        }
-        v.play && v.play().catch(function () {});
-      })();
-    </script>
-    <div class="hero-sun"></div>
-
-    <div class="hero-journey-wrap">
-      <h1 class="signature-stage">
-        <span class="journey-origin">
-          <span class="journey-da">Da</span>
-          <span class="journey-raiz">RAIZ</span>
-        </span>
-
-        <svg class="journey-arc" viewBox="0 0 1240 460" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="silkGoldAura" x1="460" y1="143" x2="786" y2="368" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFD84D" stop-opacity="0"/>
-              <stop offset="16%" stop-color="#FFD84D" stop-opacity="0.34"/>
-              <stop offset="50%" stop-color="#FFF2B2" stop-opacity="0.46"/>
-              <stop offset="84%" stop-color="#FFD84D" stop-opacity="0.34"/>
-              <stop offset="100%" stop-color="#FFD84D" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="silkGoldCore" x1="460" y1="143" x2="786" y2="368" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFE678" stop-opacity="0"/>
-              <stop offset="12%" stop-color="#FFD84D" stop-opacity="0.92"/>
-              <stop offset="50%" stop-color="#FFF9D6" stop-opacity="1"/>
-              <stop offset="88%" stop-color="#FFD84D" stop-opacity="0.92"/>
-              <stop offset="100%" stop-color="#FFE678" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="silkGoldAuraMob" x1="388" y1="172" x2="758" y2="358" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFD84D" stop-opacity="0"/>
-              <stop offset="16%" stop-color="#FFD84D" stop-opacity="0.34"/>
-              <stop offset="50%" stop-color="#FFF2B2" stop-opacity="0.46"/>
-              <stop offset="84%" stop-color="#FFD84D" stop-opacity="0.34"/>
-              <stop offset="100%" stop-color="#FFD84D" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="silkGoldCoreMob" x1="388" y1="172" x2="758" y2="358" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFE678" stop-opacity="0"/>
-              <stop offset="12%" stop-color="#FFD84D" stop-opacity="0.92"/>
-              <stop offset="50%" stop-color="#FFF9D6" stop-opacity="1"/>
-              <stop offset="88%" stop-color="#FFD84D" stop-opacity="0.92"/>
-              <stop offset="100%" stop-color="#FFE678" stop-opacity="0"/>
-            </linearGradient>
-            <filter id="silkAuraBlur" x="-15%" y="-25%" width="130%" height="150%">
-              <feGaussianBlur stdDeviation="2.6"/>
-            </filter>
-            <filter id="silkCoreGlow" x="-15%" y="-25%" width="130%" height="150%">
-              <feGaussianBlur stdDeviation="0.9" result="b"/>
-              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-            </filter>
-          </defs>
-          <path class="journey-arc-path journey-arc-desk" d="M 460 143 C 615 144, 670 364, 786 368" stroke="url(#silkGoldAura)" stroke-width="5.2" stroke-linecap="round" fill="none" filter="url(#silkAuraBlur)"/>
-          <path class="journey-arc-path journey-arc-desk" d="M 460 143 C 615 144, 670 364, 786 368" stroke="url(#silkGoldCore)" stroke-width="2.1" stroke-linecap="round" fill="none" filter="url(#silkCoreGlow)"/>
-          <path class="journey-arc-path journey-arc-mob" d="M 388 172 C 618 178, 636 346, 758 358" stroke="url(#silkGoldAuraMob)" stroke-width="5.2" vector-effect="non-scaling-stroke" stroke-linecap="round" fill="none" filter="url(#silkAuraBlur)"/>
-          <path class="journey-arc-path journey-arc-mob" d="M 388 172 C 618 178, 636 346, 758 358" stroke="url(#silkGoldCoreMob)" stroke-width="2.1" vector-effect="non-scaling-stroke" stroke-linecap="round" fill="none" filter="url(#silkCoreGlow)"/>
-        </svg>
-
-        <span class="journey-para">para</span>
-
-        <span class="journey-dest">
-          <span class="journey-sua">Sua</span>
-          <span class="journey-mesa">MESA</span>
-        </span>
-      </h1>
-
-      <!-- 3D foreground banana leaf layer passing IN FRONT OF RAIZ -->
-      <picture><source media="(max-width: 900px)" srcset="assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-main"></picture>
-      <picture><source media="(max-width: 900px)" srcset="assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-base"></picture>
-      <picture><source media="(max-width: 900px)" srcset="assets/hero-leaf-fg-mob.webp"><img src="assets/hero-leaf-fg.webp" alt="" aria-hidden="true" class="hero-leaf-fg hero-leaf-fg-right"></picture>
-    </div>
-
-    <p class="origin-line"><b>Leal Comércio e Transporte</b> · Três Cachoeiras, RS</p>
-    <a href="#quem-somos" class="scroll-btn" aria-label="Rolar para Quem Somos">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-    </a>
-    <div class="hero-depth-veil" id="hero-depth-veil" aria-hidden="true"></div>
-  </section>
-
-  <section class="about-scene" id="quem-somos">
-    <img src="assets/hands-bananas.webp" alt="Mãos segurando bananas selecionadas pela Leal" class="about-bg-photo" loading="lazy" decoding="async" width="900" height="1350">
-    <div class="about-bg-veil" aria-hidden="true"></div>
-    <div class="about-content reveal">
-      <p class="about-kicker"><i></i>Quem somos · Três Cachoeiras, RS</p>
-      <h2 class="about-headline">Mais de 20 anos<em>de dedicação familiar.</em></h2>
-      <p class="about-copy">
-        Especialistas em bananas orgânicas, selecionando e entregando frescor com cuidado familiar do Rio Grande do Sul até São Paulo e Rio de Janeiro.
-      </p>
-      <a href="#contato" class="about-cta">Falar com o comercial →</a>
-      <div class="about-pillars" aria-label="Dados Leal">
-        <div class="about-pillar">
-          <b>Desde 2006</b>
-          <span>Mais de 20 anos</span>
-        </div>
-        <div class="about-pillar about-pillar--seal">
-          <img src="assets/selo-organico-brasil.webp" alt="Selo Produto Orgânico Brasil" class="about-seal-img" width="420" height="207" loading="lazy" decoding="async">
-          <span>Certificação Brasil</span>
-        </div>
-        <div class="about-pillar">
-          <b>5 estados</b>
-          <span>RS, SC, PR, SP e RJ</span>
+    <!-- 1. HERO -->
+    <section class="hm-hero" id="inicio" aria-label="Leal — Da raiz para sua mesa">
+      <picture class="hm-hero-pic" aria-hidden="true">
+        <source media="(max-width: 900px)" srcset="assets/hero-mobile-static.webp">
+        <img src="assets/hero-poster-4k.webp" alt="" class="hm-hero-bg" fetchpriority="high" decoding="async" width="1920" height="1080">
+      </picture>
+      <video class="hm-hero-video" id="hero-video" autoplay muted loop playsinline preload="none" aria-hidden="true"></video>
+      <script>
+        (function () {
+          var v = document.getElementById('hero-video');
+          if (!v || window.matchMedia('(max-width: 900px)').matches) return;
+          v.muted = true; v.defaultMuted = true; v.playsInline = true;
+          v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+          v.poster = 'assets/hero-poster-4k.webp';
+          v.src = 'assets/video/hero-folha-4k.mp4';
+          if (!(navigator.connection && navigator.connection.saveData)) v.preload = 'auto';
+          v.play && v.play().catch(function () {});
+        })();
+      </script>
+      <div class="hm-hero-veil" aria-hidden="true"></div>
+      <div class="hm-hero-inner">
+        <p class="hm-hero-kicker">Três Cachoeiras, RS · Desde 2006</p>
+        <h1 class="hm-hero-title">Da raiz<em>para sua mesa.</em></h1>
+        <p class="hm-hero-sub">Bananas orgânicas e snacks naturais — aproveitando cada colheita por inteiro, com dignidade para quem produz.</p>
+        <div class="hm-hero-actions">
+          <a href="#caminhos" class="hm-hero-btn">Explorar os 4 caminhos <span aria-hidden="true">→</span></a>
+          <a href="quem-somos/" class="hm-hero-link">Nossa história</a>
         </div>
       </div>
-    </div>
-  </section>
-  </div>
-  <script>
-    (function () {
-      var veil = document.getElementById('hero-depth-veil');
-      var about = document.getElementById('quem-somos');
-      if (!veil || !about) return;
-      var ticking = false;
-      function update() {
-        ticking = false;
-        var h = window.innerHeight || 900;
-        var top = about.getBoundingClientRect().top;
-        var p = Math.max(0, Math.min(1, (h - top) / h));
-        veil.style.opacity = (p * 0.38).toFixed(3);
-      }
-      window.addEventListener('scroll', function () {
-        if (!ticking) { ticking = true; requestAnimationFrame(update); }
-      }, { passive: true });
-      update();
-    })();
-  </script>
+    </section>
 
-  <section class="bn-stage" id="produtos" aria-label="Bananas orgânicas selecionadas">
-    <div class="bn-head reveal">
-      <p class="bn-kicker">Orgânicas</p>
-      <h2 class="bn-title">Bananas <em>selecionadas.</em></h2>
-    </div>
-
-    <div class="bn-grid">
-      <article class="bn-item reveal">
-        <div class="bn-visual">
-          <div class="bn-sh" aria-hidden="true"></div>
-          <div class="bn-sh-ao" aria-hidden="true"></div>
-          <img src="assets/banana-prata.webp?v=2" alt="Banana Prata orgânica" class="bn-img bn-img-prata" loading="lazy" decoding="async" width="516" height="420">
-        </div>
-        <h3 class="bn-name">Prata</h3>
-      </article>
-
-      <article class="bn-item reveal">
-        <div class="bn-visual">
-          <div class="bn-sh" aria-hidden="true"></div>
-          <div class="bn-sh-ao" aria-hidden="true"></div>
-          <img src="assets/banana-caturra.webp?v=2" alt="Banana Caturra orgânica" class="bn-img bn-img-caturra" loading="lazy" decoding="async" width="560" height="385">
-        </div>
-        <h3 class="bn-name">Caturra</h3>
-      </article>
-
-      <article class="bn-item reveal">
-        <div class="bn-visual">
-          <div class="bn-sh" aria-hidden="true"></div>
-          <div class="bn-sh-ao" aria-hidden="true"></div>
-          <img src="assets/banana-maca.webp?v=2" alt="Banana Maçã orgânica" class="bn-img bn-img-maca" loading="lazy" decoding="async" width="560" height="410">
-        </div>
-        <h3 class="bn-name">Maçã</h3>
-      </article>
-    </div>
-
-    <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20bananas%20org%C3%A2nicas%20Prata%2C%20Caturra%20ou%20Ma%C3%A7%C3%A3." target="_blank" rel="noopener noreferrer" class="bn-cta reveal">Solicitar cotação →</a>
-    <!-- Opção 1: curva orgânica pura (#FAF8F2 -> verde fosco #16291e), ancorada em #produtos para evitar sombra no topo -->
-    <svg class="ve-v11-wave-top" viewBox="0 0 1440 116" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0,0 L1440,0 L1440,40 C1080,118 420,-16 0,68 Z" fill="#FAF8F2"/>
-    </svg>
-  </section>
-
-  <div class="ve-clip-wrap">
-  <section class="ve-v11" id="verde-essencia" aria-label="Verde Essência — Snack Líquido de Banana">
-
-    <!-- Full-bleed desktop canvas / stacked mobile visual stage -->
-    <div class="ve-v11-media" aria-hidden="true">
-      <div class="ve-v11-stage">
-        <picture class="ve-v11-pic-bg" aria-hidden="true">
-          <source media="(max-width: 900px)" srcset="assets/verde-v12-stage-mob.webp">
-          <img src="assets/verde-v12-stage-clean.webp" class="ve-v11-bg" alt="" width="2016" height="1134" loading="lazy" decoding="async">
-        </picture>
-        <div class="ve-v11-halo"></div>
-
-        <!-- 4 independent 4K macro banana slices moving boldly up & down in 3D safe zones (bottle stays 100% locked) -->
-        <img src="assets/verde-slice-top-4k.webp?v=3"       class="ve-slice ve-slice-top"   data-ve-parallax data-py="88"   data-px="4"  data-z="16" data-rx="-12" data-ry="-12" data-base-rot="-8"  data-rot="-24" data-scale="1.03" data-mouse="8"  data-shadow="8"  alt="" width="639" height="623" loading="lazy" decoding="async">
-        <img src="assets/verde-slice-big-4k.webp?v=3"       class="ve-slice ve-slice-big"   data-ve-parallax data-py="-175" data-px="-6" data-z="50" data-rx="14"  data-ry="16"  data-base-rot="-6"  data-rot="28"  data-scale="1.06" data-mouse="15" data-shadow="16" alt="" width="750" height="753" loading="lazy" decoding="async">
-        <img src="assets/verde-slice-right-4k.webp?v=3"     class="ve-slice ve-slice-right" data-ve-parallax data-py="-220" data-px="6"  data-z="44" data-rx="12"  data-ry="-18" data-base-rot="14"  data-rot="32"  data-scale="1.05" data-mouse="14" data-shadow="14" alt="" width="639" height="634" loading="lazy" decoding="async">
-        <img src="assets/verde-slice-front-4k.webp?v=3" class="ve-slice ve-slice-blur"  data-ve-parallax data-py="-285" data-px="-8" data-z="82" data-rx="16"  data-ry="20"  data-base-rot="32"  data-rot="-34" data-scale="1.10" data-mouse="20" data-shadow="20" alt="" width="590" height="608" loading="lazy" decoding="async">
-
-        <!-- Bottle + splash + pedestal 100% STATIC and grounded -->
-        <div class="ve-v11-bottle-group">
-          <img src="assets/verde-bottle-300ml.webp" class="ve-v11-bottle" alt="Garrafa 300 ml Snack Líquido sabor banana Verde Essência" width="437" height="1063" loading="lazy" decoding="async">
-          <picture class="ve-v12-pic-splash" aria-hidden="true">
-            <source media="(max-width: 900px)" srcset="assets/verde-v12-front-splash-mob.webp">
-            <img src="assets/verde-v12-front-splash.webp" class="ve-v12-splash-front" alt="" width="2016" height="1134" loading="lazy" decoding="async">
-          </picture>
-        </div>
-      </div>
-    </div>
-
-    <div class="ve-v11-scrim" aria-hidden="true"></div>
-
-    <!-- Editorial left copy -->
-    <div class="ve-v11-copy reveal">
-      <img src="assets/verde-logo-light-hd.webp" class="ve-v11-logo" alt="Verde Essência" width="2238" height="798" loading="lazy" decoding="async">
-      <h2 class="ve-v11-title">Banana<br>cremosa.<br><span>Energia real.</span></h2>
-      <p class="ve-v11-lead"><span class="ve-v11-prod">Snack líquido</span><span class="ve-v11-meta">300 ml e 500 ml<b>·</b>Sem açúcar adicionado</span></p>
-      <div class="ve-v11-actions">
-        <a href="verde-essencia/" class="ve-v11-btn">Conhecer a linha →</a>
-      </div>
-    </div>
-
-  </section>
-  </div>
-
-  <!-- KIDZZ D2 ZESPRI 3D: 1 dobra limpa com parallax 3D em 4 planos (sem nuvens, sem sol, sem recorte de braço) -->
-  <div class="kz-clip-wrap">
-  <section class="kz-stage" id="kidzz" aria-label="Kidzz — Linha infantil e Banana Kids">
-    <div class="kz-grain" aria-hidden="true"></div>
-    <div class="kz-ground-back" data-kz-parallax data-kz-py="20" data-kz-mx="7" data-kz-my="3" aria-hidden="true"></div>
-    <div class="kz-ground" data-kz-parallax data-kz-py="38" data-kz-mx="12" data-kz-my="5" aria-hidden="true"></div>
-
-    <div class="kz-layout">
-      <!-- ESQUERDA: Marca principal Kidzz com LINHA INFANTIL centralizado (sem traço amarelo) -->
-      <div class="kz-left reveal" data-kz-parallax data-kz-py="14" data-kz-mx="5" data-kz-my="2">
-        <div class="kz-brand-head">
-          <p class="kz-kicker">Linha infantil</p>
-          <img src="assets/kidzz-logo-hd.webp" alt="Kidzz" class="kz-logo" width="1600" height="1048" loading="lazy" decoding="async">
-        </div>
-        <h2 class="kz-title">Lanchinho prático<br><em>e divertido!</em></h2>
-        <p class="kz-copy">A banana certa para a lancheira: pequena no tamanho, gigante no sabor e pronta pro recreio.</p>
-        <div class="kz-actions">
-          <a href="kidzz/" class="kz-cta">Conhecer a Kidzz <span aria-hidden="true">→</span></a>
-          <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20a%20linha%20Kidzz." target="_blank" rel="noopener noreferrer" class="kz-link">Solicitar cotação</a>
-        </div>
-      </div>
-
-      <!-- CENTRO: Turminha 3D unificada (100% íntegra) com sombras reais travadas em cada sola -->
-      <div class="kz-center">
-        <div class="kz-squad-stage" data-kz-parallax data-kz-py="40" data-kz-mx="16" data-kz-my="6">
-          <div class="kz-sh-group" aria-hidden="true"></div>
-          <div class="kz-sh-cast kz-c-l1" aria-hidden="true"></div>
-          <div class="kz-sh-cast kz-c-l2" aria-hidden="true"></div>
-          <div class="kz-sh-cast kz-c-h" aria-hidden="true"></div>
-          <div class="kz-sh-cast kz-c-r1" aria-hidden="true"></div>
-          <div class="kz-sh-cast kz-c-r2" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-l1a" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-l1b" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-l2a" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-l2b" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-ha" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-hb" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-r1a" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-r1b" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-r2a" aria-hidden="true"></div>
-          <div class="kz-sh-ao kz-a-r2b" aria-hidden="true"></div>
-          <img src="assets/kidzz-squad-3d.webp" alt="Turminha de bananas Kidzz" class="kz-body" width="1106" height="784" loading="lazy" decoding="async">
-        </div>
-      </div>
-
-      <!-- CANTO SUPERIOR DIREITO: Convite integrado Banana Kids flutuando em plano frontal -->
-      <div class="kz-right reveal" data-kz-parallax data-kz-py="-46" data-kz-rot="3" data-kz-mx="22" data-kz-my="9">
-        <a href="kidzz/#banana-kids" class="kz-bk-card" aria-label="Conheça também Banana Kids — ver apresentação completa">
-          <div class="kz-bk-wavy-wrap">
-            <svg class="kz-bk-wavy-svg" viewBox="0 0 600 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <defs>
-                <clipPath id="kzBkWavyClip">
-                  <path d="M300,26 C348,26 376,66 426,64 C478,62 508,108 518,154 C528,200 572,226 572,272 C572,318 526,344 514,388 C502,432 458,452 408,448 C358,444 334,468 300,468 C266,468 242,444 192,448 C142,452 98,432 86,388 C74,344 28,318 28,272 C28,226 72,200 82,154 C92,108 122,62 174,64 C224,66 252,26 300,26 Z"/>
-                </clipPath>
-              </defs>
-              <path d="M300,26 C348,26 376,66 426,64 C478,62 508,108 518,154 C528,200 572,226 572,272 C572,318 526,344 514,388 C502,432 458,452 408,448 C358,444 334,468 300,468 C266,468 242,444 192,448 C142,452 98,432 86,388 C74,344 28,318 28,272 C28,226 72,200 82,154 C92,108 122,62 174,64 C224,66 252,26 300,26 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round"/>
-              <image href="assets/banana-kids-editorial.webp" x="10" y="10" width="580" height="470" preserveAspectRatio="xMidYMid slice" clip-path="url(#kzBkWavyClip)"/>
-              <path d="M300,26 C348,26 376,66 426,64 C478,62 508,108 518,154 C528,200 572,226 572,272 C572,318 526,344 514,388 C502,432 458,452 408,448 C358,444 334,468 300,468 C266,468 242,444 192,448 C142,452 98,432 86,388 C74,344 28,318 28,272 C28,226 72,200 82,154 C92,108 122,62 174,64 C224,66 252,26 300,26 Z" fill="none" stroke="#FFD13B" stroke-width="6" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <div class="kz-bk-pill">
-            <img src="assets/banana-kids-logo.webp" alt="Banana Kids" class="kz-bk-mini-logo" width="420" height="203" loading="lazy" decoding="async">
-            <div class="kz-bk-pill-text">
-              <span class="kz-bk-desk-text">
-                <small>Conheça também</small>
-                <strong>Ver Banana Kids <span aria-hidden="true">→</span></strong>
-              </span>
-              <span class="kz-bk-mob-text">Conheça a nossa incrível<br><strong>Banana Kids <span aria-hidden="true">→</span></strong></span>
+    <!-- 2. FAIXA AMARELA -->
+    <section class="yellow-story-band" id="quem-somos" aria-label="Quem Somos">
+      <div class="ys-grid">
+        <div class="ys-copy">
+          <p class="ys-kicker">Três Cachoeiras, RS · Desde 2006</p>
+          <h2 class="ys-title">Mais valor para a fruta.<br>Dignidade para quem produz.</h2>
+          <p class="ys-sub">
+            Começamos fortalecendo a banana orgânica da nossa região. Hoje, da mesma fruta, nascem novos caminhos — role e descubra.
+          </p>
+          <div class="ys-footer-row">
+            <a href="catalogo/" class="ys-btn">Abrir Catálogo 2026 <span aria-hidden="true">→</span></a>
+            <a href="quem-somos/" class="ys-link">Nossa história →</a>
+            <div class="ys-seal">
+              <img src="assets/selo-organico-brasil.webp" alt="Selo Produto Orgânico Brasil" width="420" height="207" loading="lazy" decoding="async">
+              <span>Certificação<br>Orgânico Brasil</span>
             </div>
           </div>
-        </a>
+        </div>
+        <div class="ys-photo">
+          <img src="assets/hands-bananas.webp" alt="Mãos segurando bananas selecionadas pela Leal" loading="lazy" decoding="async" width="900" height="1350">
+        </div>
       </div>
-    </div>
+    </section>
 
-  </section>
-  </div>
+    <!-- 3. SLIDER FULL-BLEED: UMA FRUTA, QUATRO CAMINHOS -->
+    <section class="hm-paths" id="caminhos" aria-label="Uma fruta, quatro caminhos">
+      <div class="hm-paths-intro">
+        <p class="hm-paths-kicker">Produtos &amp; Marcas da Casa</p>
+        <h2 class="hm-paths-title">Uma fruta, <em>quatro caminhos.</em></h2>
+      </div>
 
+      <div class="hm-slider is-light" id="brand-slider" role="region" aria-roledescription="carousel" aria-label="Marcas da casa Leal" tabindex="0">
+        <button type="button" class="hm-arrow hm-prev" id="sl-prev" aria-label="Marca anterior">‹</button>
+        <button type="button" class="hm-arrow hm-next" id="sl-next" aria-label="Próxima marca">›</button>
 
-  <div class="ck-rec-bridge">
-    <!-- CHIPS KING: Palco único azul real de estúdio (Opção 4 PC + Opção 2 celular, sem colagem de bowl) -->
-    <section class="ck-stage" id="chips-king" aria-label="Chips King — Banana chips crocantes">
-      <picture class="ck-stage-picture" aria-hidden="true">
-        <source media="(max-width: 900px)" srcset="assets/chips-stage-mob.webp">
-        <img src="assets/chips-stage-pc.webp" alt="" class="ck-stage-bg" width="2000" height="1125" loading="lazy" decoding="async">
-      </picture>
-      <div class="ck-stage-inner">
-        <div class="ck-stage-left reveal">
-          <div class="ck-brand-stack">
-            <p class="ck-stage-kicker">Snacks crocantes</p>
-            <div class="ck-brand-lockup">
-              <img src="assets/chips-logo-white.webp" alt="Chips King" class="ck-stage-logo" width="1400" height="742" loading="lazy" decoding="async">
-              <span class="ck-lockup-divider" aria-hidden="true"></span>
-              <div class="ck-eagle-wrap ck-stage-eagle" role="button" tabindex="0" aria-label="Piscar o brasão da águia Chips King">
-                <div class="ck-eagle-inner">
-                  <img src="assets/chips-eagle-gold.webp" alt="Brasão Chips King" class="ck-eagle ck-eagle-open" width="677" height="855" loading="lazy" decoding="async">
-                  <img src="assets/chips-eagle-gold-blink.webp" alt="" aria-hidden="true" class="ck-eagle ck-eagle-blink" width="677" height="855" loading="lazy" decoding="async">
+        <div class="hm-slides">
+          <!-- 01 · BANANAS ORGÂNICAS (inicial) -->
+          <article class="hm-slide hm-slide--bananas is-active" data-theme="light" aria-label="01 Bananas Selecionadas">
+            <div class="hm-slide-inner hm-bn-grid">
+              <div class="hm-slide-copy">
+                <p class="hm-sl-kicker hm-sl-kicker--dark">In natura · Orgânicas</p>
+                <h3 class="hm-sl-title hm-sl-title--dark">Onde tudo<br><em>começa.</em></h3>
+                <p class="hm-sl-text hm-sl-text--dark">Prata, Caturra e Maçã orgânicas — colhidas em Três Cachoeiras, pesadas, selecionadas e embaladas no padrão Leal.</p>
+                <a href="produtos/" class="hm-sl-cta hm-sl-cta--dark">Conhecer as 3 variedades <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="hm-bn-trio">
+                <div class="hm-bn-item">
+                  <img src="assets/banana-prata.webp?v=2" alt="Banana Prata orgânica" width="516" height="420" loading="lazy" decoding="async">
+                  <span>Prata</span>
+                </div>
+                <div class="hm-bn-item">
+                  <img src="assets/banana-caturra.webp?v=2" alt="Banana Caturra orgânica" width="560" height="385" loading="lazy" decoding="async">
+                  <span>Caturra</span>
+                </div>
+                <div class="hm-bn-item">
+                  <img src="assets/banana-maca.webp?v=2" alt="Banana Maçã orgânica" width="560" height="410" loading="lazy" decoding="async">
+                  <span>Maçã</span>
                 </div>
               </div>
             </div>
-          </div>
-          <p class="ck-stage-copy">Banana chips douradas, leves e crocantes <br>feitas para qualquer pausa do dia.</p>
-          <p class="ck-flavors-label">Sabores disponíveis</p>
-          <div class="ck-flavors" role="list">
-            <span class="ck-flavor" role="listitem"><i></i>Salgado</span>
-            <span class="ck-flavor" role="listitem"><i></i>Orégano</span>
-            <span class="ck-flavor" role="listitem"><i></i>Açúcar com Canela</span>
-          </div>
-          <div class="ck-stage-actions">
-            <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20a%20linha%20Chips%20King." target="_blank" rel="noopener noreferrer" class="ck-stage-cta">Solicitar cotação →</a>
-            <a href="chips-king/" class="ck-stage-link">Ver linha completa →</a>
-          </div>
+          </article>
+
+          <!-- 02 · VERDE ESSÊNCIA -->
+          <article class="hm-slide hm-slide--verde" data-theme="dark" aria-label="02 Verde Essência">
+            <img src="assets/verde-v12-stage-clean.webp" alt="" class="hm-ve-bg" width="2016" height="1134" loading="lazy" decoding="async" aria-hidden="true">
+            <div class="hm-ve-scrim" aria-hidden="true"></div>
+            <div class="hm-ve-stage" aria-hidden="true">
+              <img src="assets/verde-slice-top-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s1" width="639" height="623" loading="lazy" decoding="async">
+              <img src="assets/verde-slice-big-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s2" width="750" height="753" loading="lazy" decoding="async">
+              <img src="assets/verde-slice-right-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s3" width="639" height="634" loading="lazy" decoding="async">
+              <img src="assets/verde-bottle-300ml.webp" alt="Garrafa Verde Essência 300 ml" class="hm-ve-bottle" width="437" height="1063" loading="lazy" decoding="async">
+              <img src="assets/verde-v12-front-splash.webp" alt="" class="hm-ve-splash" width="2016" height="1134" loading="lazy" decoding="async">
+            </div>
+            <div class="hm-slide-inner">
+              <div class="hm-slide-copy">
+                <img src="assets/verde-logo-light-hd.webp" alt="Verde Essência" class="hm-ve-logo" width="2238" height="798" loading="lazy" decoding="async">
+                <h3 class="hm-sl-title">Banana cremosa.<br><em>Energia real.</em></h3>
+                <p class="hm-sl-text">Snack líquido 100% natural · 300 ml e 500 ml · Sem açúcar adicionado.</p>
+                <a href="verde-essencia/" class="hm-sl-cta hm-sl-cta--yellow">Ver como nasce o snack líquido <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 · KIDZZ — BENO E A PENCA -->
+          <article class="hm-slide hm-slide--kidzz" data-theme="light" aria-label="03 Kidzz e Beno e a Penca">
+            <div class="hm-kz-floor" aria-hidden="true"></div>
+            <div class="hm-slide-inner hm-kz-grid">
+              <div class="hm-slide-copy">
+                <span class="hm-kz-pill"><i></i>Linha infantil</span>
+                <img src="assets/kidzz-logo-hd.webp" alt="Kidzz" class="hm-kz-logo" width="1600" height="1048" loading="lazy" decoding="async">
+                <h3 class="hm-sl-title hm-sl-title--dark">Conheça<br><em>Beno e a Penca!</em></h3>
+                <p class="hm-sl-text hm-sl-text--dark">Pequenas no tamanho, gigantes no sabor — prontas para alegrar a lancheira e o recreio.</p>
+                <div class="hm-kz-actions">
+                  <a href="kidzz/" class="hm-sl-cta hm-sl-cta--dark">Conhecer a Turma <span aria-hidden="true">→</span></a>
+                  <a href="kidzz/#banana-kids" class="hm-bk-pill">
+                    <img src="assets/banana-kids-logo.webp" alt="Banana Kids" width="420" height="203" loading="lazy" decoding="async">
+                    <span>+ Banana Kids</span>
+                  </a>
+                </div>
+              </div>
+              <div class="hm-kz-art">
+                <img src="assets/kidzz-squad-3d.webp" alt="Beno e a Penca — turma de bananas da Kidzz" width="1106" height="784" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 · CHIPS KING -->
+          <article class="hm-slide hm-slide--chips" data-theme="dark" aria-label="04 Chips King">
+            <picture class="hm-ck-pic" aria-hidden="true">
+              <source media="(max-width: 900px)" srcset="assets/chips-stage-mob.webp">
+              <img src="assets/chips-stage-pc.webp" alt="" class="hm-ck-bg" width="2000" height="1125" loading="lazy" decoding="async">
+            </picture>
+            <div class="hm-ck-veil" aria-hidden="true"></div>
+            <div class="hm-slide-inner">
+              <div class="hm-slide-copy hm-ck-copy">
+                <p class="hm-sl-kicker">Snacks crocantes · 40 g · Sem glúten</p>
+                <div class="hm-ck-lockup">
+                  <img src="assets/chips-logo-white.webp" alt="Chips King" class="hm-ck-logo" width="1400" height="742" loading="lazy" decoding="async">
+                  <span class="hm-ck-div" aria-hidden="true"></span>
+                  <button type="button" class="ck-eagle-wrap hm-ck-eagle" aria-label="Piscar o brasão da águia Chips King">
+                    <span class="ck-eagle-inner">
+                      <img src="assets/chips-eagle-gold.webp" alt="Brasão Chips King" class="ck-eagle ck-eagle-open" width="677" height="855" loading="lazy" decoding="async">
+                      <img src="assets/chips-eagle-gold-blink.webp" alt="" aria-hidden="true" class="ck-eagle ck-eagle-blink" width="677" height="855" loading="lazy" decoding="async">
+                    </span>
+                  </button>
+                </div>
+                <div class="hm-ck-flavors" role="list">
+                  <span role="listitem">Salgado</span>
+                  <span role="listitem">Orégano</span>
+                  <span role="listitem">Açúcar com Canela</span>
+                </div>
+                <a href="chips-king/" class="hm-sl-cta hm-sl-cta--yellow">Conhecer os 3 sabores <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="hm-dots" role="tablist" aria-label="Escolher marca">
+          <button type="button" class="hm-dot is-active" role="tab" aria-selected="true" data-slide="0"><b>01</b> <span>Bananas</span></button>
+          <button type="button" class="hm-dot" role="tab" aria-selected="false" data-slide="1"><b>02</b> <span>Verde Essência</span></button>
+          <button type="button" class="hm-dot" role="tab" aria-selected="false" data-slide="2"><b>03</b> <span>Kidzz</span></button>
+          <button type="button" class="hm-dot" role="tab" aria-selected="false" data-slide="3"><b>04</b> <span>Chips King</span></button>
         </div>
       </div>
     </section>
 
-    <!-- Respiro sticky: segura o quadro Chips King parado e clicável antes da prancha subir -->
-    <div class="ck-hold-spacer" aria-hidden="true"></div>
-
-    <!-- RECEITAS: Prancha real de madeira maciça borda viva deslizando em 3D direto sobre o Chips King -->
-    <section class="rec-slab-section" id="receitas" aria-label="Nossa Cozinha e Receitas com Banana">
-      <div class="rec-slab-stage">
-        <img src="assets/receitas-prancha-real.webp" class="rec-slab-img" alt="Prancha maciça de madeira com borda viva, bananas prata, café, bolo de banana, guardanapo azul, bowl de iogurte com granola e chips dourados" width="1920" height="884" loading="lazy" decoding="async">
-        <div class="rec-hero-copy reveal">
-          <p class="rec-eyebrow">Nossa cozinha · Da raiz à mesa</p>
-          <h2 class="rec-title">Feita para entrar<br><span>na sua rotina.</span></h2>
-          <p class="rec-lead">Café da manhã, lancheira ou pausa da tarde — receitas simples com as bananas e marcas da Leal.</p>
-          <a href="#receitas-lista" class="rec-cta">Explorar receitas →</a>
-        </div>
-      </div>
-
-      <!-- Opção B: Galeria de foto cheia (3 colunas verticais ponta a ponta) abaixo da prancha maciça -->
-      <div class="rec-gal" id="receitas-lista">
-        <div class="rec-gal-head">
-          <div>
-            <p class="rec-gal-kicker">Sugestões rápidas</p>
-            <h3 class="rec-gal-title">Receitas com banana <em>no seu dia a dia.</em></h3>
-          </div>
-          <a href="receitas/" class="rec-gal-all">Ver todas as receitas <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="rec-gal-cols">
-          <a href="receitas/#bowl-da-manha" class="rec-gal-col" aria-label="Ver receita Bowl da manhã (10 min)">
-            <img src="assets/rec-bowl.webp" alt="Bowl cremoso de banana com granola, mel e Verde Essência" width="1152" height="864" loading="lazy" decoding="async">
-            <span class="rec-gal-pill"><strong>Bowl da manhã</strong><b>·</b><span>10 min</span></span>
-          </a>
-          <a href="receitas/#mordidas-da-lancheira" class="rec-gal-col" aria-label="Ver receita Mordidas da lancheira (5 min)">
-            <img src="assets/rec-kids.webp" alt="Mordidas de banana com pasta de amendoim, chocolate meio amargo e aveia para a lancheira" width="1152" height="864" loading="lazy" decoding="async">
-            <span class="rec-gal-pill"><strong>Mordidas da lancheira</strong><b>·</b><span>5 min</span></span>
-          </a>
-          <a href="receitas/#chips-com-dip" class="rec-gal-col" aria-label="Ver receita Chips com dip caseiro (15 min)">
-            <img src="assets/rec-chips.webp" alt="Chips King dourados servidos com dip cremoso de ervas" width="1152" height="864" loading="lazy" decoding="async">
-            <span class="rec-gal-pill"><strong>Chips com dip caseiro</strong><b>·</b><span>15 min</span></span>
-          </a>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <!-- ATO FINAL UNIFICADO (#0E2419): Marcas em desenvolvimento + Contato aberto (Opção 1) -->
-  <div class="emerald-closing-act">
-  <section class="dev-em-band" id="em-desenvolvimento" aria-label="Marcas em desenvolvimento">
-    <p class="dev-em-kicker reveal">Próximos capítulos</p>
-    <h2 class="dev-em-title reveal">Marcas em <em>desenvolvimento.</em></h2>
-
-    <div class="dev-em-row reveal">
-      <a href="em-desenvolvimento/#sabor-mais" class="dev-em-slot" aria-label="Conhecer a ideia da Sabor+">
-        <img src="assets/sabor-lockup.webp?v=2" alt="Sabor+ — seleção especial" class="dev-em-logo dev-em-sabor" loading="lazy" decoding="async" width="640" height="406">
-      </a>
-      <a href="em-desenvolvimento/#itadakimasu" class="dev-em-slot" aria-label="Conhecer a ideia da ITADAKIMASU">
-        <img src="assets/itdk-logo.webp" alt="ITADAKIMASU" class="dev-em-logo dev-em-itdk" loading="lazy" decoding="async" width="440" height="319">
-      </a>
-      <a href="em-desenvolvimento/#werush" class="dev-em-slot" aria-label="Conhecer a ideia da weRush">
-        <img src="assets/werush-white.webp" alt="weRush" class="dev-em-logo dev-em-wr" loading="lazy" decoding="async" width="440" height="249">
-      </a>
-    </div>
-
-    <a href="em-desenvolvimento/" class="dev-em-cta reveal">Conhecer as ideias <span aria-hidden="true">→</span></a>
-  </section>
-
-  <section class="contact-scene" id="contato" aria-label="Contato">
-    <div class="ct-open-grid">
-      <div class="reveal">
-        <p class="ct-kicker">Atendimento direto</p>
-        <h2 class="ct-headline">Vamos <em>conversar?</em></h2>
-        <p class="ct-open-intro">
-          Pedidos, dúvidas ou parcerias — fale direto com o time da Leal. Retornamos de segunda a sexta, das 07h às 18h.
+    <!-- 4. NADA VAI FORA (SEM DATA) -->
+    <section class="hm-impact" id="impacto" aria-label="Impacto social e doações">
+      <div class="hm-ib-copy">
+        <p class="hm-ib-kicker">Impacto real · Comunidade</p>
+        <h2 class="hm-ib-title">Nada <em>vai fora.</em></h2>
+        <p class="hm-ib-text">
+          Quando a colheita passa do mercado, ela não para no caminho — vira alimento na mesa de instituições e pessoas da nossa comunidade.
         </p>
-
-        <ul class="ct-direct-list">
-          <li><a href="https://wa.me/5551996015945" target="_blank" rel="noopener noreferrer"><span class="ct-dl-label">WhatsApp</span><span class="ct-dl-val">(51) 99601-5945<i aria-hidden="true">→</i></span></a></li>
-          <li><a href="mailto:contato@souleal.com"><span class="ct-dl-label">E-mail</span><span class="ct-dl-val">contato@souleal.com<i aria-hidden="true">→</i></span></a></li>
-          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=BR+101+km+19+Santo+Anjo+da+Guarda+Tres+Cachoeiras+RS" target="_blank" rel="noopener noreferrer"><span class="ct-dl-label">Endereço</span><span class="ct-dl-val">BR-101, km 19 · Três Cachoeiras/RS<i aria-hidden="true">→</i></span></a></li>
-        </ul>
+        <p class="hm-ib-quote">“Muitos dos que já ajudamos nem nestes troféus e fotos estão.”</p>
+        <p class="hm-ib-meta">Alguns reconhecimentos guardados: SESC Mesa Brasil · Fecomércio-RS · Bombeiros de Torres</p>
+        <a href="quem-somos/#impacto" class="hm-ib-btn">Ver histórias e reconhecimentos <span aria-hidden="true">→</span></a>
       </div>
+      <div class="hm-ib-photo">
+        <img src="assets/trofeus-conjunto.webp" alt="Troféus e reconhecimentos recebidos pela Leal" width="1024" height="458" loading="lazy" decoding="async">
+      </div>
+    </section>
 
-      <form class="ct-open-form reveal" id="contact-form" action="https://formsubmit.co/contato@souleal.com" method="POST" novalidate>
-        <label class="ct-open-field"><span>Nome ou empresa</span><input type="text" name="nome" autocomplete="name" placeholder="Como podemos chamar você?" required maxlength="120"></label>
-        <label class="ct-open-field"><span>WhatsApp ou e-mail</span><input type="text" name="contato" autocomplete="off" placeholder="Qual é o melhor contato?" required maxlength="160"></label>
-        <label class="ct-open-field"><span>Mensagem</span><textarea name="mensagem" placeholder="Conte o que você precisa..." required maxlength="2000"></textarea></label>
-        <input type="text" name="_honey" class="cf-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="_subject" value="Novo contato pelo site souleal.com">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <div class="ct-open-foot">
-          <button class="ct-open-btn" type="submit">Enviar mensagem <span aria-hidden="true">→</span></button>
-          <p class="ct-open-note">Seg. a Sex. · 07h às 18h</p>
+    <!-- 5. MESA 3D COMPACTA -> RECEITAS (OPÇÃO 2) -->
+    <section class="slab-wrap" id="receitas" aria-label="Receitas com banana">
+      <div class="slab-float">
+        <div class="slab-shadow" aria-hidden="true"></div>
+        <img src="assets/receitas-prancha-real.webp" alt="Mesa de madeira com bananas, café, bolo e bowl" class="slab-img" width="1920" height="884" loading="lazy" decoding="async">
+        <div class="slab-veil" aria-hidden="true"></div>
+        <div class="slab-copy">
+          <p class="slab-kicker">Nossa cozinha</p>
+          <h2 class="slab-title">O lado mais gostoso<br><em>da nossa fruta.</em></h2>
+          <p class="slab-sub">Bowl cremoso, mordidas de lancheira e chips com dip em até 15 minutos.</p>
+          <a href="receitas/" class="slab-btn">Ver receitas <span aria-hidden="true">→</span></a>
         </div>
-        <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-  </div>
+      </div>
+    </section>
+
+    <!-- 6. TRÊS RECEITAS COMPACTAS -->
+    <section class="hm-rec-gal" id="receitas-lista" aria-label="Sugestões rápidas de receitas">
+      <div class="hm-rec-wrap">
+        <div class="hm-rec-head">
+          <div>
+            <p class="hm-rec-kicker">Sugestões rápidas</p>
+            <h3 class="hm-rec-title">Simples de fazer. <em>Difícil sobrar.</em></h3>
+          </div>
+          <a href="receitas/" class="hm-rec-all">Ver todas as receitas <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hm-rec-grid">
+          <a href="receitas/#bowl-da-manha" class="hm-rec-card">
+            <img src="assets/rec-bowl.webp" alt="Bowl cremoso de banana com granola e mel" width="1152" height="864" loading="lazy" decoding="async">
+            <div class="hm-rec-foot"><strong>Bowl da manhã</strong><span>10 min</span></div>
+          </a>
+          <a href="receitas/#mordidas-da-lancheira" class="hm-rec-card">
+            <img src="assets/rec-kids.webp" alt="Mordidas de banana com pasta de amendoim e chocolate" width="1152" height="864" loading="lazy" decoding="async">
+            <div class="hm-rec-foot"><strong>Mordidas da lancheira</strong><span>5 min</span></div>
+          </a>
+          <a href="receitas/#chips-com-dip" class="hm-rec-card">
+            <img src="assets/rec-chips.webp" alt="Chips King servidos com dip cremoso de ervas" width="1152" height="864" loading="lazy" decoding="async">
+            <div class="hm-rec-foot"><strong>Chips com dip caseiro</strong><span>15 min</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TRÊS FAIXAS FINAIS DE DESCOBERTA -->
+    <section class="hm-trio-strip" aria-label="Explore mais sobre a Leal">
+      <a href="quem-somos/" class="hm-trio-tile">
+        <img src="assets/hero-poster-4k.webp" alt="" class="bg" width="1920" height="1080" loading="lazy" decoding="async">
+        <span class="veil" aria-hidden="true"></span>
+        <span class="content">
+          <span class="hm-trio-kicker">Quem somos</span>
+          <strong class="hm-trio-title">20 anos de raiz</strong>
+          <span class="hm-trio-sub">Conheça nossa origem em 2006 →</span>
+        </span>
+      </a>
+      <a href="quem-somos/#impacto" class="hm-trio-tile">
+        <img src="assets/trofeu-mesa-brasil-2017.webp" alt="" class="bg" width="1024" height="702" loading="lazy" decoding="async">
+        <span class="veil" aria-hidden="true"></span>
+        <span class="content">
+          <span class="hm-trio-kicker">Comunidade</span>
+          <strong class="hm-trio-title">Apoio contínuo</strong>
+          <span class="hm-trio-sub">Instituições, pessoas e reconhecimentos →</span>
+        </span>
+      </a>
+      <a href="em-desenvolvimento/" class="hm-trio-tile hm-trio-lab">
+        <span class="hm-trio-logos" aria-hidden="true">
+          <img src="assets/sabor-lockup.webp?v=2" alt="" width="640" height="406" loading="lazy" decoding="async">
+          <img src="assets/itdk-logo.webp" alt="" width="440" height="319" loading="lazy" decoding="async">
+          <img src="assets/werush-white.webp" alt="" class="wr" width="440" height="249" loading="lazy" decoding="async">
+        </span>
+        <span class="content">
+          <span class="hm-trio-kicker">Próximas criações</span>
+          <strong class="hm-trio-title">Novas marcas</strong>
+          <span class="hm-trio-sub">Sabor+, ITDK e weRush em criação →</span>
+        </span>
+      </a>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <nav class="footer-nav" aria-label="Links do site">
-      <a href="./" aria-current="page">Início</a>
-      <a href="quem-somos/">Quem Somos</a>
-      <a href="produtos/">Produtos e Marcas</a>
-      <a href="catalogo/">Catálogo</a>
-      <a href="verde-essencia/">Verde Essência</a>
-      <a href="kidzz/">Kidzz</a>
-      <a href="chips-king/">Chips King</a>
-      <a href="#receitas">Receitas</a>
-      <a href="em-desenvolvimento/">Em Desenvolvimento</a>
-      <a href="contato/">Contato</a>
-    </nav>
-    <div class="footer-bottom-row">
-      <div class="footer-left">
-        <img src="assets/leal-logo.svg?v=4" alt="Leal Comércio e Transporte" loading="lazy" decoding="async" width="480" height="194">
-        <span>© 2026 Leal Comércio e Transporte</span>
+  <footer class="hm-footer">
+    <div class="hm-footer-top">
+      <div class="hm-footer-brand">
+        <img src="assets/leal-logo.svg?v=4" alt="Leal Comércio e Transporte" width="480" height="194" loading="lazy" decoding="async">
+        <span>Da raiz para sua mesa.</span>
       </div>
-      <div class="footer-placeholders">
-        <span>CNPJ: 22.416.904/0001-35</span>
-        <span>Seg. a Sex. | 07h às 18h</span>
+      <div class="hm-footer-ctas">
+        <a href="https://wa.me/5551996015945" target="_blank" rel="noopener noreferrer" class="hm-f-wa">Chamar no WhatsApp →</a>
+        <a href="contato/" class="hm-f-ghost">Abrir contato</a>
       </div>
     </div>
+    <div class="hm-footer-bottom">
+      <span>© 2026 Leal Comércio e Transporte · BR-101, km 19 · Três Cachoeiras/RS · CNPJ: 22.416.904/0001-35</span>
+      <span>Seg. a Sex. · 07h às 18h · <a href="mailto:contato@souleal.com">contato@souleal.com</a></span>
+    </div>
   </footer>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/site.js?v=24"></script>
+  <script src="assets/site.js?v=27"></script>
 </body>
 </html>

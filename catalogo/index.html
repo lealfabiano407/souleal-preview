@@ -170,6 +170,36 @@
     .folio-back:hover {
       color: var(--amber);
     }
+    .folio-story {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #0F3B27;
+      color: #FFFDF5;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+    .folio-story:hover {
+      background: #175036;
+      transform: translateY(-1px);
+    }
+    .cover-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .cover-web-note {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      opacity: 0.8;
+    }
     .folio-nav {
       display: flex;
       align-items: center;
@@ -249,7 +279,7 @@
     .provenance-facts {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 20px;
       flex-wrap: wrap;
     }
     .prov-item {
@@ -259,10 +289,10 @@
     }
     .prov-item strong {
       font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
-      font-size: 18px;
+      font-size: 15.5px;
       font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.1;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
       color: var(--ink);
     }
     .prov-item span {
@@ -680,11 +710,12 @@
 
   <header class="folio no-print">
     <div class="wrap folio-inner">
-      <a href="../" class="folio-back" aria-label="Voltar para a página inicial da Leal">
-        <span aria-hidden="true">←</span>
-        <span>Voltar ao site</span>
+      <a href="../quem-somos/" class="folio-story" aria-label="Conhecer a história da Leal em souleal.com">
+        <span>souleal.com · Nossa história</span>
+        <span aria-hidden="true">→</span>
       </a>
       <nav class="folio-nav" aria-label="Seções do catálogo">
+        <a href="../">Início</a>
         <a href="#organicas">Bananas Orgânicas</a>
         <a href="#marcas">Marcas da Casa</a>
         <a href="#parcerias">Parcerias</a>
@@ -715,13 +746,17 @@
 
           <div class="cover-story">
             <p>
-              Especialistas em banana orgânica desde 2006. Do litoral norte gaúcho para cinco estados, reunimos aqui a nossa linha in natura, as marcas da casa e as marcas disponíveis para parcerias.
+              Especialistas em banana orgânica desde 2006. Aproveitamos cada colheita em novas marcas da casa, destinamos excedentes para doação e levamos frescor do litoral norte gaúcho para cinco estados.
             </p>
-            <p style="margin-top:16px;">
+            <div class="cover-links">
               <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20da%20Leal%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" class="editorial-link">
                 Falar com a equipe <span aria-hidden="true">→</span>
               </a>
-            </p>
+              <a href="https://souleal.com/quem-somos/" target="_blank" rel="noopener noreferrer" class="editorial-link">
+                Conheça nossa história em souleal.com <span aria-hidden="true">→</span>
+              </a>
+              <span class="cover-web-note">Link clicável também no PDF salvo</span>
+            </div>
           </div>
         </div>
 
@@ -735,6 +770,11 @@
             <div class="prov-item">
               <strong>5 estados</strong>
               <span>RS · SC · PR · SP · RJ</span>
+            </div>
+            <span class="prov-sep" aria-hidden="true"></span>
+            <div class="prov-item">
+              <strong>SESC Mesa Brasil &amp; Banco de Alimentos</strong>
+              <span>Parceiros de doação</span>
             </div>
             <span class="prov-sep" aria-hidden="true"></span>
             <div class="prov-item">
@@ -893,9 +933,9 @@
         <article class="brand-spread reveal">
           <div class="spread-media">
             <div class="spread-frame">
-              <img src="../assets/chips-catalogo-editorial.webp" alt="Tigela cerâmica com banana chips douradas Chips King" class="spread-photo" loading="lazy" decoding="async" />
+              <img src="../assets/chips-king-pacotes-40g.webp" alt="Três pacotes reais Chips King 40 g sem glúten nos sabores Salgado, Orégano e Açúcar com Canela" class="spread-photo" style="object-fit:cover;object-position:center center;" loading="lazy" decoding="async" />
             </div>
-            <p class="spread-caption">Banana chips douradas · Chips King</p>
+            <p class="spread-caption">Pacotes reais Chips King · 40 g · Sem glúten</p>
           </div>
 
           <div class="spread-body">
@@ -910,6 +950,10 @@
             </p>
 
             <div class="spec-list">
+              <div class="spec-row">
+                <span class="spec-key">Embalagem</span>
+                <span class="spec-val">40 g · Sem glúten</span>
+              </div>
               <div class="spec-row">
                 <span class="spec-key">Sabores</span>
                 <span class="spec-val">

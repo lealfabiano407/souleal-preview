@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="../assets/chips-eagle-gold.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/site.css?v=130">
+<link rel="stylesheet" href="../assets/site.css?v=133">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -181,7 +181,7 @@
         <img src="../assets/chips-mascot-hd.webp?v=3" alt="Mascote Chips King" class="ck-mascot" loading="lazy" decoding="async" width="1180" height="1150">
       </div>
       <div class="ck-1-brand reveal">
-        <p class="ck-kicker">Snacks crocantes</p>
+        <p class="ck-kicker">Snacks crocantes · 40 g · Sem glúten</p>
         <img src="../assets/chips-logo-hd.webp" alt="Chips King" class="ck-logo" loading="lazy" decoding="async" width="1400" height="742">
       </div>
     </div>
@@ -194,12 +194,12 @@
 
   <section class="ck-2">
     <div class="ck-2-glow"></div>
-    <div class="ck-eagle-wrap reveal">
-      <div class="ck-eagle-inner">
+    <button type="button" class="ck-eagle-wrap reveal" aria-label="Piscar o brasão da águia Chips King">
+      <span class="ck-eagle-inner">
         <img src="../assets/chips-eagle-gold.webp" alt="Brasão Chips King" class="ck-eagle ck-eagle-open" loading="lazy" decoding="async" width="677" height="855">
         <img src="../assets/chips-eagle-gold-blink.webp" alt="" aria-hidden="true" class="ck-eagle ck-eagle-blink" loading="eager" decoding="async" width="677" height="855">
-      </div>
-    </div>
+      </span>
+    </button>
     <p class="ck-2-line reveal">O reinado do sabor autêntico.</p>
     <div class="ck-2-hair"></div>
   </section>
@@ -236,9 +236,35 @@
     <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Gostaria%20de%20cotar%20a%20linha%20Chips%20King." target="_blank" rel="noopener noreferrer" class="ck-3-cta">Solicitar cotação →</a>
   </section>
 
-  <svg class="wave ck-wave-bottom" style="background:#11446C; margin-top:-1px; margin-bottom:-2px;" viewBox="0 0 1280 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <section class="ck-packs-band" id="embalagens" aria-label="Embalagens reais Chips King 40 g">
+    <div class="ck-packs-inner">
+      <div class="ck-packs-media">
+        <img src="../assets/chips-king-pacotes-40g.webp" alt="Três pacotes reais Chips King 40 g sem glúten nos sabores Salgado, Orégano e Açúcar com Canela" width="983" height="518" loading="lazy" decoding="async">
+      </div>
+      <div class="ck-packs-copy">
+        <p class="ck-packs-kicker">Embalagem real · Gôndola</p>
+        <h2 class="ck-packs-title">Pacotes 40 g, prontos para levar.</h2>
+        <p class="ck-packs-text">
+          Desenvolvidos para aproveitar toda a colheita de banana em um snack prático, sem glúten e em três sabores para públicos diferentes.
+        </p>
+        <div class="ck-packs-specs">
+          <div class="ck-packs-spec">
+            <span>Peso líquido</span>
+            <strong>40 g · Sem glúten</strong>
+          </div>
+          <div class="ck-packs-spec">
+            <span>Sabores</span>
+            <strong>Salgado · Orégano · Açúcar com Canela</strong>
+          </div>
+        </div>
+        <a href="../catalogo/#marcas" class="ck-3-cta">Ver ficha no catálogo →</a>
+      </div>
+    </div>
+  </section>
+
+  <svg class="wave ck-wave-bottom" style="background:#0F3A5C; margin-top:-1px; margin-bottom:-2px;" viewBox="0 0 1280 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M0,34 C340,74 820,4 1280,44 L1280,70 L0,70 Z" fill="#C9A45C"/>
-    <path d="M0,46 C350,82 830,16 1280,54 L1280,70 L0,70 Z" fill="#E3E0DA"/>
+    <path d="M0,46 C350,82 830,16 1280,54 L1280,70 L0,70 Z" fill="#16442A"/>
   </svg>
   </main>
 
@@ -259,6 +285,7 @@
         <span>© 2026 Leal Comércio e Transporte</span>
       </div>
       <div class="footer-placeholders">
+        <span>BR-101, km 19 · Três Cachoeiras/RS</span>
         <span>CNPJ: 22.416.904/0001-35</span>
         <span>Seg. a Sex. | 07h às 18h</span>
       </div>
@@ -266,6 +293,6 @@
   </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="../assets/site.js?v=24"></script>
+  <script src="../assets/site.js?v=27"></script>
 </body>
 </html>

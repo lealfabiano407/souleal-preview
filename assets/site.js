@@ -42,7 +42,7 @@
           io.unobserve(e.target);
         }
       });
-    }, { threshold: 0.14 });
+    }, { threshold: 0.06 });
     document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
   } else {
     document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
@@ -156,12 +156,14 @@
       });
       wrap.addEventListener('pointerenter', () => triggerWink());
       wrap.addEventListener('click', () => triggerWink());
-      wrap.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          triggerWink();
-        }
-      });
+      if (wrap.tagName !== 'BUTTON') {
+        wrap.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            triggerWink();
+          }
+        });
+      }
 
       // Arrival wink ONCE per visit when #chips-king locks cleanly in frame; resets after leaving the screen completely
       const stage = wrap.closest('.ck-stage');
@@ -465,3 +467,62 @@
   }
   schedule();
 })();
+
+// 12. Home v2 — Slider full-bleed "Uma fruta, quatro caminhos" (setas, abas, teclado e swipe no celular)
+(() => {
+  const slider = document.getElementById('brand-slider');
+  if (!slider) return;
+  const slides = Array.from(slider.querySelectorAll('.hm-slide'));
+  const dots = Array.from(slider.querySelectorAll('.hm-dot'));
+  const prevBtn = document.getElementById('sl-prev');
+  const nextBtn = document.getElementById('sl-next');
+  if (!slides.length) return;
+
+  let current = slides.findIndex((s) => s.classList.contains('is-active'));
+  if (current < 0) current = 0;
+
+  const go = (idx) => {
+    current = (idx + slides.length) % slides.length;
+    slides.forEach((s, i) => {
+      const active = i === current;
+      s.classList.toggle('is-active', active);
+      s.setAttribute('aria-hidden', active ? 'false' : 'true');
+    });
+    dots.forEach((d, i) => {
+      const active = i === current;
+      d.classList.toggle('is-active', active);
+      d.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    slider.classList.toggle('is-light', slides[current].dataset.theme === 'light');
+  };
+
+  if (prevBtn) prevBtn.addEventListener('click', () => go(current - 1));
+  if (nextBtn) nextBtn.addEventListener('click', () => go(current + 1));
+  dots.forEach((d) => {
+    d.addEventListener('click', () => go(parseInt(d.dataset.slide || '0', 10)));
+  });
+
+  slider.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(current + 1); }
+  });
+
+  let startX = 0;
+  let startY = 0;
+  slider.addEventListener('touchstart', (e) => {
+    if (!e.touches.length) return;
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+  }, { passive: true });
+  slider.addEventListener('touchend', (e) => {
+    if (!e.changedTouches.length) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    const dy = e.changedTouches[0].clientY - startY;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+      go(dx < 0 ? current + 1 : current - 1);
+    }
+  }, { passive: true });
+
+  go(current);
+})();
+
