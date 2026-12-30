@@ -31,9 +31,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=136">
+<link rel="preload" as="image" href="assets/hero-bananal-sol.webp" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/site.css?v=137">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -135,22 +134,8 @@
     <!-- 1. HERO -->
     <section class="hm-hero" id="inicio" aria-label="Leal — Da raiz para sua mesa">
       <picture class="hm-hero-pic" aria-hidden="true">
-        <source media="(max-width: 900px)" srcset="assets/hero-mobile-static.webp">
-        <img src="assets/hero-poster-4k.webp" alt="" class="hm-hero-bg" fetchpriority="high" decoding="async" width="1920" height="1080">
+        <img src="assets/hero-bananal-sol.webp" alt="" class="hm-hero-bg" fetchpriority="high" decoding="async" width="1344" height="756">
       </picture>
-      <video class="hm-hero-video" id="hero-video" autoplay muted loop playsinline preload="none" aria-hidden="true"></video>
-      <script>
-        (function () {
-          var v = document.getElementById('hero-video');
-          if (!v || window.matchMedia('(max-width: 900px)').matches) return;
-          v.muted = true; v.defaultMuted = true; v.playsInline = true;
-          v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
-          v.poster = 'assets/hero-poster-4k.webp';
-          v.src = 'assets/video/hero-folha-4k.mp4';
-          if (!(navigator.connection && navigator.connection.saveData)) v.preload = 'auto';
-          v.play && v.play().catch(function () {});
-        })();
-      </script>
       <div class="hm-hero-veil" aria-hidden="true"></div>
       <div class="hm-hero-inner">
         <p class="hm-hero-kicker">Três Cachoeiras, RS · Desde 2006</p>
@@ -167,7 +152,7 @@
     <section class="yellow-story-band" id="quem-somos" aria-label="Quem Somos">
       <div class="ys-grid">
         <div class="ys-copy">
-          <p class="ys-kicker">Três Cachoeiras, RS · Desde 2006</p>
+          <p class="ys-kicker">Nossa origem &amp; propósito</p>
           <h2 class="ys-title">Mais valor para a fruta.<br>Dignidade para quem produz.</h2>
           <p class="ys-sub">
             Começamos fortalecendo a banana orgânica da nossa região. Hoje, da mesma fruta, nascem novos caminhos — role e descubra.
@@ -201,26 +186,19 @@
         <div class="hm-slides">
           <!-- 01 · BANANAS ORGÂNICAS (inicial) -->
           <article class="hm-slide hm-slide--bananas is-active" data-theme="light" aria-label="01 Bananas Selecionadas">
-            <div class="hm-slide-inner hm-bn-grid">
+            <img src="assets/slide-bananas-estudio.webp" alt="Bananas orgânicas Prata, Caturra e Maçã" class="hm-bn-editorial-bg" width="1344" height="756" loading="lazy" decoding="async">
+            <div class="hm-bn-editorial-veil" aria-hidden="true"></div>
+            <div class="hm-slide-inner">
               <div class="hm-slide-copy">
-                <p class="hm-sl-kicker hm-sl-kicker--dark">In natura · Orgânicas</p>
+                <p class="hm-sl-kicker hm-sl-kicker--dark">01 · In natura · Orgânicas</p>
                 <h3 class="hm-sl-title hm-sl-title--dark">Onde tudo<br><em>começa.</em></h3>
-                <p class="hm-sl-text hm-sl-text--dark">Prata, Caturra e Maçã orgânicas — colhidas em Três Cachoeiras, pesadas, selecionadas e embaladas no padrão Leal.</p>
+                <p class="hm-sl-text hm-sl-text--dark">Colhidas em Três Cachoeiras, selecionadas e embaladas no padrão Leal — do bananal para o ponto de venda.</p>
+                <div class="hm-bn-pills" role="list">
+                  <span role="listitem">Prata</span>
+                  <span role="listitem">Caturra</span>
+                  <span role="listitem">Maçã</span>
+                </div>
                 <a href="produtos/" class="hm-sl-cta hm-sl-cta--dark">Conhecer as 3 variedades <span aria-hidden="true">→</span></a>
-              </div>
-              <div class="hm-bn-trio">
-                <div class="hm-bn-item">
-                  <img src="assets/banana-prata.webp?v=2" alt="Banana Prata orgânica" width="516" height="420" loading="lazy" decoding="async">
-                  <span>Prata</span>
-                </div>
-                <div class="hm-bn-item">
-                  <img src="assets/banana-caturra.webp?v=2" alt="Banana Caturra orgânica" width="560" height="385" loading="lazy" decoding="async">
-                  <span>Caturra</span>
-                </div>
-                <div class="hm-bn-item">
-                  <img src="assets/banana-maca.webp?v=2" alt="Banana Maçã orgânica" width="560" height="410" loading="lazy" decoding="async">
-                  <span>Maçã</span>
-                </div>
               </div>
             </div>
           </article>
@@ -352,8 +330,8 @@
 
     <!-- 7. TRÊS FAIXAS FINAIS DE DESCOBERTA -->
     <section class="hm-trio-strip" aria-label="Explore mais sobre a Leal">
-      <a href="quem-somos/" class="hm-trio-tile">
-        <img src="assets/hero-poster-4k.webp" alt="" class="bg" width="1920" height="1080" loading="lazy" decoding="async">
+      <a href="quem-somos/" class="hm-trio-tile hm-trio-tile--origin">
+        <img src="assets/trio-origem-bananal.webp" alt="" class="bg" width="1280" height="720" loading="lazy" decoding="async">
         <span class="veil" aria-hidden="true"></span>
         <span class="content">
           <span class="hm-trio-kicker">Quem somos</span>
@@ -361,7 +339,7 @@
           <span class="hm-trio-sub">Conheça nossa origem em 2006 →</span>
         </span>
       </a>
-      <a href="quem-somos/#impacto" class="hm-trio-tile">
+      <a href="quem-somos/#impacto" class="hm-trio-tile hm-trio-tile--impact">
         <img src="assets/trofeu-mesa-brasil-2017.webp" alt="" class="bg" width="1024" height="702" loading="lazy" decoding="async">
         <span class="veil" aria-hidden="true"></span>
         <span class="content">
@@ -372,14 +350,14 @@
       </a>
       <a href="em-desenvolvimento/" class="hm-trio-tile hm-trio-lab">
         <span class="hm-trio-logos" aria-hidden="true">
-          <img src="assets/sabor-lockup.webp?v=2" alt="" width="640" height="406" loading="lazy" decoding="async">
-          <img src="assets/itdk-logo.webp" alt="" width="440" height="319" loading="lazy" decoding="async">
-          <img src="assets/werush-white.webp" alt="" class="wr" width="440" height="249" loading="lazy" decoding="async">
+          <img src="assets/sabor-lockup.webp?v=2" alt="" class="mono" width="640" height="406" loading="lazy" decoding="async">
+          <img src="assets/itdk-logo.webp" alt="" class="mono" width="440" height="319" loading="lazy" decoding="async">
+          <img src="assets/werush-white.webp" alt="" class="mono" width="440" height="249" loading="lazy" decoding="async">
         </span>
         <span class="content">
           <span class="hm-trio-kicker">Próximas criações</span>
-          <strong class="hm-trio-title">Novas marcas</strong>
-          <span class="hm-trio-sub">Sabor+, ITDK e weRush em criação →</span>
+          <strong class="hm-trio-title">Novas apostas</strong>
+          <span class="hm-trio-sub">Sabor+, ITDK e weRush — indo além da banana →</span>
         </span>
       </a>
     </section>
@@ -403,6 +381,6 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/site.js?v=27"></script>
+  <script src="assets/site.js?v=28"></script>
 </body>
 </html>

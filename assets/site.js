@@ -478,8 +478,29 @@
   const nextBtn = document.getElementById('sl-next');
   if (!slides.length) return;
 
+  const AUTO_MS = 6500;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let current = slides.findIndex((s) => s.classList.contains('is-active'));
   if (current < 0) current = 0;
+  let timer = null;
+  let paused = false;
+
+  const stopAuto = () => {
+    if (timer) { clearTimeout(timer); timer = null; }
+  };
+
+  const scheduleAuto = () => {
+    stopAuto();
+    if (reduceMotion || paused || document.hidden) return;
+    timer = setTimeout(() => go(current + 1), AUTO_MS);
+  };
+
+  const setPaused = (next) => {
+    paused = next;
+    slider.classList.toggle('is-paused', paused);
+    if (paused) stopAuto();
+    else scheduleAuto();
+  };
 
   const go = (idx) => {
     current = (idx + slides.length) % slides.length;
@@ -490,16 +511,32 @@
     });
     dots.forEach((d, i) => {
       const active = i === current;
-      d.classList.toggle('is-active', active);
+      d.classList.remove('is-active');
+      if (active) {
+        void d.offsetWidth;
+        d.classList.add('is-active');
+      }
       d.setAttribute('aria-selected', active ? 'true' : 'false');
     });
     slider.classList.toggle('is-light', slides[current].dataset.theme === 'light');
+    scheduleAuto();
   };
 
   if (prevBtn) prevBtn.addEventListener('click', () => go(current - 1));
   if (nextBtn) nextBtn.addEventListener('click', () => go(current + 1));
   dots.forEach((d) => {
     d.addEventListener('click', () => go(parseInt(d.dataset.slide || '0', 10)));
+  });
+
+  slider.addEventListener('mouseenter', () => setPaused(true));
+  slider.addEventListener('mouseleave', () => setPaused(false));
+  slider.addEventListener('focusin', () => setPaused(true));
+  slider.addEventListener('focusout', () => {
+    if (!slider.contains(document.activeElement)) setPaused(false);
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopAuto();
+    else scheduleAuto();
   });
 
   slider.addEventListener('keydown', (e) => {
@@ -513,6 +550,7 @@
     if (!e.touches.length) return;
     startX = e.touches[0].clientX;
     startY = e.touches[0].clientY;
+    stopAuto();
   }, { passive: true });
   slider.addEventListener('touchend', (e) => {
     if (!e.changedTouches.length) return;
@@ -520,6 +558,8 @@
     const dy = e.changedTouches[0].clientY - startY;
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
       go(dx < 0 ? current + 1 : current - 1);
+    } else {
+      scheduleAuto();
     }
   }, { passive: true });
 
