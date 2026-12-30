@@ -1370,8 +1370,10 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
 .hm-dot.is-active{background:#FFD22B;color:#0F3B27}
 .hm-dot.is-active b{opacity:1}
 
-/* Nada vai fora — sem data, com punch forte sobre contraste claro acima */
-.hm-impact{position:relative;z-index:2;width:100%;background:radial-gradient(ellipse 60% 72% at 14% 30%, rgba(35,102,68,0.48) 0%, transparent 72%), #0F3B27;color:#FAF6EC;display:grid;grid-template-columns:0.94fr 1.06fr;align-items:center;padding:clamp(64px, 5.8vw, 84px) 0 clamp(96px, 8.6vw, 126px)}
+/* Ponte sticky: Nada vai fora (sem data) -> prancha real ponta a ponta */
+.imp-rec-bridge{width:100%;background:#0F3B27;position:relative;z-index:6}
+.hm-impact{position:sticky;top:72px;z-index:1;width:100%;background:radial-gradient(ellipse 60% 72% at 14% 30%, rgba(35,102,68,0.48) 0%, transparent 72%), #0F3B27;color:#FAF6EC;display:grid;grid-template-columns:0.94fr 1.06fr;align-items:center;min-height:clamp(690px, 49vw, 900px);padding:clamp(72px, 5.8vw, 88px) 0 clamp(104px, 8.8vw, 136px)}
+.imp-hold-spacer{height:clamp(240px, 34svh, 360px);pointer-events:none}
 .hm-ib-copy{padding:0 clamp(28px, 4vw, 56px) 0 max(clamp(28px, 4.5vw, 56px), calc((100vw - 1320px) / 2 + 56px))}
 .hm-ib-kicker{font-family:'Inter',system-ui,sans-serif;font-size:11px;font-weight:800;letter-spacing:0.24em;text-transform:uppercase;color:#FFD22B;margin:0 0 12px}
 .hm-ib-title{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;font-size:clamp(40px, 4.1vw, 58px);line-height:0.98;letter-spacing:-0.038em;color:#FFFDF5;margin:0 0 18px}
@@ -1382,24 +1384,16 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
 .hm-ib-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;background:#FFD22B;color:#0F3B27;font-family:'Inter',system-ui,sans-serif;font-size:13.5px;font-weight:800;text-decoration:none;box-shadow:0 10px 24px rgba(0,0,0,0.22);transition:transform 0.2s ease, filter 0.2s ease}
 .hm-ib-btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
 .hm-ib-photo{border-radius:20px 0 0 20px;overflow:hidden;box-shadow:0 22px 48px rgba(4,16,10,0.38);background:#082115}
-.hm-ib-photo img{width:100%;height:clamp(290px, 28vw, 390px);object-fit:cover;object-position:center center;display:block}
+.hm-ib-photo img{width:100%;height:auto;aspect-ratio:1024 / 458;object-fit:cover;object-position:center center;display:block}
 
-/* Mesa / prancha 3D compacta sobre a transição para Receitas */
-.slab-wrap{position:relative;z-index:10;background:#FAF8F2;padding:0 clamp(20px, 4vw, 56px) 16px}
-.slab-float{position:relative;width:100%;max-width:1120px;margin:-72px auto 0;transform:perspective(1400px) rotateX(6deg);transform-origin:center top}
-.slab-shadow{position:absolute;left:6%;right:6%;bottom:-14px;height:36px;border-radius:50%;background:radial-gradient(ellipse at center, rgba(28,16,6,0.34) 0%, rgba(28,16,6,0.10) 58%, transparent 78%);filter:blur(12px);z-index:1;pointer-events:none}
-.slab-img{position:relative;z-index:3;width:100%;height:auto;max-height:395px;object-fit:cover;object-position:center center;border-radius:18px;border:1px solid rgba(255,245,220,0.14);display:block;filter:drop-shadow(0 22px 26px rgba(18,12,6,0.30)) drop-shadow(0 6px 10px rgba(18,12,6,0.18))}
-.slab-veil{position:absolute;inset:0;z-index:4;border-radius:18px;background:radial-gradient(ellipse 46% 68% at 50% 50%, rgba(24,14,7,0.72) 0%, rgba(24,14,7,0.18) 100%);pointer-events:none}
-.slab-copy{position:absolute;left:50%;top:50%;transform:translate(-50%, -50%);z-index:6;width:min(440px, 78%);text-align:center}
-.slab-kicker{font-family:'Inter',system-ui,sans-serif;font-size:10.5px;font-weight:800;letter-spacing:0.24em;text-transform:uppercase;color:#FFE47A;margin:0 0 8px;text-shadow:0 2px 8px rgba(0,0,0,0.58)}
-.slab-title{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;font-size:clamp(26px, 2.75vw, 39px);line-height:1.04;letter-spacing:-0.032em;color:#FFFDF5;margin:0 0 10px;text-shadow:0 4px 16px rgba(0,0,0,0.62)}
-.slab-title em{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;color:#FFD859}
-.slab-sub{font-family:'Inter',system-ui,sans-serif;font-size:clamp(13.5px, 1.05vw, 14.8px);line-height:1.45;font-weight:500;color:rgba(255,251,240,0.94);max-width:360px;margin:0 auto 18px;text-shadow:0 2px 10px rgba(0,0,0,0.62)}
-.slab-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;background:#FFD22B;color:#0F3B27;font-family:'Inter',system-ui,sans-serif;font-size:13px;font-weight:800;text-decoration:none;box-shadow:0 10px 22px rgba(0,0,0,0.34);transition:transform 0.2s ease, filter 0.2s ease}
-.slab-btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+/* Ajustes da prancha real ponta a ponta na home-v2: sombra limpa sob o pano azul e título equilibrado */
+.home-v2 .rec-slab-stage{overflow-x:clip;overflow-y:visible}
+.home-v2 .rec-slab-img{filter:drop-shadow(0 -14px 22px rgba(4,18,12,0.36)) drop-shadow(0 -3px 6px rgba(4,18,12,0.24)) drop-shadow(0 8px 12px rgba(36,22,12,0.18)) drop-shadow(0 2px 5px rgba(36,22,12,0.12))}
+.home-v2 .rec-hero-copy::before{background:radial-gradient(ellipse at center, rgba(20,12,6,0.38) 0%, rgba(20,12,6,0.14) 58%, transparent 80%)}
+.home-v2 .rec-title{font-size:clamp(38px, 4.1vw, 66px);line-height:0.97}
 
-/* Receitas compactas */
-.hm-rec-gal{background:#FAF8F2;padding:clamp(42px, 4vw, 56px) clamp(24px, 4.5vw, 56px) clamp(52px, 5vw, 72px)}
+/* Receitas compactas — z-index menor que .imp-rec-bridge para não cortar a sombra do pano */
+.hm-rec-gal{position:relative;z-index:2;background:#FAF8F2;padding:clamp(34px, 3.2vw, 48px) clamp(24px, 4.5vw, 56px) clamp(52px, 5vw, 72px)}
 .hm-rec-wrap{max-width:1320px;margin:0 auto}
 .hm-rec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:22px}
 .hm-rec-kicker{font-family:'Inter',system-ui,sans-serif;font-size:11px;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;color:#A36506;margin:0 0 4px}
@@ -1487,18 +1481,16 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   .hm-dots{bottom:16px;padding:5px 6px;gap:3px}
   .hm-dot{padding:6px 9px;font-size:11px}
   .hm-dot b{display:none}
-  .hm-impact{grid-template-columns:1fr;padding:48px 22px 86px;gap:26px}
+  .hm-impact{position:sticky;top:62px;z-index:1;min-height:0;grid-template-columns:1fr;padding:42px 22px 68px;gap:22px}
+  .imp-hold-spacer{height:clamp(130px, 18svh, 175px)}
   .hm-ib-copy{padding:0}
   .hm-ib-btn{width:100%;justify-content:center}
   .hm-ib-photo{border-radius:16px}
   .hm-ib-photo img{height:auto;aspect-ratio:1024 / 458}
-  .slab-wrap{padding:0 16px 8px}
-  .slab-float{margin:-36px auto 0;transform:none}
-  .slab-img{min-height:245px;max-height:275px;border-radius:16px}
-  .slab-veil{border-radius:16px;background:radial-gradient(ellipse 84% 84% at 50% 50%, rgba(24,14,7,0.74) 0%, rgba(24,14,7,0.34) 100%)}
-  .slab-copy{width:88%}
-  .slab-title{font-size:26px}
-  .slab-sub{font-size:13.5px;margin-bottom:14px}
+  .home-v2 .rec-slab-section{margin-top:-42px;overflow-x:clip;overflow-y:visible}
+  .home-v2 .rec-slab-img{width:175%;max-width:none;margin-left:-37.5%;filter:drop-shadow(0 -14px 20px rgba(4,18,12,0.38)) drop-shadow(0 -3px 6px rgba(4,18,12,0.26)) drop-shadow(0 8px 12px rgba(36,22,12,0.18)) drop-shadow(0 2px 5px rgba(36,22,12,0.12))}
+  .home-v2 .rec-title{font-size:clamp(21px, 5.8vw, 26px);line-height:0.99}
+  .hm-rec-gal{padding:28px 22px 48px}
   .hm-rec-grid, .hm-trio-strip{grid-template-columns:1fr}
   .hm-trio-tile{min-height:210px}
   .hm-f-wa, .hm-f-ghost{width:100%;text-align:center}

@@ -33,7 +33,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero-mobile-static.webp" type="image/webp" media="(max-width: 900px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/hero-poster-4k.webp" type="image/webp" media="(min-width: 901px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=133">
+<link rel="stylesheet" href="assets/site.css?v=134">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -309,37 +309,38 @@
       </div>
     </section>
 
-    <!-- 4. NADA VAI FORA (SEM DATA) -->
-    <section class="hm-impact" id="impacto" aria-label="Impacto social e doações">
-      <div class="hm-ib-copy">
-        <p class="hm-ib-kicker">Impacto real · Comunidade</p>
-        <h2 class="hm-ib-title">Nada <em>vai fora.</em></h2>
-        <p class="hm-ib-text">
-          Quando a colheita passa do mercado, ela não para no caminho — vira alimento na mesa de instituições e pessoas da nossa comunidade.
-        </p>
-        <p class="hm-ib-quote">“Muitos dos que já ajudamos nem nestes troféus e fotos estão.”</p>
-        <p class="hm-ib-meta">Alguns reconhecimentos guardados: SESC Mesa Brasil · Fecomércio-RS · Bombeiros de Torres</p>
-        <a href="quem-somos/#impacto" class="hm-ib-btn">Ver histórias e reconhecimentos <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="hm-ib-photo">
-        <img src="assets/trofeus-conjunto.webp" alt="Troféus e reconhecimentos recebidos pela Leal" width="1024" height="458" loading="lazy" decoding="async">
-      </div>
-    </section>
-
-    <!-- 5. MESA 3D COMPACTA -> RECEITAS (OPÇÃO 2) -->
-    <section class="slab-wrap" id="receitas" aria-label="Receitas com banana">
-      <div class="slab-float">
-        <div class="slab-shadow" aria-hidden="true"></div>
-        <img src="assets/receitas-prancha-real.webp" alt="Mesa de madeira com bananas, café, bolo e bowl" class="slab-img" width="1920" height="884" loading="lazy" decoding="async">
-        <div class="slab-veil" aria-hidden="true"></div>
-        <div class="slab-copy">
-          <p class="slab-kicker">Nossa cozinha</p>
-          <h2 class="slab-title">O lado mais gostoso<br><em>da nossa fruta.</em></h2>
-          <p class="slab-sub">Bowl cremoso, mordidas de lancheira e chips com dip em até 15 minutos.</p>
-          <a href="receitas/" class="slab-btn">Ver receitas <span aria-hidden="true">→</span></a>
+    <!-- 4 e 5. PONTE STICKY: NADA VAI FORA (SEM DATA) -> MESA REAL PONTA A PONTA -->
+    <div class="imp-rec-bridge">
+      <section class="hm-impact" id="impacto" aria-label="Impacto social e doações">
+        <div class="hm-ib-copy">
+          <p class="hm-ib-kicker">Impacto real · Comunidade</p>
+          <h2 class="hm-ib-title">Nada <em>vai fora.</em></h2>
+          <p class="hm-ib-text">
+            Quando a colheita passa do mercado, ela não para no caminho — vira alimento na mesa de instituições e pessoas da nossa comunidade.
+          </p>
+          <p class="hm-ib-quote">“Muitos dos que já ajudamos nem nestes troféus e fotos estão.”</p>
+          <p class="hm-ib-meta">Alguns reconhecimentos guardados: SESC Mesa Brasil · Fecomércio-RS · Bombeiros de Torres</p>
+          <a href="quem-somos/#impacto" class="hm-ib-btn">Ver histórias e reconhecimentos <span aria-hidden="true">→</span></a>
         </div>
-      </div>
-    </section>
+        <div class="hm-ib-photo">
+          <img src="assets/trofeus-conjunto.webp" alt="Troféus e reconhecimentos recebidos pela Leal" width="1024" height="458" loading="lazy" decoding="async">
+        </div>
+      </section>
+
+      <div class="imp-hold-spacer" aria-hidden="true"></div>
+
+      <section class="rec-slab-section" id="receitas" aria-label="Receitas com banana">
+        <div class="rec-slab-stage">
+          <img src="assets/receitas-prancha-real.webp" alt="Prancha maciça de madeira com borda viva, bananas prata, café, bolo de banana, guardanapo azul, bowl de iogurte com granola e chips dourados" class="rec-slab-img" width="1920" height="884" loading="lazy" decoding="async">
+          <div class="rec-hero-copy">
+            <p class="rec-eyebrow">Nossa cozinha</p>
+            <h2 class="rec-title">O lado mais gostoso<br><span>da nossa fruta.</span></h2>
+            <p class="rec-lead">Bowl cremoso, mordidas de lancheira e chips com dip em até 15 minutos.</p>
+            <a href="receitas/" class="rec-cta">Ver receitas <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
 
     <!-- 6. TRÊS RECEITAS COMPACTAS -->
     <section class="hm-rec-gal" id="receitas-lista" aria-label="Sugestões rápidas de receitas">
