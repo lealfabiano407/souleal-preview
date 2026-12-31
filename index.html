@@ -31,8 +31,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-bananal-sol.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=137">
+<link rel="preload" as="image" href="assets/banana-prata.webp?v=2" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/site.css?v=138">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -131,19 +131,29 @@
   </div>
 
   <main>
-    <!-- 1. HERO -->
-    <section class="hm-hero" id="inicio" aria-label="Leal — Da raiz para sua mesa">
-      <picture class="hm-hero-pic" aria-hidden="true">
-        <img src="assets/hero-bananal-sol.webp" alt="" class="hm-hero-bg" fetchpriority="high" decoding="async" width="1344" height="756">
-      </picture>
-      <div class="hm-hero-veil" aria-hidden="true"></div>
-      <div class="hm-hero-inner">
-        <p class="hm-hero-kicker">Três Cachoeiras, RS · Desde 2006</p>
-        <h1 class="hm-hero-title">Da raiz<em>para sua mesa.</em></h1>
-        <p class="hm-hero-sub">Bananas orgânicas e snacks naturais — aproveitando cada colheita por inteiro, com dignidade para quem produz.</p>
-        <div class="hm-hero-actions">
-          <a href="#caminhos" class="hm-hero-btn">Explorar os 4 caminhos <span aria-hidden="true">→</span></a>
-          <a href="quem-somos/" class="hm-hero-link">Nossa história</a>
+    <!-- 1. HERO — CONCEITO 3B: A GENTE VIVE DE BANANA (VERDE ESMERALDA + PENCA REAL) -->
+    <section class="hv-hero" id="inicio" aria-label="Leal — A gente vive de banana">
+      <div class="hv-leaf-tex" aria-hidden="true"></div>
+      <div class="hv-spotlight" aria-hidden="true"></div>
+      <div class="hv-stage">
+        <p class="hv-kicker">Três Cachoeiras, RS · Desde 2006</p>
+        <div class="hv-center">
+          <h1 class="hv-h1">
+            <span class="hv-top">A GENTE VIVE</span>
+            <span class="hv-banana-wrap">
+              <span class="hv-banana-shadow" aria-hidden="true"></span>
+              <img src="assets/banana-prata.webp?v=2" alt="Penca de banana prata orgânica da Leal" class="hv-banana" width="516" height="420" fetchpriority="high" decoding="async">
+            </span>
+            <span class="hv-bot">de banana.</span>
+          </h1>
+        </div>
+        <div class="hv-bottom">
+          <span class="hv-origin">Produto Orgânico Brasil</span>
+          <p class="hv-note">E foi muito além da caixa.</p>
+          <a href="#quem-somos" class="hv-scroll" aria-label="Rolar para conhecer a história">
+            <span>Role</span>
+            <span class="hv-scroll-line" aria-hidden="true"></span>
+          </a>
         </div>
       </div>
     </section>
@@ -152,10 +162,10 @@
     <section class="yellow-story-band" id="quem-somos" aria-label="Quem Somos">
       <div class="ys-grid">
         <div class="ys-copy">
-          <p class="ys-kicker">Nossa origem &amp; propósito</p>
-          <h2 class="ys-title">Mais valor para a fruta.<br>Dignidade para quem produz.</h2>
+          <p class="ys-kicker">Desde 2006</p>
+          <h2 class="ys-title">Fruta comum?<br>Nunca foi.</h2>
           <p class="ys-sub">
-            Começamos fortalecendo a banana orgânica da nossa região. Hoje, da mesma fruta, nascem novos caminhos — role e descubra.
+            Começamos em Três Cachoeiras com banana orgânica. Hoje fazemos snack líquido, linha infantil e chips, porque ninguém aqui aceitou ficar pequeno.
           </p>
           <div class="ys-footer-row">
             <a href="catalogo/" class="ys-btn">Abrir Catálogo 2026 <span aria-hidden="true">→</span></a>
@@ -175,8 +185,8 @@
     <!-- 3. SLIDER FULL-BLEED: UMA FRUTA, QUATRO CAMINHOS -->
     <section class="hm-paths" id="caminhos" aria-label="Uma fruta, quatro caminhos">
       <div class="hm-paths-intro">
-        <p class="hm-paths-kicker">Produtos &amp; Marcas da Casa</p>
-        <h2 class="hm-paths-title">Uma fruta, <em>quatro caminhos.</em></h2>
+        <p class="hm-paths-kicker">Produtos &amp; Marcas</p>
+        <h2 class="hm-paths-title">Uma fruta, quatro caminhos.</h2>
       </div>
 
       <div class="hm-slider is-light" id="brand-slider" role="region" aria-roledescription="carousel" aria-label="Marcas da casa Leal" tabindex="0">
@@ -190,9 +200,9 @@
             <div class="hm-bn-editorial-veil" aria-hidden="true"></div>
             <div class="hm-slide-inner">
               <div class="hm-slide-copy">
-                <p class="hm-sl-kicker hm-sl-kicker--dark">01 · In natura · Orgânicas</p>
-                <h3 class="hm-sl-title hm-sl-title--dark">Onde tudo<br><em>começa.</em></h3>
-                <p class="hm-sl-text hm-sl-text--dark">Colhidas em Três Cachoeiras, selecionadas e embaladas no padrão Leal — do bananal para o ponto de venda.</p>
+                <p class="hm-sl-kicker hm-sl-kicker--dark">01 · In natura</p>
+                <h3 class="hm-sl-title hm-sl-title--dark">Prata, Caturra<br>e Maçã.</h3>
+                <p class="hm-sl-text hm-sl-text--dark">Banana orgânica de Três Cachoeiras, escolhida no ponto e embalada com cuidado.</p>
                 <div class="hm-bn-pills" role="list">
                   <span role="listitem">Prata</span>
                   <span role="listitem">Caturra</span>
@@ -223,8 +233,8 @@
             <div class="hm-slide-inner">
               <div class="hm-slide-copy">
                 <img src="assets/verde-logo-light-hd.webp" alt="Verde Essência" class="hm-ve-logo" width="2238" height="798" loading="lazy" decoding="async">
-                <h3 class="hm-sl-title">Banana cremosa.<br><em>Energia real.</em></h3>
-                <p class="hm-sl-text">Snack líquido 100% natural · 300 ml e 500 ml · Sem açúcar adicionado.</p>
+                <h3 class="hm-sl-title">Banana de beber,<br>sem açúcar.</h3>
+                <p class="hm-sl-text">Snack líquido natural em 300 ml e 500 ml.</p>
                 <a href="verde-essencia/" class="hm-sl-cta hm-sl-cta--yellow">Ver como nasce o snack líquido <span aria-hidden="true">→</span></a>
               </div>
             </div>
@@ -238,7 +248,7 @@
                 <span class="hm-kz-pill"><i></i>Linha infantil</span>
                 <img src="assets/kidzz-logo-hd.webp" alt="Kidzz" class="hm-kz-logo" width="1600" height="1048" loading="lazy" decoding="async">
                 <h3 class="hm-sl-title hm-sl-title--dark">Conheça<br><em>Beno e a Penca!</em></h3>
-                <p class="hm-sl-text hm-sl-text--dark">Pequenas no tamanho, gigantes no sabor — prontas para alegrar a lancheira e o recreio.</p>
+                <p class="hm-sl-text hm-sl-text--dark">Banana no tamanho certo para a lancheira da criançada.</p>
                 <div class="hm-kz-actions">
                   <a href="kidzz/" class="hm-sl-cta hm-sl-cta--dark">Conhecer a Turma <span aria-hidden="true">→</span></a>
                   <a href="kidzz/#banana-kids" class="hm-bk-pill">
@@ -297,13 +307,13 @@
     <div class="imp-rec-bridge">
       <section class="hm-impact" id="impacto" aria-label="Impacto social e doações">
         <div class="hm-ib-copy">
-          <p class="hm-ib-kicker">Impacto real · Comunidade</p>
+          <p class="hm-ib-kicker">Comunidade</p>
           <h2 class="hm-ib-title">Nada <em>vai fora.</em></h2>
           <p class="hm-ib-text">
-            Quando a colheita passa do mercado, ela não para no caminho — vira alimento na mesa de instituições e pessoas da nossa comunidade.
+            Quando a colheita passa do ponto do mercado, ela não se perde. Vai para instituições e famílias da nossa comunidade.
           </p>
           <p class="hm-ib-quote">“Muitos dos que já ajudamos nem nestes troféus e fotos estão.”</p>
-          <p class="hm-ib-meta">Alguns reconhecimentos guardados: SESC Mesa Brasil · Fecomércio-RS · Bombeiros de Torres</p>
+          <p class="hm-ib-meta">Reconhecimentos guardados: SESC Mesa Brasil, Fecomércio-RS e Bombeiros de Torres.</p>
           <a href="quem-somos/#impacto" class="hm-ib-btn">Ver histórias e reconhecimentos <span aria-hidden="true">→</span></a>
         </div>
         <div class="hm-ib-photo">
@@ -356,8 +366,8 @@
         </span>
         <span class="content">
           <span class="hm-trio-kicker">Próximas criações</span>
-          <strong class="hm-trio-title">Novas apostas</strong>
-          <span class="hm-trio-sub">Sabor+, ITDK e weRush — indo além da banana →</span>
+          <strong class="hm-trio-title">Por que parar na banana?</strong>
+          <span class="hm-trio-sub">Sabor+, ITDK e weRush: os próximos passos da Leal →</span>
         </span>
       </a>
     </section>
