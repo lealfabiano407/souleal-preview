@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/banana-prata.webp?v=2" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=139">
+<link rel="stylesheet" href="assets/site.css?v=140">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -309,19 +309,54 @@
 
     <!-- 4 e 5. PONTE STICKY: NADA VAI FORA (SEM DATA) -> MESA REAL PONTA A PONTA -->
     <div class="imp-rec-bridge">
-      <section class="hm-impact" id="impacto" aria-label="Impacto social e doações">
-        <div class="hm-ib-copy">
+      <section class="hm-impact" id="impacto" aria-label="Impacto social e ciclo da penca">
+        <div class="hm-ib-copy" id="impact-cycle">
           <p class="hm-ib-kicker">Comunidade</p>
           <h2 class="hm-ib-title">Nada <em>vai fora.</em></h2>
-          <p class="hm-ib-text">
-            Quando a colheita passa do ponto do mercado, ela não se perde. Vai para instituições e famílias da nossa comunidade.
-          </p>
-          <p class="hm-ib-quote">“Muitos dos que já ajudamos nem nestes troféus e fotos estão.”</p>
-          <p class="hm-ib-meta">Reconhecimentos guardados: SESC Mesa Brasil, Fecomércio-RS e Bombeiros de Torres.</p>
-          <a href="quem-somos/#impacto" class="hm-ib-btn">Ver histórias e reconhecimentos <span aria-hidden="true">→</span></a>
+
+          <div class="hm-cycle-tabs" role="tablist" aria-label="Ciclo da penca na Leal">
+            <button type="button" class="hm-cycle-tab is-done" role="tab" aria-selected="false" aria-controls="cycle-panel-0" id="cycle-tab-0" tabindex="-1"><b>01</b> <span>Colheita</span></button>
+            <button type="button" class="hm-cycle-tab is-done" role="tab" aria-selected="false" aria-controls="cycle-panel-1" id="cycle-tab-1" tabindex="-1"><b>02</b> <span>Transformação</span></button>
+            <button type="button" class="hm-cycle-tab is-active" role="tab" aria-selected="true" aria-controls="cycle-panel-2" id="cycle-tab-2" tabindex="0"><b>03</b> <span>Comunidade</span></button>
+          </div>
+
+          <div class="hm-cycle-panels">
+            <div class="hm-cycle-panel" role="tabpanel" id="cycle-panel-0" aria-labelledby="cycle-tab-0" aria-hidden="true">
+              <p class="hm-ib-text">
+                Tudo começa em Três Cachoeiras. Cada cacho é colhido no ponto e separado com cuidado: o que está no padrão vai direto para a gôndola e para a mesa.
+              </p>
+              <p class="hm-ib-quote">“Cuidar do cacho do campo à caixa é respeitar quem planta.”</p>
+              <p class="hm-ib-meta">Prata, Caturra e Maçã · Certificação Orgânico Brasil.</p>
+              <a href="produtos/" class="hm-ib-btn">Ver nossas bananas <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="hm-cycle-panel" role="tabpanel" id="cycle-panel-1" aria-labelledby="cycle-tab-1" aria-hidden="true">
+              <p class="hm-ib-text">
+                A banana que não vai inteira para o varejo ganha outra vida em vez de virar perda. Vira snack líquido natural e chips crocantes, aproveitando cada colheita.
+              </p>
+              <p class="hm-ib-quote">“Mesmo a fruta fora do padrão da caixa merece virar produto de verdade.”</p>
+              <p class="hm-ib-meta">Verde Essência, Kidzz e Chips King · Aproveitamento real.</p>
+              <a href="chips-king/" class="hm-ib-btn">Conhecer a Chips King <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="hm-cycle-panel is-active" role="tabpanel" id="cycle-panel-2" aria-labelledby="cycle-tab-2" aria-hidden="false">
+              <p class="hm-ib-text">
+                Quando a colheita passa do ponto do mercado, ela não se perde. Vai para instituições e famílias da nossa comunidade.
+              </p>
+              <p class="hm-ib-quote">“Muitos dos que já ajudamos nem nestes troféus e fotos estão.”</p>
+              <p class="hm-ib-meta">Reconhecimentos guardados: SESC Mesa Brasil, Fecomércio-RS e Bombeiros de Torres.</p>
+              <a href="quem-somos/#impacto" class="hm-ib-btn">Ver histórias e reconhecimentos <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
         </div>
-        <div class="hm-ib-photo">
-          <img src="assets/trofeus-conjunto.webp" alt="Troféus e reconhecimentos recebidos pela Leal" width="1024" height="458" loading="lazy" decoding="async">
+        <div class="hm-ib-photo hm-cycle-frame" id="cycle-frame" title="Clique para ver a próxima etapa do ciclo">
+          <img src="assets/hero-bananal-sol.webp" alt="Bananal ao sol em Três Cachoeiras" class="hm-cycle-img hm-cycle-img--0" width="1344" height="756" decoding="async">
+          <img src="assets/chips-king-pacotes-40g.webp" alt="Pacotes de Chips King de banana feitos para aproveitar cada colheita" class="hm-cycle-img hm-cycle-img--1" width="983" height="518" decoding="async">
+          <img src="assets/trofeus-conjunto.webp" alt="Troféus e reconhecimentos recebidos pela Leal" class="hm-cycle-img hm-cycle-img--2 is-active" width="1024" height="458" loading="lazy" decoding="async">
+          <div class="hm-cycle-photo-meta">
+            <span class="hm-cycle-badge" id="cycle-badge"><b>03 / 03</b> · Na comunidade</span>
+            <button type="button" class="hm-cycle-next-hint" id="cycle-next" aria-label="Próxima etapa do ciclo">Próxima etapa <span aria-hidden="true">↻</span></button>
+          </div>
         </div>
       </section>
 
@@ -395,6 +430,6 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/site.js?v=28"></script>
+  <script src="assets/site.js?v=30"></script>
 </body>
 </html>

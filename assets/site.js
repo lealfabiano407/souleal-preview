@@ -566,3 +566,61 @@
   go(current);
 })();
 
+/* Ciclo clicável em 3 etapas — Nada vai fora (#impacto) */
+(function () {
+  const root = document.getElementById('impact-cycle');
+  if (!root) return;
+  const tabs = Array.from(root.querySelectorAll('.hm-cycle-tab'));
+  const panels = Array.from(root.querySelectorAll('.hm-cycle-panel'));
+  const imgs = Array.from(document.querySelectorAll('#cycle-frame .hm-cycle-img'));
+  const badge = document.getElementById('cycle-badge');
+  const frame = document.getElementById('cycle-frame');
+  const nextBtn = document.getElementById('cycle-next');
+  const labels = [
+    '<b>01 / 03</b> · Do bananal',
+    '<b>02 / 03</b> · Novos produtos',
+    '<b>03 / 03</b> · Na comunidade',
+  ];
+  let active = Math.max(0, tabs.findIndex((t) => t.classList.contains('is-active')));
+
+  function setStep(idx) {
+    active = (idx + tabs.length) % tabs.length;
+    tabs.forEach((tab, i) => {
+      const on = i === active;
+      tab.classList.toggle('is-active', on);
+      tab.classList.toggle('is-done', i < active);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach((p, i) => {
+      const on = i === active;
+      p.classList.toggle('is-active', on);
+      p.setAttribute('aria-hidden', on ? 'false' : 'true');
+    });
+    imgs.forEach((im, i) => {
+      im.classList.toggle('is-active', i === active);
+    });
+    if (badge) badge.innerHTML = labels[active];
+  }
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => setStep(i));
+    tab.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); setStep(active + 1); tabs[active].focus(); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); setStep(active - 1); tabs[active].focus(); }
+    });
+  });
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setStep(active + 1);
+    });
+  }
+  if (frame) {
+    frame.addEventListener('click', () => setStep(active + 1));
+  }
+
+  setStep(active);
+})();
+
