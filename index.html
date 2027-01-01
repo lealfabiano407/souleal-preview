@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/banana-prata.webp?v=2" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=141">
+<link rel="stylesheet" href="assets/site.css?v=142">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -131,29 +131,62 @@
   </div>
 
   <main>
-    <!-- 1. HERO — CONCEITO 3B: A GENTE VIVE DE BANANA (VERDE ESMERALDA + PENCA REAL) -->
-    <section class="hv-hero" id="inicio" aria-label="Leal — A gente vive de banana">
-      <div class="hv-leaf-tex" aria-hidden="true">
-        <video class="hv-leaf-video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster-4k.webp" width="768" height="432" disablepictureinpicture disableremoteplayback>
-          <source src="assets/video/hero-folha-loop-lite.mp4" type="video/mp4">
-        </video>
+    <!-- 1. HERO — CÍRCULO ELEGANTE (FUNDO ESMERALDA + MEDALHÃO DOURADO + PENCA REAL, ZERO IA) -->
+    <section class="hv-hero zv3-circle-hero" id="inicio" aria-label="Leal — A gente vive de banana">
+      <div class="zv3-medallion" aria-hidden="true">
+        <svg class="zv3-ring-svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="lealDiscGrad" cx="44%" cy="30%" r="68%">
+              <stop offset="0%" stop-color="#1E7444" stop-opacity="0.98"/>
+              <stop offset="50%" stop-color="#0D4425" stop-opacity="0.99"/>
+              <stop offset="100%" stop-color="#051E0F" stop-opacity="1"/>
+            </radialGradient>
+            <linearGradient id="lealGoldRim" x1="120" y1="60" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF4C2" stop-opacity="0.96"/>
+              <stop offset="28%" stop-color="#EBC24C" stop-opacity="0.78"/>
+              <stop offset="58%" stop-color="#FFE68A" stop-opacity="0.28"/>
+              <stop offset="84%" stop-color="#D9AC37" stop-opacity="0.72"/>
+              <stop offset="100%" stop-color="#FFF4C8" stop-opacity="0.92"/>
+            </linearGradient>
+            <linearGradient id="lealOuterArc" x1="40" y1="120" x2="560" y2="480" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFE99A" stop-opacity="0.62"/>
+              <stop offset="45%" stop-color="#FFE99A" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#F2C84B" stop-opacity="0.56"/>
+            </linearGradient>
+            <radialGradient id="lealBananaGlow" cx="50%" cy="54%" r="48%">
+              <stop offset="0%" stop-color="#FFE168" stop-opacity="0.26"/>
+              <stop offset="65%" stop-color="#FFE168" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#FFE168" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="lealSoftShadow" x="-15%" y="-15%" width="130%" height="130%">
+              <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#010A04" flood-opacity="0.78"/>
+            </filter>
+          </defs>
+          <circle cx="300" cy="300" r="258" stroke="url(#lealOuterArc)" stroke-width="1.2"/>
+          <path d="M446 92 A258 258 0 0 1 536 208" stroke="#FFE99A" stroke-opacity="0.76" stroke-width="2" stroke-linecap="round"/>
+          <path d="M150 508 A258 258 0 0 1 64 392" stroke="#EBC046" stroke-opacity="0.66" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="42" cy="300" r="2.6" fill="#FFE99A" fill-opacity="0.75"/>
+          <circle cx="558" cy="300" r="2.6" fill="#FFE99A" fill-opacity="0.75"/>
+          <circle cx="300" cy="300" r="218" fill="url(#lealDiscGrad)" filter="url(#lealSoftShadow)"/>
+          <circle cx="300" cy="300" r="210" fill="url(#lealBananaGlow)"/>
+          <circle cx="300" cy="300" r="218" stroke="url(#lealGoldRim)" stroke-width="2.4"/>
+          <circle cx="300" cy="300" r="203" stroke="#FFF0B8" stroke-opacity="0.24" stroke-width="1"/>
+        </svg>
       </div>
-      <div class="hv-spotlight" aria-hidden="true"></div>
       <div class="hv-stage">
-        <p class="hv-kicker">Três Cachoeiras, RS · Desde 2006</p>
         <div class="hv-center">
+          <p class="hv-kicker">Três Cachoeiras, RS · Desde 2006</p>
           <h1 class="hv-h1">
             <span class="hv-top">A GENTE VIVE</span>
             <span class="hv-banana-wrap">
-              <span class="hv-banana-shadow" aria-hidden="true"></span>
               <img src="assets/banana-prata.webp?v=2" alt="Penca de banana prata orgânica da Leal" class="hv-banana" width="516" height="420" fetchpriority="high" decoding="async">
             </span>
             <span class="hv-bot">de banana.</span>
           </h1>
+          <p class="hv-note">E foi muito além da caixa.</p>
         </div>
         <div class="hv-bottom">
           <span class="hv-origin">Produto Orgânico Brasil</span>
-          <p class="hv-note">E foi muito além da caixa.</p>
           <a href="#quem-somos" class="hv-scroll" aria-label="Rolar para conhecer a história">
             <span>Role</span>
             <span class="hv-scroll-line" aria-hidden="true"></span>

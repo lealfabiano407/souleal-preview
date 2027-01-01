@@ -1951,3 +1951,156 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   .home-v2 .zv3-foot-ctas{width:100%}
   .home-v2 .zv3-f-ghost{width:100%;justify-content:center}
 }
+
+/* ==========================================================================
+   HOME v13 — HERO CÍRCULO ELEGANTE (puro CSS/SVG, zero !important, zero IA)
+   ========================================================================== */
+.home-v2 .hv-hero.zv3-circle-hero{
+  min-height:clamp(680px, 100svh, 900px);
+  background:radial-gradient(ellipse 68% 66% at 50% 48%, #0E4A27 0%, #09351C 40%, #051F10 78%, #03150B 100%);
+}
+.home-v2 .hv-hero.zv3-circle-hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 76% 18%, rgba(255,222,102,0.09) 0%, transparent 42%),
+    radial-gradient(circle at 22% 86%, rgba(22,118,62,0.16) 0%, transparent 46%);
+}
+.home-v2 .zv3-medallion{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%, -49%);
+  width:clamp(360px, 40.5vw, 580px);
+  height:clamp(360px, 40.5vw, 580px);
+  z-index:2;
+  pointer-events:none;
+}
+.home-v2 .zv3-ring-svg{
+  display:block;
+  width:100%;
+  height:100%;
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-stage{
+  min-height:clamp(680px, 100svh, 900px);
+  padding:88px clamp(20px, 3.8vw, 52px) clamp(58px, 6vw, 72px);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-center{
+  padding:18px 0 6px;
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-kicker{
+  font-size:11.5px;
+  font-weight:800;
+  letter-spacing:0.28em;
+  color:#FFE68A;
+  margin-bottom:14px;
+  text-shadow:0 2px 14px rgba(0,0,0,0.52);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-top{
+  font-size:clamp(54px, 7.8vw, 114px);
+  line-height:0.86;
+  letter-spacing:-0.05em;
+  color:#FFFDF7;
+  text-transform:uppercase;
+  text-shadow:0 10px 34px rgba(2,14,6,0.62);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-banana-wrap{
+  margin:-4px auto 6px;
+  height:clamp(220px, 21vw, 296px);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-banana{
+  width:clamp(288px, 29vw, 416px);
+  transform:none;
+  filter:saturate(1.05) contrast(1.05) drop-shadow(0 28px 34px rgba(2,14,6,0.72)) drop-shadow(0 6px 12px rgba(2,14,6,0.48));
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-bot{
+  font-size:clamp(46px, 5.9vw, 84px);
+  line-height:0.96;
+  letter-spacing:-0.03em;
+  color:#FFE366;
+  text-shadow:0 10px 30px rgba(2,14,6,0.72);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-note{
+  margin-top:18px;
+  font-size:clamp(15.5px, 1.35vw, 19px);
+  color:rgba(255,253,245,0.92);
+  text-shadow:0 4px 16px rgba(0,0,0,0.56);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-bottom{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:16px;
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-origin{
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:0.22em;
+  color:rgba(255,244,210,0.88);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-scroll{
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:0.22em;
+  color:rgba(255,244,210,0.88);
+}
+.home-v2 .hv-hero.zv3-circle-hero .hv-scroll-line{
+  width:1.5px;
+  height:22px;
+  background:#FFE366;
+}
+@media (max-width:760px){
+  .home-v2 .hv-hero.zv3-circle-hero,
+  .home-v2 .hv-hero.zv3-circle-hero .hv-stage{
+    min-height:clamp(660px, 100svh, 860px);
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-stage{
+    padding:76px 18px 50px;
+  }
+  .home-v2 .zv3-medallion{
+    width:min(366px, 94vw);
+    height:min(366px, 94vw);
+    transform:translate(-50%, -48%);
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-kicker{
+    font-size:9.5px;
+    letter-spacing:0.22em;
+    margin-bottom:12px;
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-top{
+    font-size:clamp(46px, 13.6vw, 56px);
+    line-height:0.88;
+    max-width:310px;
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-banana-wrap{
+    height:clamp(210px, 60vw, 252px);
+    margin:8px auto 10px;
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-banana{
+    width:min(308px, 80vw);
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-bot{
+    font-size:clamp(44px, 13.8vw, 54px);
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-note{
+    margin-top:14px;
+    font-size:15.5px;
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-bottom{
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-origin,
+  .home-v2 .hv-hero.zv3-circle-hero .hv-scroll{
+    font-size:9px;
+    letter-spacing:0.18em;
+  }
+  .home-v2 .hv-hero.zv3-circle-hero .hv-scroll-line{
+    height:16px;
+  }
+}
+
