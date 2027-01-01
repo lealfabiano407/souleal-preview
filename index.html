@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/banana-prata.webp?v=2" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=143">
+<link rel="stylesheet" href="assets/site.css?v=144">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -131,105 +131,110 @@
   </div>
 
   <main>
-    <!-- 1. HERO — CÍRCULO ELEGANTE (FUNDO ESMERALDA + MEDALHÃO DOURADO + PENCA REAL, ZERO IA) -->
-    <section class="hv-hero zv3-circle-hero" id="inicio" aria-label="Leal — A gente vive de banana">
-      <div class="zv3-medallion" aria-hidden="true">
-        <svg class="zv3-ring-svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <radialGradient id="lealDiscGrad" cx="44%" cy="30%" r="68%">
-              <stop offset="0%" stop-color="#1E7444" stop-opacity="0.98"/>
-              <stop offset="50%" stop-color="#0D4425" stop-opacity="0.99"/>
-              <stop offset="100%" stop-color="#051E0F" stop-opacity="1"/>
-            </radialGradient>
-            <linearGradient id="lealGoldRim" x1="120" y1="60" x2="480" y2="540" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFF4C2" stop-opacity="0.96"/>
-              <stop offset="28%" stop-color="#EBC24C" stop-opacity="0.78"/>
-              <stop offset="58%" stop-color="#FFE68A" stop-opacity="0.28"/>
-              <stop offset="84%" stop-color="#D9AC37" stop-opacity="0.72"/>
-              <stop offset="100%" stop-color="#FFF4C8" stop-opacity="0.92"/>
-            </linearGradient>
-            <linearGradient id="lealOuterArc" x1="40" y1="120" x2="560" y2="480" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFE99A" stop-opacity="0.62"/>
-              <stop offset="45%" stop-color="#FFE99A" stop-opacity="0.14"/>
-              <stop offset="100%" stop-color="#F2C84B" stop-opacity="0.56"/>
-            </linearGradient>
-            <radialGradient id="lealBananaGlow" cx="50%" cy="54%" r="48%">
-              <stop offset="0%" stop-color="#FFE168" stop-opacity="0.26"/>
-              <stop offset="65%" stop-color="#FFE168" stop-opacity="0.06"/>
-              <stop offset="100%" stop-color="#FFE168" stop-opacity="0"/>
-            </radialGradient>
-            <filter id="lealSoftShadow" x="-15%" y="-15%" width="130%" height="130%">
-              <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#010A04" flood-opacity="0.78"/>
-            </filter>
-          </defs>
-          <circle cx="300" cy="300" r="258" stroke="url(#lealOuterArc)" stroke-width="1.2"/>
-          <path d="M446 92 A258 258 0 0 1 536 208" stroke="#FFE99A" stroke-opacity="0.76" stroke-width="2" stroke-linecap="round"/>
-          <path d="M150 508 A258 258 0 0 1 64 392" stroke="#EBC046" stroke-opacity="0.66" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="42" cy="300" r="2.6" fill="#FFE99A" fill-opacity="0.75"/>
-          <circle cx="558" cy="300" r="2.6" fill="#FFE99A" fill-opacity="0.75"/>
-          <circle cx="300" cy="300" r="218" fill="url(#lealDiscGrad)" filter="url(#lealSoftShadow)"/>
-          <circle cx="300" cy="300" r="210" fill="url(#lealBananaGlow)"/>
-          <circle cx="300" cy="300" r="218" stroke="url(#lealGoldRim)" stroke-width="2.4"/>
-          <circle cx="300" cy="300" r="203" stroke="#FFF0B8" stroke-opacity="0.24" stroke-width="1"/>
-        </svg>
-      </div>
-      <div class="hv-stage">
-        <div class="hv-center">
-          <p class="hv-kicker">Três Cachoeiras, RS · Desde 2006</p>
-          <h1 class="hv-h1">
-            <span class="hv-top">A GENTE VIVE</span>
-            <span class="hv-banana-wrap">
-              <img src="assets/banana-prata.webp?v=2" alt="Penca de banana prata orgânica da Leal" class="hv-banana" width="516" height="420" fetchpriority="high" decoding="async">
-            </span>
-            <span class="hv-bot">de banana.</span>
-          </h1>
-          <p class="hv-note">E foi muito além da caixa.</p>
+    <!-- 1. HERO + 2. FAIXA AMARELA COM EFEITO 3D DE CORTINA (mesmo padrão da mesa em souleal.com) -->
+    <div class="hero-yellow-bridge">
+      <section class="hv-hero zv3-circle-hero" id="inicio" aria-label="Leal — A gente vive de banana">
+        <div class="zv3-medallion" aria-hidden="true">
+          <svg class="zv3-ring-svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="lealDiscGrad" cx="44%" cy="30%" r="68%">
+                <stop offset="0%" stop-color="#1E7444" stop-opacity="0.98"/>
+                <stop offset="50%" stop-color="#0D4425" stop-opacity="0.99"/>
+                <stop offset="100%" stop-color="#051E0F" stop-opacity="1"/>
+              </radialGradient>
+              <linearGradient id="lealGoldRim" x1="120" y1="60" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF4C2" stop-opacity="0.96"/>
+                <stop offset="28%" stop-color="#EBC24C" stop-opacity="0.78"/>
+                <stop offset="58%" stop-color="#FFE68A" stop-opacity="0.28"/>
+                <stop offset="84%" stop-color="#D9AC37" stop-opacity="0.72"/>
+                <stop offset="100%" stop-color="#FFF4C8" stop-opacity="0.92"/>
+              </linearGradient>
+              <linearGradient id="lealOuterArc" x1="40" y1="120" x2="560" y2="480" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFE99A" stop-opacity="0.62"/>
+                <stop offset="45%" stop-color="#FFE99A" stop-opacity="0.14"/>
+                <stop offset="100%" stop-color="#F2C84B" stop-opacity="0.56"/>
+              </linearGradient>
+              <radialGradient id="lealBananaGlow" cx="50%" cy="54%" r="48%">
+                <stop offset="0%" stop-color="#FFE168" stop-opacity="0.26"/>
+                <stop offset="65%" stop-color="#FFE168" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="#FFE168" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="lealSoftShadow" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#010A04" flood-opacity="0.78"/>
+              </filter>
+            </defs>
+            <circle cx="300" cy="300" r="258" stroke="url(#lealOuterArc)" stroke-width="1.2"/>
+            <path d="M446 92 A258 258 0 0 1 536 208" stroke="#FFE99A" stroke-opacity="0.76" stroke-width="2" stroke-linecap="round"/>
+            <path d="M150 508 A258 258 0 0 1 64 392" stroke="#EBC046" stroke-opacity="0.66" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="42" cy="300" r="2.6" fill="#FFE99A" fill-opacity="0.75"/>
+            <circle cx="558" cy="300" r="2.6" fill="#FFE99A" fill-opacity="0.75"/>
+            <circle cx="300" cy="300" r="218" fill="url(#lealDiscGrad)" filter="url(#lealSoftShadow)"/>
+            <circle cx="300" cy="300" r="210" fill="url(#lealBananaGlow)"/>
+            <circle cx="300" cy="300" r="218" stroke="url(#lealGoldRim)" stroke-width="2.4"/>
+            <circle cx="300" cy="300" r="203" stroke="#FFF0B8" stroke-opacity="0.24" stroke-width="1"/>
+          </svg>
         </div>
-        <div class="hv-bottom">
-          <span class="hv-origin">Produto Orgânico Brasil</span>
-          <a href="#quem-somos" class="hv-scroll" aria-label="Rolar para conhecer a história">
-            <span>Role</span>
-            <span class="hv-scroll-line" aria-hidden="true"></span>
-          </a>
+        <div class="hv-stage">
+          <div class="hv-center">
+            <p class="hv-kicker">Três Cachoeiras, RS · Desde 2006</p>
+            <h1 class="hv-h1">
+              <span class="hv-top">A GENTE VIVE</span>
+              <span class="hv-banana-wrap">
+                <img src="assets/banana-prata.webp?v=2" alt="Penca de banana prata orgânica da Leal" class="hv-banana" width="516" height="420" fetchpriority="high" decoding="async">
+              </span>
+              <span class="hv-bot">de banana.</span>
+            </h1>
+            <p class="hv-note">E foi muito além da caixa.</p>
+          </div>
+          <div class="hv-bottom">
+            <span class="hv-origin">Produto Orgânico Brasil</span>
+            <a href="#quem-somos" class="hv-scroll" aria-label="Rolar para conhecer a história">
+              <span>Role</span>
+              <span class="hv-scroll-line" aria-hidden="true"></span>
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
+        <div class="hero-depth-veil" id="hero-depth-veil" aria-hidden="true"></div>
+      </section>
 
-    <!-- Onda esmeralda -> amarelo solar -->
-    <div class="zv3-wave zv3-wave--to-yellow" aria-hidden="true">
-      <svg viewBox="0 0 1440 54" preserveAspectRatio="none"><path d="M0,24 C240,56 480,0 720,26 C960,52 1200,4 1440,22 L1440,54 L0,54 Z" fill="#FFD424"/></svg>
+      <div class="zv3-yellow-curtain" id="quem-somos-curtain">
+        <!-- Onda esmeralda -> amarelo solar -->
+        <div class="zv3-wave zv3-wave--to-yellow" aria-hidden="true">
+          <svg viewBox="0 0 1440 54" preserveAspectRatio="none"><path d="M0,24 C240,56 480,0 720,26 C960,52 1200,4 1440,22 L1440,54 L0,54 Z" fill="#FFD424"/></svg>
+        </div>
+
+        <!-- 2. FAIXA AMARELA SOLAR LIMPA — GANCHO DIRETO DO HERO -->
+        <section class="yellow-story-band zv3-yellow" id="quem-somos" aria-label="Quem Somos">
+          <div class="zv3-yellow-in">
+            <div class="zv3-yellow-copy">
+              <span class="zv3-kicker-pill"><i aria-hidden="true"></i> Desde 2006 · Daqui do Sul</span>
+              <h2 class="ys-title zv3-y-title">E não é<br><em>só jeito de falar.</em></h2>
+              <p class="ys-sub zv3-y-sub">
+                Começamos em Três Cachoeiras com banana orgânica. Com trabalho e cuidado, a mesma fruta ganhou novos caminhos: snack líquido, linha infantil e chips.
+              </p>
+              <div class="zv3-y-ctas">
+                <a href="catalogo/" class="zv3-btn-pop">Abrir Catálogo 2026 <span aria-hidden="true">→</span></a>
+                <a href="quem-somos/" class="zv3-link-bold">Nossa história <span aria-hidden="true">→</span></a>
+              </div>
+              <div class="zv3-y-seal">
+                <img src="assets/selo-organico-brasil.webp" alt="Selo Produto Orgânico Brasil" width="420" height="207" loading="lazy" decoding="async">
+                <span>Certificação<br>Produto Orgânico Brasil</span>
+              </div>
+            </div>
+            <div class="zv3-y-art">
+              <div class="zv3-y-halo" aria-hidden="true"></div>
+              <img src="assets/verde-slice-front-4k.webp?v=3" alt="" class="zv3-y-slice zv3-y-slice--1" width="590" height="608" loading="lazy" decoding="async">
+              <img src="assets/banana-caturra.webp" alt="Penca de banana caturra orgânica selecionada pela Leal" class="zv3-y-banana" width="680" height="456" loading="lazy" decoding="async">
+              <img src="assets/verde-slice-right-4k.webp?v=3" alt="" class="zv3-y-slice zv3-y-slice--2" width="639" height="634" loading="lazy" decoding="async">
+              <div class="zv3-y-sticker" aria-hidden="true">
+                <b>4+</b>
+                <small>caminhos da<br>fruta</small>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
     </div>
-
-    <!-- 2. FAIXA AMARELA SOLAR LIMPA — GANCHO DIRETO DO HERO -->
-    <section class="yellow-story-band zv3-yellow" id="quem-somos" aria-label="Quem Somos">
-      <div class="zv3-yellow-in">
-        <div class="zv3-yellow-copy">
-          <span class="zv3-kicker-pill"><i aria-hidden="true"></i> Desde 2006 · Daqui do Sul</span>
-          <h2 class="ys-title zv3-y-title">E não é<br><em>só jeito de falar.</em></h2>
-          <p class="ys-sub zv3-y-sub">
-            Começamos em Três Cachoeiras com banana orgânica. Hoje fazemos snack líquido, linha infantil e chips, porque ninguém aqui aceitou ficar pequeno.
-          </p>
-          <div class="zv3-y-ctas">
-            <a href="catalogo/" class="zv3-btn-pop">Abrir Catálogo 2026 <span aria-hidden="true">→</span></a>
-            <a href="quem-somos/" class="zv3-link-bold">Nossa história <span aria-hidden="true">→</span></a>
-          </div>
-          <div class="zv3-y-seal">
-            <img src="assets/selo-organico-brasil.webp" alt="Selo Produto Orgânico Brasil" width="420" height="207" loading="lazy" decoding="async">
-            <span>Certificação<br>Produto Orgânico Brasil</span>
-          </div>
-        </div>
-        <div class="zv3-y-art">
-          <div class="zv3-y-halo" aria-hidden="true"></div>
-          <img src="assets/verde-slice-front-4k.webp?v=3" alt="" class="zv3-y-slice zv3-y-slice--1" width="590" height="608" loading="lazy" decoding="async">
-          <img src="assets/banana-caturra.webp" alt="Penca de banana caturra orgânica selecionada pela Leal" class="zv3-y-banana" width="680" height="456" loading="lazy" decoding="async">
-          <img src="assets/verde-slice-right-4k.webp?v=3" alt="" class="zv3-y-slice zv3-y-slice--2" width="639" height="634" loading="lazy" decoding="async">
-          <div class="zv3-y-sticker" aria-hidden="true">
-            <b>4+</b>
-            <small>caminhos da<br>fruta</small>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- Onda amarelo solar -> branco -->
     <div class="zv3-wave zv3-wave--to-white" aria-hidden="true">
@@ -270,21 +275,21 @@
 
             <!-- 02 · VERDE ESSÊNCIA -->
             <article class="hm-slide hm-slide--verde" data-theme="dark" aria-label="02 Verde Essência">
-              <picture class="hm-ve-pic" aria-hidden="true">
-                <source media="(max-width: 900px)" srcset="assets/verde-v12-stage-mob.webp">
-                <img src="assets/verde-v12-stage-clean.webp" alt="" class="hm-ve-bg" width="2016" height="1134" loading="lazy" decoding="async">
-              </picture>
-              <div class="hm-ve-scrim" aria-hidden="true"></div>
               <div class="hm-ve-stage" aria-hidden="true">
+                <picture class="hm-ve-pic" aria-hidden="true">
+                  <source media="(max-width: 900px)" srcset="assets/verde-v12-stage-mob.webp">
+                  <img src="assets/verde-v12-stage-clean.webp" alt="" class="hm-ve-bg" width="2016" height="1134" loading="lazy" decoding="async">
+                </picture>
                 <img src="assets/verde-slice-top-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s1" width="639" height="623" loading="lazy" decoding="async">
                 <img src="assets/verde-slice-big-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s2" width="750" height="753" loading="lazy" decoding="async">
                 <img src="assets/verde-slice-right-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s3" width="639" height="634" loading="lazy" decoding="async">
                 <img src="assets/verde-bottle-300ml.webp" alt="Garrafa Verde Essência 300 ml" class="hm-ve-bottle" width="437" height="1063" loading="lazy" decoding="async">
-                <picture class="hm-ve-pic" aria-hidden="true">
+                <picture class="hm-ve-pic hm-ve-pic--front" aria-hidden="true">
                   <source media="(max-width: 900px)" srcset="assets/verde-v12-front-splash-mob.webp">
                   <img src="assets/verde-v12-front-splash.webp" alt="" class="hm-ve-splash" width="2016" height="1134" loading="lazy" decoding="async">
                 </picture>
               </div>
+              <div class="hm-ve-scrim" aria-hidden="true"></div>
               <div class="hm-slide-inner">
                 <div class="hm-slide-copy">
                   <img src="assets/verde-logo-light-hd.webp" alt="Verde Essência" class="hm-ve-logo" width="2238" height="798" loading="lazy" decoding="async">
@@ -313,6 +318,7 @@
                   </div>
                 </div>
                 <div class="hm-kz-art">
+                  <span class="hm-kz-shadow" aria-hidden="true"></span>
                   <img src="assets/kidzz-squad-3d.webp" alt="Beno e a Penca — turma de bananas da Kidzz" width="1106" height="784" loading="lazy" decoding="async">
                 </div>
               </div>
@@ -505,5 +511,24 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="assets/site.js?v=30"></script>
+  <script>
+    (function () {
+      var veil = document.getElementById('hero-depth-veil');
+      var curtain = document.getElementById('quem-somos-curtain');
+      if (!veil || !curtain || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var h = window.innerHeight || 900;
+        var top = curtain.getBoundingClientRect().top;
+        var p = Math.max(0, Math.min(1, (h - top) / h));
+        veil.style.opacity = (p * 0.38).toFixed(3);
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      update();
+    })();
+  </script>
 </body>
 </html>

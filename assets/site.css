@@ -2104,3 +2104,243 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   }
 }
 
+/* ==========================================================================
+   HOME v15 — CORTINA 3D HERO→AMARELO + SLIDES REFINADOS + SEM FAIXA NA MESA
+   (escopado sob .home-v2, zero !important)
+   ========================================================================== */
+
+/* 1. Corrige faixa cinza cortada abaixo da mesa (bridge acima do trio!) */
+.home-v2 .imp-rec-bridge.zv3-bridge{z-index:10}
+.home-v2 .hm-trio-strip.zv3-trio{z-index:4;padding:12px clamp(16px, 1.8vw, 26px) 28px}
+.home-v2 .rec-slab-stage.zv3-slab-stage::before{
+  top:35%;bottom:0;background:#FFFFFF;
+}
+.home-v2 .rec-slab-img.zv3-slab-img{
+  filter:
+    drop-shadow(0 -18px 26px rgba(4,18,10,0.44))
+    drop-shadow(0 -4px 8px rgba(4,18,10,0.28))
+    drop-shadow(0 8px 14px rgba(28,16,6,0.16));
+}
+
+/* 2. Cortina 3D Hero -> Faixa Amarela (mesmo efeito da mesa em souleal.com) */
+.home-v2 .hero-yellow-bridge{
+  position:relative;
+  width:100%;
+  background:#051F10;
+}
+.home-v2 .hero-yellow-bridge .hv-hero.zv3-circle-hero{
+  position:sticky;
+  top:0;
+  z-index:1;
+}
+.home-v2 .hero-depth-veil{
+  position:absolute;
+  inset:0;
+  z-index:12;
+  pointer-events:none;
+  background:#031209;
+  opacity:0;
+  will-change:opacity;
+}
+.home-v2 .zv3-yellow-curtain{
+  position:relative;
+  z-index:10;
+  filter:
+    drop-shadow(0 -12px 24px rgba(2,14,8,0.34))
+    drop-shadow(0 -30px 60px rgba(2,14,8,0.44));
+}
+.home-v2 .zv3-wave--to-white{z-index:11}
+.home-v2 .zv3-paths{position:relative;z-index:10}
+
+/* 3. Verde Essência — fundo, garrafa e splash travados no mesmo grid 16:9 */
+.home-v2 .hm-slide--verde{
+  background:linear-gradient(180deg, #1E3328 0%, #172A20 68%, #4F6353 100%);
+}
+.home-v2 .hm-slide--verde .hm-ve-stage{
+  position:absolute;
+  right:0;
+  top:0;
+  height:100%;
+  width:auto;
+  aspect-ratio:16 / 9;
+  z-index:3;
+  pointer-events:none;
+  mask-image:linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 8%, #000 20%, #000 100%);
+  -webkit-mask-image:linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 8%, #000 20%, #000 100%);
+}
+.home-v2 .hm-slide--verde .hm-ve-pic{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+  z-index:1;
+}
+.home-v2 .hm-slide--verde .hm-ve-pic--front{
+  z-index:6;
+}
+.home-v2 .hm-slide--verde .hm-ve-bg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+  display:block;
+}
+.home-v2 .hm-slide--verde .hm-ve-bottle{
+  position:absolute;
+  left:64.897%;
+  top:11.905%;
+  width:14.254%;
+  height:61.640%;
+  object-fit:contain;
+  object-position:center bottom;
+  z-index:4;
+  transform:rotate(-3.5deg);
+  transform-origin:50% 88%;
+}
+.home-v2 .hm-slide--verde .hm-ve-splash{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.home-v2 .hm-slide--verde .hm-ve-scrim{
+  position:absolute;
+  inset:0;
+  z-index:4;
+  pointer-events:none;
+  background:linear-gradient(90deg, rgba(16,32,24,0.86) 0%, rgba(18,36,27,0.62) 34%, rgba(18,36,27,0) 58%);
+}
+.home-v2 .hm-slide--verde .hm-slide-inner{
+  position:relative;
+  z-index:7;
+}
+
+/* 4. Kidzz — Beno e a Penca apoiados no chão amarelo com sombra realista */
+.home-v2 .hm-slide--kidzz .hm-kz-art{
+  position:relative;
+  display:flex;
+  justify-content:flex-end;
+  align-items:flex-end;
+}
+.home-v2 .hm-slide--kidzz .hm-kz-art img{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:590px;
+  height:auto;
+  display:block;
+  transform:translateY(24px);
+}
+.home-v2 .hm-kz-shadow{
+  position:absolute;
+  left:10%;
+  right:6%;
+  bottom:-14px;
+  height:42px;
+  border-radius:50%;
+  background:radial-gradient(ellipse at 50% 50%, rgba(110,62,0,0.40) 0%, rgba(120,70,0,0.20) 48%, rgba(120,70,0,0) 78%);
+  filter:blur(4px);
+  z-index:1;
+  pointer-events:none;
+}
+
+/* 5. Chips King — bowl e pedestal inteiros e bem enquadrados */
+.home-v2 .hm-slide--chips{
+  background:linear-gradient(180deg, #061119 0%, #0E2533 60%, #1F4355 100%);
+}
+.home-v2 .hm-slide--chips .hm-ck-bg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:right center;
+  mask-image:linear-gradient(90deg, transparent 0%, transparent 32%, rgba(0,0,0,0.45) 42%, #000 56%, #000 100%);
+  -webkit-mask-image:linear-gradient(90deg, transparent 0%, transparent 32%, rgba(0,0,0,0.45) 42%, #000 56%, #000 100%);
+}
+.home-v2 .hm-slide--chips .hm-ck-veil{
+  background:linear-gradient(90deg, rgba(6,17,25,0.88) 0%, rgba(8,22,32,0.52) 34%, rgba(8,22,32,0) 56%);
+}
+.home-v2 #caminhos,
+.home-v2 #quem-somos{scroll-margin-top:76px}
+
+@media (max-width:900px){
+  .home-v2 .zv3-slider .hm-slides,
+  .home-v2 .zv3-slider .hm-slide{min-height:600px}
+  .home-v2 .hm-slide--verde .hm-slide-inner{
+    justify-content:flex-start;
+    padding-top:34px;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-stage{
+    left:0;
+    right:0;
+    top:auto;
+    bottom:-96px;
+    width:100%;
+    height:auto;
+    aspect-ratio:1125 / 2000;
+    mask-image:none;
+    -webkit-mask-image:none;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-bg{
+    object-fit:cover;
+    object-position:center bottom;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-bottle{
+    top:auto;
+    left:50.8%;
+    bottom:22.8%;
+    width:27.6%;
+    height:auto;
+    transform:translateX(-50%) rotate(-3.5deg);
+    transform-origin:50% 82%;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-scrim{
+    background:linear-gradient(180deg, rgba(16,32,24,0.92) 0%, rgba(16,32,24,0.62) 42%, rgba(16,32,24,0) 66%);
+  }
+  .home-v2 .hm-slide--kidzz .hm-kz-grid{
+    padding-top:30px;
+    padding-bottom:64px;
+  }
+  .home-v2 .hm-slide--kidzz .hm-kz-art{
+    justify-content:center;
+    margin-top:auto;
+  }
+  .home-v2 .hm-slide--kidzz .hm-kz-art img{
+    max-width:264px;
+    transform:translateY(28px);
+  }
+  .home-v2 .hm-kz-shadow{
+    left:12%;
+    right:12%;
+    bottom:-22px;
+    height:28px;
+  }
+  .home-v2 .hm-slide--chips .hm-slide-inner{
+    justify-content:flex-start;
+    padding-top:32px;
+  }
+  .home-v2 .hm-slide--chips .hm-ck-bg{
+    top:auto;
+    bottom:0;
+    width:100%;
+    height:66%;
+    object-fit:cover;
+    object-position:center 78%;
+    mask-image:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.65) 14%, #000 28%, #000 100%);
+    -webkit-mask-image:linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.65) 14%, #000 28%, #000 100%);
+  }
+  .home-v2 .hm-slide--chips .hm-ck-veil{
+    background:linear-gradient(180deg, rgba(6,17,25,0.92) 0%, rgba(6,17,25,0.68) 42%, rgba(6,17,25,0) 66%);
+  }
+}
+@media (max-width:760px){
+  .home-v2 .hm-trio-strip.zv3-trio{padding:12px 16px 22px}
+}
+
+
