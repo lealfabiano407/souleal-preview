@@ -1827,18 +1827,18 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
 }
 .home-v2 .rec-slab-stage.zv3-slab-stage{position:relative;width:100%;max-width:1520px;margin:0 auto;overflow-x:clip}
 .home-v2 .rec-slab-stage.zv3-slab-stage::before{
-  content:'';position:absolute;left:-20vw;right:-20vw;top:35%;bottom:-40px;background:#FFFFFF;z-index:1;pointer-events:none;
+  content:'';position:absolute;left:-20vw;right:-20vw;top:35%;bottom:0;background:#FFFFFF;z-index:1;pointer-events:none;
 }
 .home-v2 .rec-slab-img.zv3-slab-img{
   position:relative;z-index:3;width:100%;height:auto;display:block;
   filter:
     drop-shadow(0 -18px 26px rgba(4,18,10,0.44))
     drop-shadow(0 -4px 8px rgba(4,18,10,0.28))
-    drop-shadow(0 22px 26px rgba(28,16,6,0.24))
-    drop-shadow(0 6px 10px rgba(28,16,6,0.16));
+    drop-shadow(0 12px 18px rgba(28,16,6,0.22))
+    drop-shadow(0 3px 6px rgba(28,16,6,0.14));
 }
 .home-v2 .rec-slab-stage.zv3-slab-stage .rec-hero-copy.zv3-slab-copy{
-  position:absolute;left:50%;top:45%;transform:translate(-50%, -50%);z-index:6;
+  position:absolute;left:50%;top:50%;transform:translate(-50%, -50%);z-index:6;
   width:min(440px, 34vw);text-align:center;display:flex;flex-direction:column;align-items:center;
 }
 .home-v2 .zv3-slab-pill{
@@ -1863,7 +1863,7 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
 /* 6. Trio final em mosaico vivo sobre branco */
 .home-v2 .hm-trio-strip.zv3-trio{
   position:relative;z-index:8;background:#FFFFFF;
-  padding:28px clamp(16px, 1.8vw, 26px) 28px;
+  padding:8px clamp(16px, 1.8vw, 26px) 28px;
   display:grid;grid-template-columns:repeat(3, 1fr);gap:20px;
 }
 .home-v2 .hm-trio-tile.zv3-tile{
@@ -1940,12 +1940,12 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   .home-v2 .zv3-btn-sun, .home-v2 .zv3-btn-pop{width:100%;text-align:center}
   .home-v2 .rec-slab-section.zv3-slab-bridge{margin-top:-64px}
   .home-v2 .rec-slab-img.zv3-slab-img{width:175%;max-width:none;margin-left:-37.5%}
-  .home-v2 .rec-slab-stage.zv3-slab-stage .rec-hero-copy.zv3-slab-copy{width:58%;max-width:222px;top:46%}
+  .home-v2 .rec-slab-stage.zv3-slab-stage .rec-hero-copy.zv3-slab-copy{width:58%;max-width:222px;top:50%}
   .home-v2 .zv3-slab-pill{padding:5px 10px;font-size:9px;margin-bottom:7px}
   .home-v2 .rec-title.zv3-slab-title{font-size:clamp(19px, 5.2vw, 22px);margin-bottom:6px}
   .home-v2 .rec-lead.zv3-slab-lead{font-size:11px;line-height:1.35;margin-bottom:10px}
   .home-v2 .zv3-slab-cta{width:auto;padding:9px 18px;font-size:12px}
-  .home-v2 .hm-trio-strip.zv3-trio{grid-template-columns:1fr;gap:14px;padding:22px 16px}
+  .home-v2 .hm-trio-strip.zv3-trio{grid-template-columns:1fr;gap:14px;padding:10px 16px 22px}
   .home-v2 .hm-trio-tile.zv3-tile{min-height:270px;height:270px;border-radius:20px}
   .home-v2 .zv3-foot-top{flex-direction:column;align-items:flex-start}
   .home-v2 .zv3-foot-ctas{width:100%}
