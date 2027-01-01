@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/banana-prata.webp?v=2" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=144">
+<link rel="stylesheet" href="assets/site.css?v=145">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -222,7 +222,46 @@
               </div>
             </div>
             <div class="zv3-y-art">
-              <div class="zv3-y-halo" aria-hidden="true"></div>
+              <div class="zv3-y-halo zv3-y-medallion" aria-hidden="true">
+                <svg class="zv3-y-ring-svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <radialGradient id="yDiscGrad" cx="44%" cy="30%" r="68%">
+                      <stop offset="0%" stop-color="#1A6E3E" stop-opacity="0.98"/>
+                      <stop offset="52%" stop-color="#0C4123" stop-opacity="0.99"/>
+                      <stop offset="100%" stop-color="#062212" stop-opacity="1"/>
+                    </radialGradient>
+                    <linearGradient id="yGoldRim" x1="120" y1="60" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#FFF5C8" stop-opacity="0.96"/>
+                      <stop offset="30%" stop-color="#F0C64C" stop-opacity="0.80"/>
+                      <stop offset="60%" stop-color="#FFE68A" stop-opacity="0.34"/>
+                      <stop offset="86%" stop-color="#D8A930" stop-opacity="0.78"/>
+                      <stop offset="100%" stop-color="#FFF3C2" stop-opacity="0.94"/>
+                    </linearGradient>
+                    <linearGradient id="yOuterArc" x1="40" y1="120" x2="560" y2="480" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#0B381E" stop-opacity="0.44"/>
+                      <stop offset="50%" stop-color="#0B381E" stop-opacity="0.14"/>
+                      <stop offset="100%" stop-color="#0B381E" stop-opacity="0.40"/>
+                    </linearGradient>
+                    <radialGradient id="yBananaGlow" cx="50%" cy="54%" r="46%">
+                      <stop offset="0%" stop-color="#FFE266" stop-opacity="0.24"/>
+                      <stop offset="65%" stop-color="#FFE266" stop-opacity="0.06"/>
+                      <stop offset="100%" stop-color="#FFE266" stop-opacity="0"/>
+                    </radialGradient>
+                    <filter id="ySoftShadow" x="-16%" y="-16%" width="132%" height="132%">
+                      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#5C3800" flood-opacity="0.34"/>
+                    </filter>
+                  </defs>
+                  <circle cx="300" cy="300" r="258" stroke="url(#yOuterArc)" stroke-width="1.4"/>
+                  <path d="M446 92 A258 258 0 0 1 536 208" stroke="#0B381E" stroke-opacity="0.62" stroke-width="2.2" stroke-linecap="round"/>
+                  <path d="M150 508 A258 258 0 0 1 64 392" stroke="#0B381E" stroke-opacity="0.52" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="42" cy="300" r="3" fill="#0B381E" fill-opacity="0.62"/>
+                  <circle cx="558" cy="300" r="3" fill="#0B381E" fill-opacity="0.62"/>
+                  <circle cx="300" cy="300" r="218" fill="url(#yDiscGrad)" filter="url(#ySoftShadow)"/>
+                  <circle cx="300" cy="300" r="210" fill="url(#yBananaGlow)"/>
+                  <circle cx="300" cy="300" r="218" stroke="url(#yGoldRim)" stroke-width="2.6"/>
+                  <circle cx="300" cy="300" r="203" stroke="#FFF0B8" stroke-opacity="0.26" stroke-width="1.1"/>
+                </svg>
+              </div>
               <img src="assets/verde-slice-front-4k.webp?v=3" alt="" class="zv3-y-slice zv3-y-slice--1" width="590" height="608" loading="lazy" decoding="async">
               <img src="assets/banana-caturra.webp" alt="Penca de banana caturra orgânica selecionada pela Leal" class="zv3-y-banana" width="680" height="456" loading="lazy" decoding="async">
               <img src="assets/verde-slice-right-4k.webp?v=3" alt="" class="zv3-y-slice zv3-y-slice--2" width="639" height="634" loading="lazy" decoding="async">
