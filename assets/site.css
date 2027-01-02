@@ -3371,21 +3371,40 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
 }
 .home-v2 .zv3-proof-seal{
   display:flex;
+  flex-direction:column;
   align-items:center;
   justify-content:center;
+  gap:4px;
   padding-right:clamp(18px, 2.4vw, 38px);
   border-right:1.5px solid rgba(11,56,30,0.16);
 }
 .home-v2 .zv3-proof-seal img{
-  height:42px;
+  height:36px;
   width:auto;
   display:block;
+}
+.home-v2 .zv3-proof-seal span{
+  font-family:'Inter',system-ui,sans-serif;
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:0.04em;
+  line-height:1.2;
+  color:rgba(11,56,30,0.78);
 }
 .home-v2 .zv3-proof-item--contact{
   padding-right:0;
   border-right:none;
   text-align:right;
   align-items:flex-end;
+  gap:2px;
+}
+.home-v2 .zv3-proof-item .zv3-proof-eyebrow{
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:rgba(11,56,30,0.68);
+  line-height:1.2;
 }
 @media (max-width:1160px) and (min-width:901px){
   .home-v2 .zv3-proof-strip{
@@ -3406,7 +3425,10 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
     font-size:12px;
   }
   .home-v2 .zv3-proof-seal img{
-    height:36px;
+    height:32px;
+  }
+  .home-v2 .zv3-proof-seal span{
+    font-size:11px;
   }
 }
 @media (max-width:900px){
@@ -3432,11 +3454,12 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
     border-top:1px solid rgba(11,56,30,0.14);
   }
   .home-v2 .zv3-proof-seal{
+    align-items:flex-start;
     justify-content:flex-start;
     padding-top:6px;
   }
   .home-v2 .zv3-proof-seal img{
-    height:38px;
+    height:36px;
   }
   .home-v2 .zv3-proof-item--contact{
     text-align:left;
