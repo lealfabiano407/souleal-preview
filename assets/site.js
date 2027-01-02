@@ -519,6 +519,18 @@
       d.setAttribute('aria-selected', active ? 'true' : 'false');
     });
     slider.classList.toggle('is-light', slides[current].dataset.theme === 'light');
+    if (slides[current].classList.contains('hm-slide--chips') && !reduceMotion) {
+      const slideEagle = slides[current].querySelector('.ck-eagle-wrap');
+      if (slideEagle) {
+        slideEagle.classList.remove('is-winking');
+        clearTimeout(slideEagle._enterWinkTimer);
+        slideEagle._enterWinkTimer = setTimeout(() => {
+          if (!slides[current].classList.contains('hm-slide--chips')) return;
+          void slideEagle.offsetWidth;
+          slideEagle.classList.add('is-winking');
+        }, 320);
+      }
+    }
     scheduleAuto();
   };
 

@@ -2603,6 +2603,96 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   padding-top:clamp(62px, 5.8vw, 88px);
 }
 
+/* ==========================================================================
+   HOME v22 — COR DE DESTAQUE VERDE ESSÊNCIA, RODELAS VARIADAS,
+   KIDZZ ENQUADRADO NO CÉU (SEM INVADIR O CHÃO) E RODAPÉ NO MESMO VERDE
+   (escopado sob .home-v2, zero !important)
+   ========================================================================== */
+
+/* 1. Verde Essência — destaque cromático em "Sustenta de verdade," */
+.home-v2 .hm-ve-accent{
+  color:#FFD424;
+}
+
+/* 2. Rodelas de banana ligeiramente maiores e com tamanhos variados naturais */
+@media (min-width:901px){
+  .home-v2 .hm-slide--verde .hm-ve-s1{
+    left:57.4%;
+    top:17.2%;
+    width:5.7%;
+    transform:rotate(-13deg);
+  }
+  .home-v2 .hm-slide--verde .hm-ve-s2{
+    left:52.4%;
+    top:51.5%;
+    width:7.5%;
+    transform:rotate(10deg);
+  }
+  .home-v2 .hm-slide--verde .hm-ve-s3{
+    left:80.2%;
+    top:41%;
+    width:6.4%;
+    transform:rotate(16deg);
+  }
+}
+
+/* 3. Kidzz — texto e botões bem enquadrados no céu azul acima do chão amarelo */
+.home-v2 .hm-slide--kidzz .hm-kz-grid{
+  align-items:start;
+  padding-top:clamp(34px, 3.8vw, 54px);
+  padding-bottom:clamp(42px, 4.4vw, 68px);
+}
+.home-v2 .hm-slide--kidzz .hm-slide-copy{
+  position:relative;
+  z-index:5;
+  padding-bottom:clamp(24px, 3vw, 48px);
+}
+.home-v2 .hm-slide--kidzz .hm-kz-floor{
+  left:-18%;
+  right:-18%;
+  bottom:-158px;
+  height:300px;
+}
+.home-v2 .hm-slide--kidzz .hm-kz-art{
+  align-self:end;
+}
+.home-v2 .hm-slide--kidzz .hm-kz-art img{
+  transform:translateY(34px);
+}
+@media (max-width:900px){
+  .home-v2 .hm-slide--kidzz .hm-kz-grid{
+    padding-top:26px;
+    padding-bottom:46px;
+    gap:6px;
+  }
+  .home-v2 .hm-slide--kidzz .hm-slide-copy{
+    padding-bottom:8px;
+  }
+  .home-v2 .hm-slide--kidzz .hm-kz-floor{
+    left:-20%;
+    right:-20%;
+    bottom:-178px;
+    height:292px;
+  }
+}
+
+/* 4. Rodapé no mesmo verde esmeralda profundo do quadro "Nada vai fora" */
+.home-v2 .hm-footer.zv3-foot{
+  background:radial-gradient(ellipse 68% 95% at 78% 18%, #185732 0%, #0C3A20 52%, #072213 100%);
+  color:rgba(255,253,245,0.88);
+}
+.home-v2 .zv3-foot-top{
+  border-bottom:1px solid rgba(255,253,245,0.16);
+}
+.home-v2 .zv3-f-ghost{
+  border-color:rgba(255,253,245,0.34);
+  color:#FFFDF5;
+}
+.home-v2 .zv3-foot-bot{
+  color:rgba(255,253,245,0.66);
+}
+
+
 
 
 
