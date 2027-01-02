@@ -32,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/banana-prata.webp?v=2" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css?v=149">
+<link rel="stylesheet" href="assets/site.css?v=150">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -134,13 +134,14 @@
     <!-- 1. HERO + 2. FAIXA AMARELA COM EFEITO 3D DE CORTINA (mesmo padrão da mesa em souleal.com) -->
     <div class="hero-yellow-bridge">
       <section class="hv-hero zv3-circle-hero" id="inicio" aria-label="Leal — A gente vive de banana">
+        <div class="zv3-sunbeams" aria-hidden="true"></div>
         <div class="zv3-medallion" aria-hidden="true">
           <svg class="zv3-ring-svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
               <radialGradient id="lealDiscGrad" cx="44%" cy="30%" r="68%">
-                <stop offset="0%" stop-color="#1E7444" stop-opacity="0.98"/>
-                <stop offset="50%" stop-color="#0D4425" stop-opacity="0.99"/>
-                <stop offset="100%" stop-color="#051E0F" stop-opacity="1"/>
+                <stop offset="0%" stop-color="#3E8AD0" stop-opacity="0.96"/>
+                <stop offset="50%" stop-color="#145A9E" stop-opacity="0.97"/>
+                <stop offset="100%" stop-color="#08366C" stop-opacity="0.99"/>
               </radialGradient>
               <linearGradient id="lealGoldRim" x1="120" y1="60" x2="480" y2="540" gradientUnits="userSpaceOnUse">
                 <stop offset="0%" stop-color="#FFF4C2" stop-opacity="0.96"/>
@@ -160,7 +161,7 @@
                 <stop offset="100%" stop-color="#FFE168" stop-opacity="0"/>
               </radialGradient>
               <filter id="lealSoftShadow" x="-15%" y="-15%" width="130%" height="130%">
-                <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#010A04" flood-opacity="0.78"/>
+                <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#052247" flood-opacity="0.46"/>
               </filter>
             </defs>
             <circle cx="300" cy="300" r="258" stroke="url(#lealOuterArc)" stroke-width="1.2"/>
@@ -315,6 +316,8 @@
             <!-- 02 · VERDE ESSÊNCIA -->
             <article class="hm-slide hm-slide--verde" data-theme="dark" aria-label="02 Verde Essência">
               <img src="assets/verde-v12-bg-seamless.webp" alt="" aria-hidden="true" class="hm-ve-fullbg" width="2640" height="1134" loading="lazy" decoding="async">
+              <img src="assets/verde-edge-leaf.webp" alt="" aria-hidden="true" class="hm-ve-edge-leaf" width="316" height="310" loading="lazy" decoding="async">
+              <img src="assets/verde-slice-right-4k.webp?v=3" alt="" aria-hidden="true" class="hm-ve-slice hm-ve-s3-free" width="639" height="634" loading="lazy" decoding="async">
               <div class="hm-ve-stage" aria-hidden="true">
                 <picture class="hm-ve-pic" aria-hidden="true">
                   <source media="(max-width: 900px)" srcset="assets/verde-v12-stage-mob.webp">
@@ -322,7 +325,6 @@
                 </picture>
                 <img src="assets/verde-slice-top-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s1" width="639" height="623" loading="lazy" decoding="async">
                 <img src="assets/verde-slice-big-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s2" width="750" height="753" loading="lazy" decoding="async">
-                <img src="assets/verde-slice-right-4k.webp?v=3" alt="" class="hm-ve-slice hm-ve-s3" width="639" height="634" loading="lazy" decoding="async">
                 <img src="assets/verde-bottle-300ml.webp" alt="Garrafa Verde Essência 300 ml" class="hm-ve-bottle" width="437" height="1063" loading="lazy" decoding="async">
                 <picture class="hm-ve-pic hm-ve-pic--front" aria-hidden="true">
                   <source media="(max-width: 900px)" srcset="assets/verde-v12-front-splash-mob.webp">
