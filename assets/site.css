@@ -3259,6 +3259,60 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   color:rgba(255,253,245,0.64);
 }
 
+/* ==========================================================================
+   HOME v28 — TÍTULO MAIOR NA PRANCHA DE MADEIRA ("CADA BANANA MERECE...")
+   Proporcional ao vão livre entre xícara e bowl no PC + leve aumento no celular
+   ========================================================================== */
+@media (min-width:901px){
+  .home-v2 .rec-slab-stage.zv3-slab-stage .rec-hero-copy.zv3-slab-copy{
+    width:min(680px, 37vw);
+  }
+  .home-v2 .zv3-slab-pill{
+    padding:clamp(5px, 0.45vw, 8px) clamp(13px, 1vw, 18px);
+    font-size:clamp(10.5px, 0.72vw, 12.5px);
+    margin-bottom:clamp(9px, 0.8vw, 14px);
+  }
+  .home-v2 .rec-title.zv3-slab-title{
+    font-size:clamp(32px, 3.85vw, 66px);
+    line-height:0.96;
+    margin:0 0 clamp(10px, 0.9vw, 16px);
+  }
+  .home-v2 .rec-lead.zv3-slab-lead{
+    font-size:clamp(13.5px, 1.15vw, 19px);
+    line-height:1.42;
+    max-width:34ch;
+    margin:0 0 clamp(16px, 1.4vw, 24px);
+  }
+  .home-v2 .zv3-slab-cta{
+    padding:clamp(11px, 0.88vw, 15px) clamp(22px, 1.75vw, 32px);
+    font-size:clamp(13px, 0.95vw, 16px);
+  }
+}
+@media (max-width:900px){
+  .home-v2 .rec-slab-stage.zv3-slab-stage .rec-hero-copy.zv3-slab-copy{
+    width:62%;
+    max-width:244px;
+  }
+  .home-v2 .zv3-slab-pill{
+    padding:5px 11px;
+    font-size:9.5px;
+    margin-bottom:8px;
+  }
+  .home-v2 .rec-title.zv3-slab-title{
+    font-size:clamp(21px, 5.8vw, 24px);
+    margin-bottom:7px;
+  }
+  .home-v2 .rec-lead.zv3-slab-lead{
+    font-size:11.5px;
+    line-height:1.38;
+    margin-bottom:11px;
+  }
+  .home-v2 .zv3-slab-cta{
+    padding:9px 19px;
+    font-size:12.5px;
+  }
+}
+
 
 
 
