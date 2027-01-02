@@ -2844,6 +2844,143 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   }
 }
 
+/* ==========================================================================
+   HOME v24 — LOGO LEAL MAIS À DIREITA NO PC + PALCO VERDE ESSÊNCIA
+   FIEL AO SOULEAL.COM (mantendo textos novos, zero !important)
+   ========================================================================== */
+
+/* 1. Logo da Leal levemente mais à direita no desktop */
+@media (min-width:1024px){
+  .home-v2 .topbar .brand-logo{
+    margin-left:clamp(24px, 3vw, 56px);
+  }
+}
+
+/* 2. Verde Essência — exatamente a mesma montagem visual full-bleed do souleal.com (sem máscara cortando splash ou folha) */
+.home-v2 .hm-slide--verde{
+  background:linear-gradient(180deg, #16291e 0%, #1d3326 68%, #3c5445 68.8%, #47604e 100%);
+}
+.home-v2 .hm-slide--verde .hm-ve-media{
+  position:absolute;
+  inset:0;
+  z-index:2;
+  overflow:hidden;
+  pointer-events:none;
+}
+.home-v2 .hm-slide--verde .hm-ve-stage{
+  position:absolute;
+  right:0;
+  left:0;
+  top:0;
+  bottom:auto;
+  height:100%;
+  width:auto;
+  aspect-ratio:1344 / 756;
+  min-width:100%;
+  mask-image:none;
+  -webkit-mask-image:none;
+  z-index:2;
+}
+.home-v2 .hm-slide--verde .hm-ve-pic,
+.home-v2 .hm-slide--verde .hm-ve-pic--front{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:block;
+}
+.home-v2 .hm-slide--verde .hm-ve-pic{z-index:1}
+.home-v2 .hm-slide--verde .hm-ve-pic--front{z-index:6}
+.home-v2 .hm-slide--verde .hm-ve-bg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+  display:block;
+}
+.home-v2 .hm-slide--verde .hm-ve-halo{
+  position:absolute;
+  left:62.5%;
+  top:10%;
+  width:19%;
+  height:58%;
+  border-radius:50%;
+  background:radial-gradient(ellipse at center, rgba(255,222,96,0.13) 0%, rgba(88,162,102,0.06) 46%, transparent 72%);
+  filter:blur(24px);
+  z-index:2;
+}
+.home-v2 .hm-slide--verde .hm-ve-bottle{
+  position:absolute;
+  left:64.897%;
+  top:11.905%;
+  width:14.254%;
+  height:61.640%;
+  object-fit:contain;
+  object-position:center bottom;
+  z-index:4;
+  transform:rotate(-3.5deg);
+  transform-origin:50% 88%;
+}
+.home-v2 .hm-slide--verde .hm-ve-splash{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.home-v2 .hm-slide--verde .hm-ve-s1{left:79.2%;top:18.5%;width:5.5%;z-index:3;transform:rotate(-8deg)}
+.home-v2 .hm-slide--verde .hm-ve-s2{left:49.0%;top:27.5%;width:7.6%;z-index:7;transform:rotate(-6deg)}
+.home-v2 .hm-slide--verde .hm-ve-s3{left:86.0%;top:30.0%;width:6.7%;z-index:7;transform:rotate(14deg)}
+.home-v2 .hm-slide--verde .hm-ve-s4{left:45.8%;top:57.5%;width:5.6%;z-index:9;transform:rotate(28deg)}
+.home-v2 .hm-slide--verde .hm-ve-scrim{
+  width:56%;
+  background:linear-gradient(90deg, rgba(10,24,16,0.34) 0%, rgba(10,24,16,0.12) 48%, transparent 100%);
+  z-index:4;
+}
+@media (max-width:900px){
+  .home-v2 .hm-slide--verde .hm-ve-stage{
+    inset:0;
+    left:0;
+    right:0;
+    top:auto;
+    bottom:-96px;
+    width:100%;
+    min-width:0;
+    height:auto;
+    aspect-ratio:1125 / 2000;
+    mask-image:none;
+    -webkit-mask-image:none;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-bg{
+    object-fit:cover;
+    object-position:center bottom;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-halo,
+  .home-v2 .hm-slide--verde .hm-ve-s1,
+  .home-v2 .hm-slide--verde .hm-ve-s2,
+  .home-v2 .hm-slide--verde .hm-ve-s3,
+  .home-v2 .hm-slide--verde .hm-ve-s4{
+    display:none;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-bottle{
+    top:auto;
+    left:50.8%;
+    bottom:22.8%;
+    width:27.6%;
+    height:auto;
+    transform:translateX(-50%) rotate(-3.5deg);
+    transform-origin:50% 82%;
+  }
+  .home-v2 .hm-slide--verde .hm-ve-scrim{
+    width:100%;
+    background:linear-gradient(180deg, rgba(16,32,24,0.88) 0%, rgba(16,32,24,0.56) 42%, rgba(16,32,24,0) 66%);
+  }
+}
+
+
 
 
 
