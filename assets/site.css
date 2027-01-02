@@ -3056,8 +3056,31 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   }
 }
 @media (max-width:900px){
-  .home-v2 .hm-ve-wall-fill{
+  .home-v2 .hm-ve-wall-fill,
+  .home-v2 .hm-ve-edge-leaf{
     display:none;
+  }
+}
+
+/* ==========================================================================
+   HOME v26 — VERDE ESSÊNCIA MAIS PRÓXIMO DO TEXTO NO DESKTOP (1280/1440/1920)
+   Com palco sem folha flutuante + folha real presa na borda direita do slide
+   ========================================================================== */
+@media (min-width:901px){
+  .home-v2 .hm-slide--verde .hm-ve-stage{
+    right:clamp(0px, calc((100% - 1220px) * 0.5 + 72px), 420px);
+    mask-image:linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 8%, #000 18%, #000 90%, rgba(0,0,0,0.45) 96%, transparent 100%);
+    -webkit-mask-image:linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 8%, #000 18%, #000 90%, rgba(0,0,0,0.45) 96%, transparent 100%);
+  }
+  .home-v2 .hm-ve-edge-leaf{
+    position:absolute;
+    top:0;
+    right:0;
+    width:clamp(118px, 10.5vw, 182px);
+    height:auto;
+    z-index:3;
+    pointer-events:none;
+    display:block;
   }
 }
 
