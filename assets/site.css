@@ -2551,6 +2551,59 @@ button.ck-eagle-wrap{background:none;border:0;padding:0;font:inherit;color:inher
   }
 }
 
+/* ==========================================================================
+   HOME v21 — WHATSAPP MINIMALISTA PRETO, ONDA AMARELA COR ÚNICA,
+   DOCK DAS MARCAS COLADO NO "NADA VAI FORA" (ZERO ONDA / ZERO ESPAÇO BRANCO)
+   (escopado sob .home-v2, zero !important)
+   ========================================================================== */
+
+/* 1. Botão WhatsApp na home: somente a logo totalmente preta em círculo limpo */
+.home-v2 .nav-cta{
+  width:40px;
+  height:40px;
+  padding:0;
+  gap:0;
+  border-radius:50%;
+  justify-content:center;
+  background:#F8D552;
+  color:#000000;
+}
+.home-v2 .nav-cta span{
+  display:none;
+}
+.home-v2 .nav-cta svg{
+  width:20px;
+  height:20px;
+  display:block;
+}
+
+/* 2. Faixa amarela "E não é só jeito de falar" — cor única sólida casando 100% com a onda #FFD424 */
+.home-v2 .yellow-story-band.zv3-yellow{
+  background:#FFD424;
+}
+
+/* 3. Cards das marcas colados diretamente no quadro verde "Nada vai fora" (sem onda e sem espaço branco) */
+.home-v2 .hm-paths.zv3-paths{
+  padding-bottom:0;
+  margin-bottom:0;
+}
+.home-v2 .zv3-dock-wrap{
+  border-bottom:0;
+  margin-bottom:0;
+  position:relative;
+  z-index:10;
+  background:#FFFFFF;
+}
+.home-v2 .imp-rec-bridge.zv3-bridge{
+  margin-top:0;
+  padding-top:0;
+}
+.home-v2 .hm-impact.zv3-imp{
+  margin-top:0;
+  padding-top:clamp(62px, 5.8vw, 88px);
+}
+
+
 
 
 

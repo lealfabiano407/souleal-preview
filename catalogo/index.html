@@ -234,36 +234,108 @@
        CAPA — LOGO PRETA PROTAGONISTA, SEM CAIXA ATRÁS
        ================================================================= */
     .cover {
-      padding: clamp(56px, 9vw, 112px) 0 clamp(50px, 7.5vw, 88px);
+      padding: clamp(54px, 7.5vw, 96px) 0 clamp(44px, 6vw, 72px);
+      background: radial-gradient(ellipse 68% 60% at 18% 12%, rgba(255, 212, 36, 0.08) 0%, transparent 65%);
     }
-    .cover-logo {
-      height: clamp(74px, 10.5vw, 126px);
-      width: auto;
-      margin: 22px 0 36px;
+    .cover-top-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: clamp(28px, 4vw, 44px);
+    }
+    .cover-top-meta::before {
+      content: '';
+      width: 28px;
+      height: 2px;
+      background: var(--amber);
+      border-radius: 2px;
+      flex-shrink: 0;
     }
     .cover-grid {
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: clamp(28px, 6vw, 76px);
-      align-items: end;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: clamp(32px, 5vw, 72px);
+      align-items: center;
+    }
+    .cover-brand-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .cover-logo {
+      height: clamp(68px, 8.2vw, 108px);
+      width: auto;
+      margin: 0;
+      display: block;
+    }
+    .cover-rule {
+      width: 56px;
+      height: 2px;
+      background: var(--amber);
+      margin: clamp(22px, 2.8vw, 30px) 0 clamp(18px, 2.2vw, 24px);
+      border: 0;
     }
     .cover-headline {
-      font-size: clamp(36px, 4.8vw, 62px);
+      font-size: clamp(38px, 4.7vw, 64px);
       line-height: 0.98;
       letter-spacing: -0.038em;
+      color: var(--ink);
     }
     .cover-headline .serif-it {
       display: block;
       margin-top: 6px;
       font-size: 1.02em;
       letter-spacing: -0.02em;
+      color: var(--amber);
     }
     .cover-story {
-      font-size: clamp(15.5px, 1.2vw, 17px);
+      font-size: clamp(15.5px, 1.15vw, 17px);
       font-weight: 500;
-      line-height: 1.62;
+      line-height: 1.66;
       color: var(--ink-soft);
-      max-width: 460px;
+      max-width: 470px;
+      padding: clamp(8px, 1vw, 12px) 0 clamp(8px, 1vw, 12px) clamp(26px, 3.8vw, 48px);
+      border-left: 1px solid rgba(194, 123, 9, 0.34);
+    }
+    .cover-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin: 0 0 14px;
+    }
+    .cover-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+    .cover-cta-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--forest);
+      color: #FAF8F2;
+      font-family: 'Bricolage Grotesque', 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .cover-cta-primary:hover {
+      transform: translateY(-1px);
+      background: #0B2518;
+    }
+    .cover-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      margin-top: 16px;
     }
 
     .provenance {
@@ -679,6 +751,12 @@
       .colophon-grid {
         grid-template-columns: 1fr;
       }
+      .cover-story {
+        border-left: 0;
+        border-top: 1px solid rgba(194, 123, 9, 0.30);
+        padding: 22px 0 0;
+        max-width: none;
+      }
       .chapter-intro { justify-self: start; }
       .brand-spread.reverse .spread-media { order: 0; }
       .brand-spread.reverse .spread-body { order: 0; }
@@ -735,27 +813,34 @@
          =============================================================== -->
     <section class="cover" id="inicio">
       <div class="wrap">
-        <p class="meta-label">Três Cachoeiras, RS · Catálogo 2026</p>
-
-        <img src="../assets/leal-logo-black.svg" alt="Leal Comércio e Transporte" class="cover-logo" width="480" height="194" />
+        <div class="cover-top-meta">
+          <p class="meta-label">Três Cachoeiras, RS · Catálogo 2026</p>
+        </div>
 
         <div class="cover-grid">
-          <h1 class="display cover-headline">
-            Da raiz <span class="serif-it">para a sua mesa.</span>
-          </h1>
+          <div class="cover-brand-col">
+            <img src="../assets/leal-logo-black.svg" alt="Leal Comércio e Transporte" class="cover-logo" width="480" height="194" />
+            <hr class="cover-rule" aria-hidden="true" />
+            <h1 class="display cover-headline">
+              Da raiz <span class="serif-it">para a sua mesa.</span>
+            </h1>
+          </div>
 
           <div class="cover-story">
+            <p class="cover-kicker">Banana orgânica &amp; marcas da casa</p>
             <p>
               Especialistas em banana orgânica desde 2006. Aproveitamos cada colheita em novas marcas da casa, destinamos excedentes para doação e levamos frescor do litoral norte gaúcho para cinco estados.
             </p>
-            <div class="cover-links">
-              <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20da%20Leal%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" class="editorial-link">
+            <div class="cover-actions">
+              <a href="https://wa.me/5551996015945?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20da%20Leal%20e%20gostaria%20de%20conversar." target="_blank" rel="noopener noreferrer" class="cover-cta-primary">
                 Falar com a equipe <span aria-hidden="true">→</span>
               </a>
               <a href="https://souleal.com/quem-somos/" target="_blank" rel="noopener noreferrer" class="editorial-link">
-                Conheça nossa história em souleal.com <span aria-hidden="true">→</span>
+                souleal.com <span aria-hidden="true">→</span>
               </a>
-              <span class="cover-web-note">Link clicável também no PDF salvo</span>
+            </div>
+            <div class="cover-links">
+              <span class="cover-web-note">Links clicáveis também no PDF salvo</span>
             </div>
           </div>
         </div>
